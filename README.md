@@ -28,7 +28,7 @@ Everything reported in the paper comes from **one archived execution** of one no
 │   ├── figures/               Figures F1-F12 as PNG and PDF
 │   ├── derived/               derived_numbers.csv
 │   └── *.csv, *.md, *.json, *.joblib, rescore_hsd11b1.py, ...
-└── tools/                     number-audit and run-comparison scripts
+└── tools/                     number-audit and derived-numbers scripts
 ```
 
 ## Input data (`data/`)
