@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it using the metadata below."
 title: "HSD11B1-Score: leakage-controlled benchmark of 11β-HSD1 activity and HSD11B1/HSD11B2 selectivity models (code, data and outputs)"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-20
 license: MIT
 repository-code: "https://github.com/festusoladayoonline-debug/hsd11b1-score"
@@ -35,4 +35,4 @@ keywords:
   - machine learning
   - data leakage
   - drug repurposing
-doi: 10.5281/zenodo.25455284
+doi: 10.5281/zenodo.25455552
