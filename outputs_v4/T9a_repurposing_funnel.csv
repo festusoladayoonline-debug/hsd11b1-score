@@ -1,0 +1,13 @@
+stage,n,run_id
+Hub rows in file,1254,20261217-080336-211d19
+unique standardised structures,1252,20261217-080336-211d19
+>= 15 heavy atoms (scored set),1127,20261217-080336-211d19
+  of which 3D embedding failed (not scored),5,20261217-080336-211d19
+Launched,596,20261217-080336-211d19
+"  Launched, inside activity AD (Z=3)",13,20261217-080336-211d19
+"  Launched, inside primary AD (activity Z=3 AND paired-set similarity >= 0.35)",2,20261217-080336-211d19
+"  Launched, in AD, not a training compound (exact or stereo/tautomer-insensitive)",1,20261217-080336-211d19
+  ... above activity threshold,0,20261217-080336-211d19
+  ... above both thresholds = PRIMARY SHORTLIST,0,20261217-080336-211d19
+training overlaps found (exact standardised),2,20261217-080336-211d19
+additional overlaps found only by InChIKey connectivity,0,20261217-080336-211d19

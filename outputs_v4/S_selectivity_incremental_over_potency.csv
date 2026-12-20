@@ -1,0 +1,2 @@
+set,potency_only_ROC_AUC,potency_plus_model_ROC_AUC,delta,delta_CI_low,delta_CI_high,note,run_id
+exact,0.7995976866985165,0.8483781745033945,0.04878048780487798,-0.11723110327206669,0.1279865986263533,model OOF score reused as a feature; slightly optimistic for the model,20261217-080336-211d19

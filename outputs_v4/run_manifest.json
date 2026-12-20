@@ -1,0 +1,104 @@
+{
+ "run_id": "20261217-080336-211d19",
+ "started": "2026-12-17T08:03:48.612459",
+ "seed": 42,
+ "fast_mode": false,
+ "chembl_release": "ChEMBL 37",
+ "chembl_export_date": "2026-08-20",
+ "hub_note": "Broad Repurposing Hub 2026-08",
+ "environment": "google-colab",
+ "versions": {
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "rdkit": "2026.09.3",
+  "sklearn": "1.6.1",
+  "xgboost": "3.4.1",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "scikit_optimize": "0.10.2",
+  "imbalanced_learn": "0.14.2",
+  "shap": "0.54.1"
+ },
+ "params": {
+  "n_iter": 25,
+  "n_boot": 1000,
+  "n_yrand": 1000,
+  "n_yrand_sa": 200,
+  "sel_repeats": 10,
+  "sel_yrand_sa": 200,
+  "nested_iter": 15,
+  "nested_outer": 5,
+  "n_seeds": 10,
+  "lc_points": 5,
+  "sel_nested_reps": 3,
+  "embed_stability_n": 200,
+  "perm_rep": 30,
+  "shap_n": 200,
+  "retry_timeout": 60,
+  "retry_attempts": 200
+ },
+ "activity_threshold": 6.0,
+ "sel_threshold": 1.0,
+ "ad_z": 3.0,
+ "cluster_cutoff": 0.5,
+ "split_target": [
+  0.7,
+  0.1,
+  0.2
+ ],
+ "ad_tiers": [
+  0.5,
+  0.35
+ ],
+ "min_heavy": 15,
+ "literature_pairs": false,
+ "raw_file_sha256": {
+  "HSD11B1_CHEMBL4235_11-beta-hydroxysteroid_dehydrogenase_1.csv": "0969080a7ba6c52b72183f1450bf4fb8f546a9ce6c323f1203f0fa90700f1753",
+  "HSD11B2_CHEMBL3746_11-beta-hydroxysteroid_dehydrogenase_type_2.csv": "0409da9f30437beb1c83c96e4b001d37e1626ad804524f880b823d24f631e559"
+ },
+ "n_curated_hsd1": 3207,
+ "n_modelling_hsd1": 3177,
+ "n_activity_incl_2D_only": 3207,
+ "descriptors": {
+  "computed": 52,
+  "dropped_correlation": [
+   "HeavyAtomCount",
+   "MolarRefractivity",
+   "NumSaturatedRings",
+   "Chi0",
+   "Chi1",
+   "Kappa1",
+   "MaxAbsPartialCharge",
+   "NumValenceElectrons",
+   "LabuteASA",
+   "NHOHCount",
+   "NPR1"
+  ],
+  "dropped_exact_dependence": [
+   "RingCount"
+  ],
+  "retained": 40,
+  "vif_gt10": 22
+ },
+ "document_groups_available": true,
+ "finished": "2026-12-17T11:48:15.281204",
+ "runtime_minutes": 224.6505473057429,
+ "final_classifier": "RandomForest_tuned",
+ "final_regressor": "SVR",
+ "selectivity_deployed": [
+  "RandomForest",
+  "XGBoost",
+  "SVM",
+  "LogisticRegression",
+  "kNN"
+ ],
+ "selectivity_primary_set": "exact",
+ "n_primary_pairs": 138,
+ "thresholds": {
+  "activity_primary": 0.7232883595293254,
+  "activity_val": 0.624396640144517,
+  "selectivity": 0.6792499144088331
+ },
+ "selection_rule": "classifiers: validation PR-AUC; regressors: validation RMSE; selectivity: nested CV, ties reported (consensus deployed unless one architecture is significantly better)"
+}

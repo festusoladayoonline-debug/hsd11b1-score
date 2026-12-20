@@ -1,0 +1,2 @@
+model,p_transformed_features,n_train,h_star,sd_out_of_fold,sd_in_sample,n_test,n_high_leverage,n_abs_z_gt_3,n_both,run_id
+SVR,60,2243,0.08158716005349978,0.9058464096726572,0.5556297806181245,614,5,7,0,20261217-080336-211d19

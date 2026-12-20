@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using the metadata below."
+title: "HSD11B1-Score: leakage-controlled benchmark of 11β-HSD1 activity and HSD11B1/HSD11B2 selectivity models (code, data and outputs)"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/festusoladayoonline-debug/hsd11b1-score"
+authors:
+  - family-names: Ogungbemiro
+    given-names: Festus O.
+    affiliation: "CBIOS - Research Center for Biosciences & Health Technologies, Universidade Lusófona de Humanidades e Tecnologias, Lisbon, Portugal"
+  - family-names: Labulo
+    given-names: Ayomide H.
+    affiliation: "Department of Chemistry, Federal University of Lafia, Nasarawa State, Nigeria"
+  - family-names: Okunlola
+    given-names: Felix O.
+    affiliation: "Department of Biochemistry, Faculty of Science, Nile University of Nigeria, FCT Abuja, Nigeria"
+  - family-names: Anebi
+    given-names: Jane O.
+    affiliation: "CBIOS - Research Center for Biosciences & Health Technologies, Universidade Lusófona de Humanidades e Tecnologias, Lisbon, Portugal"
+  - family-names: Olajide
+    given-names: Peace A.
+    affiliation: "Department of Natural Sciences, Precious Cornerstone University, Ibadan, Oyo State, Nigeria"
+  - family-names: Tsegba
+    given-names: Torkuma S.
+    affiliation: "Department of Chemistry, Benue State University, Makurdi, Benue State, Nigeria"
+  - family-names: Mangse
+    given-names: George
+    affiliation: "Department of Biochemistry, Faculty of Science, Nile University of Nigeria, FCT Abuja, Nigeria"
+keywords:
+  - 11beta-HSD1
+  - HSD11B2
+  - QSAR
+  - selectivity
+  - machine learning
+  - data leakage
+  - drug repurposing

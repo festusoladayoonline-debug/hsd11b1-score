@@ -1,0 +1,4 @@
+chemotype,smarts,rule,run_id
+adamantane,C1C2CC3CC1CC(C2)C3,any adamantane substructure,20261217-080336-211d19
+polycyclic_triterpenoid,"[#6]1~[#6]~[#6]~[#6]2~...(five fused six-membered carbocycles, any bond order)",five-ring fused carbocyclic core; checked after adamantane,20261217-080336-211d19
+other,,all remaining compounds,20261217-080336-211d19

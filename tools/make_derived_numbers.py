@@ -1,0 +1,29 @@
+#!/usr/bin/env python
+"""Writes derived/derived_numbers.csv inside the run folder: every count, percentage or difference that the text uses but that is not a
+single cell of an output table. Each row records its formula and source files, so nothing in the manuscript is 'computed by hand'.
+usage: python make_derived_numbers.py <outputs_v4_folder>"""
+import sys, os, json, pandas as pd, numpy as np
+D = sys.argv[1]; R = lambda f: pd.read_csv(os.path.join(D, f + ".csv")); rows = []
+def add(key, value, formula, src): rows.append(dict(key=key, value=value, formula=formula, sources=src))
+m = json.load(open(os.path.join(D, "run_manifest.json"))); add("runtime_minutes", round(m["runtime_minutes"], 1), "manifest", "run_manifest.json")
+h1 = R("S10_HSD11B1_curated"); n_act = int((h1.pIC50 >= 6).sum()); add("hsd11b1_curated_n", len(h1), "rows", "S10_HSD11B1_curated"); add("hsd11b1_curated_active_n", n_act, "pIC50>=6", "S10_HSD11B1_curated"); add("hsd11b1_curated_active_pct", round(100 * n_act / len(h1), 1), "active/total*100", "S10_HSD11B1_curated")
+sp = R("S10_split_assignments_activity"); add("n_scaffolds_all", sp.scaffold.nunique(), "unique scaffolds", "S10_split_assignments_activity"); add("n_clusters_all", sp.cluster.nunique(), "unique clusters", "S10_split_assignments_activity")
+for s in ("train", "val", "test"):
+    g = sp[sp.split_cluster == s]; gp = g[g.has_3D_descriptors]
+    add(f"{s}_n", len(g), "rows", "S10_split_assignments_activity"); add(f"{s}_n_with3D", len(gp), "has_3D", "S10_split_assignments_activity"); add(f"{s}_active_n_with3D", int(gp.active.sum()), "sum active", "S10_split_assignments_activity"); add(f"{s}_inactive_n_with3D", int((1 - gp.active).sum()), "n-active", "S10_split_assignments_activity"); add(f"{s}_clusters_with3D", gp.cluster.nunique(), "unique clusters", "S10_split_assignments_activity")
+lost = sp[~sp.has_3D_descriptors]; add("lost3D_n", len(lost), "rows without 3D", "S10_split_assignments_activity"); add("lost3D_in_test", int((lost.split_cluster == "test").sum()), "split==test", "S10_split_assignments_activity"); add("lost3D_in_train", int((lost.split_cluster == "train").sum()), "split==train", "S10_split_assignments_activity")
+t6 = R("T6_scaffold_groups_in_test"); big = t6[~t6.group.str.startswith(("all other", "ALL"))]; add("test_n_in_listed_scaffold_groups", int(big.n_test.sum()), "sum n_test of individually listed groups", "T6_scaffold_groups_in_test"); add("test_pct_in_listed_scaffold_groups", round(100 * big.n_test.sum() / 614, 1), "/614*100", "T6_scaffold_groups_in_test"); add("n_listed_scaffold_groups", len(big), "rows", "T6_scaffold_groups_in_test")
+t = R("T_AD_performance_by_similarity_tier"); a = t[t.model.str.startswith("activity")]; add("heldout_n_total_activity_ad_tiers", int(a.n.sum()), "sum tier n", "T_AD_performance_by_similarity_tier")
+S = R("S7_repurposing_all_scored_compounds"); add("hub_scored_n", len(S), "rows", "S7"); add("hub_pct_paired_sim_ge_0_35", round(100 * (S.NN_sim_paired_set >= .35).mean(), 1), "mean(sim>=0.35)*100", "S7"); add("hub_pct_paired_sim_ge_0_50", round(100 * (S.NN_sim_paired_set >= .5).mean(), 1), "mean(sim>=0.50)*100", "S7"); add("hub_pct_paired_sim_lt_0_35", round(100 * (S.NN_sim_paired_set < .35).mean(), 1), "100-above", "S7")
+th = m["thresholds"]; L = S[S.clinical_phase == "Launched"]; add("launched_above_activity_thr_any_AD", int((L.P_active >= th["activity_primary"]).sum()), "Launched & P_active>=thr", "S7"); add("launched_above_both_thr_any_AD", int(((L.P_active >= th["activity_primary"]) & (L.P_selective >= th["selectivity"])).sum()), "Launched & both", "S7")
+c = R("S_repurposing_positive_controls"); add("controls_n", len(c), "rows", "controls"); add("controls_pct_above_activity", round(100 * c.above_activity_thr.mean(), 1), "mean*100", "controls"); add("controls_pct_above_selectivity", round(100 * c.above_selectivity_thr.mean(), 1), "mean*100", "controls"); add("controls_pct_above_both", round(100 * (c.above_activity_thr & c.above_selectivity_thr).mean(), 1), "mean*100", "controls")
+add("controls_median_P_active", round(c.P_active.median(), 3), "median", "controls"); add("hub_in_activity_AD_median_P_active", round(S[S.activity_AD_Z3].P_active.median(), 3), "median", "S7")
+p = R("S10_paired_selectivity_set_primary"); add("paired_n_documents", p.doc_group.nunique(), "unique doc_group", "S10_paired_selectivity_set_primary"); add("paired_n_clusters", p.cluster.nunique(), "unique cluster", "S10_paired_selectivity_set_primary"); add("paired_n_strict_clusters", p.cluster_strict.nunique(), "unique cluster_strict", "S10_paired_selectivity_set_primary")
+add("paired_selective_n", int(p.label.sum()), "sum label", "S10_paired"); add("paired_selective_pct", round(100 * p.label.mean(), 1), "mean*100", "S10_paired"); add("paired_SI_mean", round(p.SI.mean(), 2), "mean", "S10_paired"); add("paired_SI_sd", round(p.SI.std(), 2), "sd", "S10_paired"); add("paired_SI_median", round(p.SI.median(), 2), "median", "S10_paired"); add("paired_SI_min", round(p.SI.min(), 2), "min", "S10_paired"); add("paired_SI_max", round(p.SI.max(), 2), "max", "S10_paired")
+cm = R("T4_activity_classifiers_test").set_index("model"); fin = "RandomForest_tuned"
+for nm in ["LogisticRegression", "Baseline: descriptor-only logistic regression (classical QSAR)"]:
+    add(f"dROC_final_minus[{nm}]", round(cm.loc[fin, "ROC_AUC"] - cm.loc[nm, "ROC_AUC"], 3), "ROC_final - ROC_other", "T4")
+nt = R("S_selectivity_operating_point_nested"); 
+for r in nt.itertuples(): add(f"nested_op_{r.metric}", round(r.mean_over_repeats, 2), "mean over repeats", "S_selectivity_operating_point_nested")
+add("n_primary_pairs_selective_pct_one_decimal", round(100 * p.label.mean(), 1), "as above", "S10_paired")
+out = os.path.join(D, "derived"); os.makedirs(out, exist_ok=True); pd.DataFrame(rows).to_csv(os.path.join(out, "derived_numbers.csv"), index=False); print(len(rows), "derived numbers written to", out)

@@ -1,0 +1,10 @@
+group,n_test,n_similarity_clusters,n_active,n_inactive,ROC_AUC,BalAcc_0.5,BalAcc_primary_thr,note,ROC_AUC_CI,BalAcc_primary_thr_CI,run_id
+O=C1OC2(CCCCC2)CCN1Cc1ccccc1,50,1,41,9,0.629,0.5,0.649,,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+O=C(c1ccccc1)C1CCN(C(=O)c2ccccc2)CC1,32,1,0,32,,0.0,0.812,single-class group: balanced-accuracy columns are the accuracy of that class,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+O=S(=O)(Nc1ccccc1)c1ccccc1,30,2,30,0,,1.0,1.0,single-class group: balanced-accuracy columns are the accuracy of that class,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+O=C(COc1ccccc1)NC1C2CC3CC(C2)CC1C3,24,1,24,0,,1.0,1.0,single-class group: balanced-accuracy columns are the accuracy of that class,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+O=S(=O)(c1ccccc1)c1ccccc1,24,1,24,0,,0.958,0.75,single-class group: balanced-accuracy columns are the accuracy of that class,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+O=S(=O)(c1ccccc1)N1CCN(c2ccccn2)CC1,23,1,23,0,,1.0,0.826,single-class group: balanced-accuracy columns are the accuracy of that class,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+c1ccc(-c2nnc(-c3ccccc3)[nH]2)cc1,20,1,20,0,,1.0,0.95,single-class group: balanced-accuracy columns are the accuracy of that class,"n/a (needs >=20 compounds, >=5 per class and >=5 similarity clusters)",,20261217-080336-211d19
+all other scaffolds (pooled),411,68,355,56,0.728,0.626,0.643,,0.59-0.86,0.55-0.76,20261217-080336-211d19
+ALL TEST COMPOUNDS,614,68,517,97,0.76,0.569,0.707,,0.64-0.86,0.59-0.79,20261217-080336-211d19

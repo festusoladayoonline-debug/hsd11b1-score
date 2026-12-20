@@ -1,0 +1,14 @@
+stage,n,run_id
+HSD11B1 structures with an exact value,3207,20261217-080336-211d19
+  with an exact HSD11B2 value (exact pairs),150,20261217-080336-211d19
+  with only censored HSD11B2 values ('>'),294,20261217-080336-211d19
+  with only censored HSD11B2 values ('<'),4,20261217-080336-211d19
+exact pairs lost at 3D embedding (after retries),12,20261217-080336-211d19
+PRIMARY exact paired set (full features),138,20261217-080336-211d19
+   selective (SI >= 1.0),97,20261217-080336-211d19
+   non-selective,41,20261217-080336-211d19
+censored pairs unambiguously labelled (after 3D),258,20261217-080336-211d19
+censored pairs ambiguous (interval straddles the cutoff),23,20261217-080336-211d19
+EXTENDED labelled set,396,20261217-080336-211d19
+   selective,352,20261217-080336-211d19
+literature-mined pairs included,0,20261217-080336-211d19

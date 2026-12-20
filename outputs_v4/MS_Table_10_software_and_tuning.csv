@@ -1,0 +1,16 @@
+item,value,part,model,task,metric,baseline_cv,tuned_cv,val_baseline,val_tuned,test_baseline,test_tuned,best_params,run_id
+python,3.13.18,software,,,,,,,,,,,20261217-080336-211d19
+platform,Linux-6.6.159+-x86_64-with-glibc2.39,software,,,,,,,,,,,20261217-080336-211d19
+rdkit,2026.09.3,software,,,,,,,,,,,20261217-080336-211d19
+sklearn,1.6.1,software,,,,,,,,,,,20261217-080336-211d19
+xgboost,3.4.1,software,,,,,,,,,,,20261217-080336-211d19
+pandas,2.2.3,software,,,,,,,,,,,20261217-080336-211d19
+numpy,2.4.6,software,,,,,,,,,,,20261217-080336-211d19
+scipy,1.16.3,software,,,,,,,,,,,20261217-080336-211d19
+scikit_optimize,0.10.2,software,,,,,,,,,,,20261217-080336-211d19
+imbalanced_learn,0.14.2,software,,,,,,,,,,,20261217-080336-211d19
+shap,0.54.1,software,,,,,,,,,,,20261217-080336-211d19
+,,tuning,LogisticRegression,classifier,PR-AUC (grouped 3-fold CV on train),0.8918,0.9147,0.9572,0.9342,0.9319,0.9138,"{""est__C"": 0.001}",20261217-080336-211d19
+,,tuning,RandomForest,classifier,PR-AUC (grouped 3-fold CV on train),0.9469,0.9494,0.9561,0.9646,0.9288,0.936,"{""est__max_depth"": 19.0, ""est__min_samples_split"": 15.0, ""est__n_estimators"": 536.0}",20261217-080336-211d19
+,,tuning,SVR,regressor,RMSE (grouped 3-fold CV on train),0.925,0.9028,0.8779,0.9078,0.9544,0.9504,"{""est__C"": 2.0385379734592686, ""est__gamma"": 0.02863939412322763}",20261217-080336-211d19
+,,tuning,Ridge,regressor,RMSE (grouped 3-fold CV on train),1.011,0.9979,0.8788,0.8823,0.9581,0.9831,"{""est__alpha"": 100.0}",20261217-080336-211d19

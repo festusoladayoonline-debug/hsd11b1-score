@@ -1,0 +1,13 @@
+stage,HSD11B1,HSD11B2,note,run_id
+Records in file,4929.0,631.0,,20261217-080336-211d19
+"Records after export filters (IC50, nM, assay type B/F, target)",4814.0,537.0,,20261217-080336-211d19
+Valid structure,4811.0,537.0,,20261217-080336-211d19
+Numeric value > 0,4811.0,534.0,,20261217-080336-211d19
+Homo sapiens QC,4811.0,534.0,,20261217-080336-211d19
+  exact '=' records,4531.0,178.0,,20261217-080336-211d19
+  censored '>' records,270.0,352.0,,20261217-080336-211d19
+  censored '<' records,10.0,4.0,,20261217-080336-211d19
+Unique standardised structures with an exact value,3207.0,162.0,compound counts; record-to-compound ratio = compounds / records after filters,20261217-080336-211d19
+"  flagged high variance (SD > 1.0, > 1 measurement)",52.0,3.0,,20261217-080336-211d19
+"  flagged round-value (pIC50 exactly 10.0, 5.0 or 4.0)",11.0,5.0,,20261217-080336-211d19
+Unique structures with censored values only,188.0,337.0,,20261217-080336-211d19

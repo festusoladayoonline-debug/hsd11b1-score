@@ -1,0 +1,4 @@
+tier,definition,n,compounds,interpretation,run_id
+A (PRIMARY),launched; not a training compound; activity AD (Tanimoto >= 0.40) AND paired-set similarity >= 0.35; P(active) >= primary threshold AND P(selective) >= selectivity threshold,0,,the only tier that supports a dual activity-and-selectivity statement,20261217-080336-211d19
+"B (exploratory, activity only)",launched; not a training compound; activity AD; P(active) >= primary threshold; NO selectivity criterion and NO selectivity AD,1,glipizide,hypotheses for 11b-HSD1 inhibition only; selectivity is not predicted reliably (paired-set similarity below 0.35),20261217-080336-211d19
+C (rank only),"top-10 launched compounds in the activity AD by P(active), thresholds ignored",10,glipizide|estramustine-phosphate|estramustine|glyburide|dronedarone|picotamide|dextromethorphan|meptazinol|aniracetam|resveratrol,ranking for transparency; not candidates,20261217-080336-211d19

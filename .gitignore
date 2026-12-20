@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+outputs_rerun/
+outputs_v4.zip
+*.zip

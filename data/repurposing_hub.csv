@@ -1,0 +1,1255 @@
+﻿pert_iname,smiles,moa,clinical_phase
+(R)-(-)-apomorphine,CN1CCc2cccc-3c2[C@H]1Cc1ccc(O)c(O)c-31,dopamine receptor agonist,Launched
+ABT-202,N[C@H]1CCN(C1)c1cccnc1 |&1:1|,acetylcholine receptor agonist,Phase 1
+ABT-239,C[C@@H]1CCCN1CCc1cc2cc(ccc2o1)-c1ccc(cc1)C#N,histamine receptor antagonist,Phase 1
+ABT-724,C(N1CCN(CC1)c1ccccn1)c1nc2ccccc2[nH]1,dopamine receptor agonist,Phase 2
+ABT-737,CN(C)CC[C@H](CSc1ccccc1)Nc1ccc(cc1[N+]([O-])=O)S(=O)(=O)NC(=O)c1ccc(cc1)N1CCN(Cc2ccccc2-c2ccc(Cl)cc2)CC1,BCL inhibitor,Phase 1/Phase 2
+acebutolol,CCCC(=O)Nc1ccc(OCC(O)CNC(C)C)c(c1)C(C)=O,adrenergic receptor antagonist,Launched
+acecainide,CCN(CC)CCNC(=O)c1ccc(NC(C)=O)cc1,polarization inhibitor,Phase 3
+acenocoumarol,"CC(=O)C[C@@H](c1ccc(cc1)[N+]([O-])=O)c1c(O)c2ccccc2oc1=O |&1:4,r|",vitamin K antagonist,Launched
+acetazolamide,CC(=O)Nc1nnc(s1)S(N)(=O)=O,carbonic anhydrase inhibitor,Launched
+acexamic-acid,CC(=O)NCCCCCC(O)=O,5 alpha reductase inhibitor,Launched
+acifran,"C[C@]1(OC(=CC1=O)C(O)=O)c1ccccc1 |&1:1,r,c:3|",cholesterol inhibitor,Phase 3
+acipimox,Cc1cnc(c[n+]1[O-])C(O)=O,cholesterol inhibitor,Launched
+acivicin,N[C@H]([C@@H]1CC(Cl)=NO1)C(O)=O |c:5|,gamma glutamyltransferase inhibitor,Phase 2
+aclidinium,OC(C(=O)O[C@H]1C[N+]2(CCCOc3ccccc3)CCC1CC2)(c1cccs1)c1cccs1,acetylcholine receptor antagonist,Launched
+acrivastine,Cc1ccc(cc1)C(=C/CN1CCCC1)\c1cccc(\C=C\C(O)=O)n1,histamine receptor antagonist,Launched
+actarit,CC(=O)Nc1ccc(CC(O)=O)cc1,interleukin receptor agonist,Launched
+ACY-1215,ONC(=O)CCCCCCNC(=O)c1cnc(nc1)N(c1ccccc1)c1ccccc1,HDAC inhibitor,Phase 1/Phase 2
+acyclovir,Nc1nc(=O)c2ncn(COCCO)c2[nH]1,DNA polymerase inhibitor,Launched
+adapalene,COc1ccc(cc1C12CC3CC(CC(C3)C1)C2)-c1ccc2cc(ccc2c1)C(O)=O,retinoid receptor agonist,Launched
+adarotene,OC(=O)\C=C\c1ccc(cc1)-c1ccc(O)c(c1)C12CC3CC(CC(C3)C1)C2,retinoid receptor agonist,Phase 1
+adatanserin,O=C(NCCN1CCN(CC1)c1ncccn1)C12CC3CC(CC(C3)C1)C2,serotonin receptor agonist|serotonin receptor antagonist,Phase 2
+adenosine,Nc1ncnc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O,adenosine receptor agonist,Launched
+adoprazine,Fc1ccc(cc1)-c1cncc(CN2CCN(CC2)c2cccc3OCCOc23)c1,dopamine receptor antagonist|serotonin receptor agonist,Phase 2
+AEE788,CCN1CCN(Cc2ccc(cc2)-c2cc3c(N[C@H](C)c4ccccc4)ncnc3[nH]2)CC1,EGFR inhibitor|VEGFR inhibitor,Phase 1/Phase 2
+afatinib,CN(C)C\C=C\C(=O)Nc1cc2c(Nc3ccc(F)c(Cl)c3)ncnc2cc1O[C@H]1CCOC1,EGFR inhibitor,Launched
+afloqualone,Cc1ccccc1-n1c(CF)nc2ccc(N)cc2c1=O,acetylcholine receptor antagonist,Launched
+AGI-5198,"Cc1nccn1CC(=O)N([C@@H](C(=O)NC1CCCCC1)c1ccccc1C)c1cccc(F)c1 |&1:10,r|",isocitrate dehydrogenase inhibitor,Preclinical
+AGI-6780,FC(F)(F)c1cccc(NC(=O)Nc2cc(ccc2-c2ccsc2)S(=O)(=O)NC2CC2)c1,isocitrate dehydrogenase inhibitor,Preclinical
+agomelatine,COc1ccc2cccc(CCNC(C)=O)c2c1,melatonin receptor agonist|serotonin receptor antagonist,Launched
+AGP-103,CCCCCCCCCCCCCCCCCCCCCC(O)=O,membrane permeability inhibitor,Launched
+alagebrium,Cc1sc[n+](CC(=O)c2ccccc2)c1C,glycosylation inhibitor,Phase 2/Phase 3
+albendazole,CCCSc1ccc2nc(NC(=O)OC)[nH]c2c1,tubulin polymerization inhibitor,Launched
+alectinib,CCc1cc2C(=O)c3c([nH]c4cc(ccc34)C#N)C(C)(C)c2cc1N1CCC(CC1)N1CCOCC1,ALK tyrosine kinase receptor inhibitor,Launched
+alisertib,COc1cc(Nc2ncc3CN=C(c4cc(Cl)ccc4-c3n2)c2c(F)cccc2OC)ccc1C(O)=O |c:11|,Aurora kinase inhibitor,Phase 3
+aliskiren-hemifumarate,COCCCOc1cc(C[C@@H](C[C@H](N)[C@@H](O)C[C@@H](C(C)C)C(=O)NCC(C)(C)C(N)=O)C(C)C)ccc1OC,renin inhibitor,Launched
+allopurinol,O=c1nc[nH]c2n[nH]cc12,xanthine oxidase inhibitor,Launched
+almitrine,Fc1ccc(cc1)C(N1CCN(CC1)c1nc(NCC=C)nc(NCC=C)n1)c1ccc(F)cc1,neurotransmitter agonist,Launched
+almorexant,CNC(=O)[C@H](N1CCc2cc(OC)c(OC)cc2[C@@H]1CCc1ccc(cc1)C(F)(F)F)c1ccccc1,orexin receptor antagonist,Phase 3
+altanserin,Fc1ccc(cc1)C(=O)C1CCN(CCn2c(=S)[nH]c3ccccc3c2=O)CC1,serotonin receptor antagonist,Phase 2
+altretamine,CN(C)c1nc(nc(n1)N(C)C)N(C)C,DNA synthesis inhibitor,Launched
+alvimopan,C[C@H]1CN(C[C@H](Cc2ccccc2)C(=O)NCC(O)=O)CC[C@@]1(C)c1cccc(O)c1,opioid receptor antagonist,Launched
+alvocidib,CN1CC[C@@H]([C@H](O)C1)c1c(O)cc(O)c2c1oc(cc2=O)-c1ccccc1Cl,CDK inhibitor,Phase 2
+ALX-5407,CN(CC[C@@H](Oc1ccc(cc1)-c1ccccc1)c1ccc(F)cc1)CC(O)=O,glycine transporter inhibitor,Phase 1
+AM-24,Oc1c(I)cc(I)cc1I,lipoxygenase inhibitor,Phase 2
+amantadine,NC12CC3CC(CC(C3)C1)C2,glutamate receptor antagonist,Launched
+ambrisentan,COC([C@H](Oc1nc(C)cc(C)n1)C(O)=O)(c1ccccc1)c1ccccc1,endothelin receptor antagonist,Launched
+ambroxol,Nc1c(Br)cc(Br)cc1CN[C@H]1CC[C@H](O)CC1 |r|,sodium channel blocker,Launched
+amcinonide,"CC(=O)OCC(=O)[C@@]12OC3(CCCC3)O[C@@H]1C[C@H]1[C@H]3CCC4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@]21C |a:7,15,27,29,31,34,&1:17,&2:18,c:27,t:23|",glucocorticoid receptor agonist,Launched
+AMD11070,NCCCCN(Cc1nc2ccccc2[nH]1)[C@H]1CCCc2cccnc12,CC chemokine receptor antagonist,Phase 3
+AMG-208,COc1ccc2c(OCc3nnc4ccc(nn34)-c3ccccc3)ccnc2c1,tyrosine kinase inhibitor,Phase 1
+AMG-232,CC(C)[C@@H](CS(=O)(=O)C(C)C)N1[C@@H]([C@H](C[C@](C)(CC(O)=O)C1=O)c1cccc(Cl)c1)c1ccc(Cl)cc1,MDM inhibitor,Phase 2
+AMG-487,CCOc1ccc(cc1)-n1c(nc2ncccc2c1=O)[C@@H](C)N(Cc1cccnc1)C(=O)Cc1ccc(OC(F)(F)F)cc1,CC chemokine receptor antagonist,Phase 2
+AMG-517,CC(=O)Nc1nc2c(Oc3cc(ncn3)-c3ccc(cc3)C(F)(F)F)cccc2s1,TRPV antagonist,Phase 1
+AMG-837,CC#C[C@@H](CC(O)=O)c1ccc(OCc2cccc(c2)-c2ccc(cc2)C(F)(F)F)cc1,free fatty acid receptor agonist,Phase 1
+amiloride,NC(=N)NC(=O)c1nc(Cl)c(N)nc1N,sodium channel blocker,Launched
+amineptine,OC(=O)CCCCCCNC1c2ccccc2CCc2ccccc12,dopamine receptor agonist,Withdrawn
+aminocaproic-acid,NCCCCCC(O)=O,plasminogen activator inhibitor,Launched
+aminoglutethimide,"CC[C@]1(CCC(=O)NC1=O)c1ccc(N)cc1 |&1:2,r|",glucocorticoid receptor antagonist,Launched
+aminoguanidine,NN=C(N)N,nitric oxide synthase inhibitor,Phase 3
+aminophylline,Cn1c2nc[nH]c2c(=O)n(C)c1=O,adenosine receptor antagonist,Launched
+aminosalicylate,Nc1ccc(C(O)=O)c(O)c1,cyclooxygenase inhibitor,Launched
+amiodarone,CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1,potassium channel blocker,Launched
+amiprilose,CN(C)CCCO[C@H]1[C@H](O[C@@H]2OC(C)(C)O[C@H]12)[C@H](O)CO,CD antagonist,Phase 3
+amitifadine,"Clc1ccc(cc1Cl)[C@@]12C[C@@H]1CNC2 |&1:8,&2:10|",serotonin transporter (SERT) inhibitor,Phase 3
+amitriptyline,CN(C)CCC=C1c2ccccc2CCc2ccccc12,norepinephrine inhibitor|norepinephrine reuptake inhibitor|serotonin receptor antagonist|serotoninÃ¢Â€Â“norepinephrine reuptake inhibitor (SNRI),Launched
+amlexanox,CC(C)c1ccc2oc3nc(N)c(cc3c(=O)c2c1)C(O)=O,histamine receptor modulator,Launched
+amodiaquine,CCN(CC)Cc1cc(Nc2ccnc3cc(Cl)ccc23)ccc1O,histamine receptor agonist,Launched
+amonafide,CN(C)CCN1C(=O)c2cccc3cc(N)cc(C1=O)c23,topoisomerase inhibitor,Phase 3
+amoxapine,Clc1ccc2Oc3ccccc3N=C(N3CCNCC3)c2c1 |t:13|,norepinephrine reputake inhibitor,Launched
+ampalex,O=C(N1CCCCC1)c1ccc2nccnc2c1,glutamate receptor agonist,Phase 2
+amrinone,Nc1cc(c[nH]c1=O)-c1ccncc1,phosphodiesterase inhibitor,Launched
+amsacrine,COc1cc(NS(C)(=O)=O)ccc1Nc1c2ccccc2nc2ccccc12,topoisomerase inhibitor,Launched
+amtolmetin-guacil,COc1ccccc1OC(=O)CNC(=O)Cc1ccc(C(=O)c2ccc(C)cc2)n1C,cyclooxygenase inhibitor,Launched
+amuvatinib,S=C(NCc1ccc2OCOc2c1)N1CCN(CC1)c1ncnc2c3ccccc3oc12,FLT3 inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|RAD51 inhibitor|RET tyrosine kinase inhibitor,Phase 2
+anagrelide,Clc1ccc2N=C3NC(=O)CN3Cc2c1Cl |t:5|,phosphodiesterase inhibitor,Launched
+anamorelin,CN(C)N(C)C(=O)[C@@]1(Cc2ccccc2)CCCN(C1)C(=O)[C@@H](Cc1c[nH]c2ccccc12)NC(=O)C(C)(C)N,growth hormone secretagogue receptor agonist,Phase 3
+anandamide,CCCCC\C=C/C\C=C/C\C=C/C\C=C/CCCC(=O)NCCO,cannabinoid receptor agonist,Phase 2
+anastrozole,CC(C)(C#N)c1cc(Cn2cncn2)cc(c1)C(C)(C)C#N,aromatase inhibitor,Launched
+andarine,CC(=O)Nc1ccc(OC[C@](C)(O)C(=O)Nc2ccc(c(c2)C(F)(F)F)[N+]([O-])=O)cc1,androgen receptor modulator,Phase 1
+aniracetam,COc1ccc(cc1)C(=O)N1CCCC1=O,glutamate receptor agonist,Launched
+anisodamine,"CN1[C@H]2C[C@H](O)[C@H]1C[C@H](C2)OC(=O)[C@H](CO)c1ccccc1 |a:4,6,8,13,&1:2,THB:5:4:1:7.8.9|",lipid peroxidase inhibitor,Phase 3
+apabetalone,COc1cc(OC)c2c(c1)[nH]c(nc2=O)-c1cc(C)c(OCCO)c(C)c1,apolipoprotein expression enhancer,Phase 3
+apafant,Cc1nnc2CN=C(c3cc(CCC(=O)N4CCOCC4)sc3-n12)c1ccccc1Cl |c:6|,platelet activating factor receptor antagonist,Phase 3
+apalutamide,CNC(=O)c1ccc(cc1F)N1C(=S)N(C(=O)C11CCC1)c1cnc(C#N)c(c1)C(F)(F)F,androgen receptor antagonist,Launched
+APD668,CC(C)OC(=O)N1CCC(CC1)Oc1ncnc2n(ncc12)-c1ccc(cc1F)S(C)(=O)=O,glucose dependent insulinotropic receptor agonist,Phase 1
+aphidicolin,C[C@@]1(CO)[C@H](O)CC[C@@]2(C)[C@H]1CC[C@H]1C[C@@H]3C[C@]21CC[C@]3(O)CO,RNA synthesis inhibitor,Phase 1
+API-001,Cc1cc(OCCN2CCOCC2)nn1-c1ccc2ccccc2c1,sigma receptor antagonist,Phase 2
+apixaban,COc1ccc(cc1)-n1nc(C(N)=O)c2CCN(C(=O)c12)c1ccc(cc1)N1CCCCC1=O,coagulation factor inhibitor,Launched
+apocynin,COc1cc(ccc1O)C(C)=O,NADPH oxidase inhibitor,Phase 1
+apremilast,CCOc1cc(ccc1OC)[C@@H](CS(C)(=O)=O)N1C(=O)c2cccc(NC(C)=O)c2C1=O,phosphodiesterase inhibitor,Launched
+AP26113,COc1cc(ccc1Nc1ncc(Cl)c(Nc2ccccc2P(C)(C)=O)n1)N1CCC(CC1)N(C)C,ALK tyrosine kinase receptor inhibitor,Phase 2
+arbutin,OC[C@H]1O[C@@H](Oc2ccc(O)cc2)[C@H](O)[C@@H](O)[C@@H]1O,melanin inhibitor,Phase 2/Phase 3
+arglabin,CC1=CC[C@]23O[C@@]2(C)CC[C@@H]2[C@H](OC(=O)C2=C)[C@@H]13 |t:1|,farnesyltransferase inhibitor,Launched
+aripiprazole,Clc1cccc(N2CCN(CCCCOc3ccc4CCC(=O)Nc4c3)CC2)c1Cl,serotonin receptor agonist|serotonin receptor antagonist,Launched
+arofylline,CCCn1c(=O)n(-c2ccc(Cl)cc2)c2nc[nH]c2c1=O,phosphodiesterase inhibitor,Phase 3
+ARRY-334543,C[C@@H]1COC(Nc2ccc3ncnc(Nc4ccc(OCc5nccs5)c(Cl)c4)c3c2)=N1 |c:34|,EGFR inhibitor,Phase 2/Phase 3
+AS-703026,OC[C@@H](O)CNC(=O)c1ccncc1Nc1ccc(I)cc1F,MEK inhibitor,Phase 2
+ASA-404,Cc1ccc2c(oc3c(CC(O)=O)cccc3c2=O)c1C,angiogenesis inhibitor,Phase 3
+ASC-J9,COc1ccc(\C=C\C(O)=CC(=O)\C=C\c2ccc(OC)c(OC)c2)cc1OC,androgen receptor enhancer,Phase 2
+aspirin,CC(=O)Oc1ccccc1C(O)=O,cyclooxygenase inhibitor,Launched
+asymmetrical-dimethylarginine,CN(C)C(=N)NCCC[C@H](N)C(O)=O,nitric oxide synthase inhibitor,Phase 1
+AT-7519,Clc1cccc(Cl)c1C(=O)Nc1cn[nH]c1C(=O)NC1CCNCC1,CDK inhibitor,Phase 2
+AT-9283,O=C(NC1CC1)Nc1c[nH]nc1-c1nc2ccc(CN3CCOCC3)cc2[nH]1,Aurora kinase inhibitor|JAK inhibitor,Phase 2
+ataluren,OC(=O)c1cccc(c1)-c1noc(n1)-c1ccccc1F,CFTR channel agonist|dystrophin stimulant,Launched
+atenolol-(+/-),"CC(C)NC[C@@H](O)COc1ccc(CC(N)=O)cc1 |&1:5,r|",adrenergic receptor antagonist,Launched
+atipamezole,CCC1(Cc2ccccc2C1)c1cnc[nH]1,adrenergic receptor antagonist,Launched
+ATN-161,CC(=O)N1CCC[C@H]1C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N[C@@H](CO)C(=O)N[C@@H](CS)C(=O)N[C@@H](CC(N)=O)C(N)=O,integrin antagonist,Phase 2
+atomoxetine,CNCC[C@@H](Oc1ccccc1C)c1ccccc1,norepinephrine transporter inhibitor,Launched
+atorvastatin,CC(C)c1c(C(=O)Nc2ccccc2)c(c(-c2ccc(F)cc2)n1CC[C@@H](O)C[C@@H](O)CC(O)=O)-c1ccccc1,HMGCR inhibitor,Launched
+atovaquone,"Clc1ccc(cc1)[C@H]1CC[C@@H](CC1)[C@H]1C(=O)C(=O)c2ccccc2C1=O |a:7,10,&1:13,wU:7.7,wD:10.14,13.15,(-11.75,6.01,;-10.68,5.39,;-10.68,3.85,;-9.35,3.08,;-8.02,3.85,;-8.01,5.39,;-9.35,6.16,;-6.68,3.08,;-5.35,3.85,;-4.01,3.08,;-4.01,1.54,;-5.35,.77,;-6.68,1.54,;-2.68,.77,;-2.68,-.77,;-3.75,-1.39,;-1.33,-1.54,;-1.33,-2.77,;,-.77,;1.33,-1.54,;2.66,-.77,;2.66,.77,;1.33,1.54,;,.77,;-1.33,1.54,;-1.33,2.77,)|",mitochondrial electron transport inhibitor,Launched
+atrasentan,CCCCN(CCCC)C(=O)CN1C[C@@H]([C@H]([C@@H]1c1ccc(OC)cc1)C(O)=O)c1ccc2OCOc2c1,endothelin receptor antagonist,Phase 3
+AT13387,CC(C)c1cc(C(=O)N2Cc3ccc(CN4CCN(C)CC4)cc3C2)c(O)cc1O,HSP inhibitor,Phase 2
+AV-412,CN1CCN(CC1)C(C)(C)C#Cc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)C=C,protein tyrosine kinase inhibitor,Phase 1
+AV-608,FC(F)(F)c1cc(cc(c1)C(F)(F)F)C(=O)N1CC[C@@H](C[C@H]1Cc1ccc(Cl)cc1)NC(=O)c1ccnc2ccccc12,tachykinin antagonist,Phase 2
+avagacestat,NC(=O)[C@@H](CCC(F)(F)F)N(Cc1ccc(cc1F)-c1ncon1)S(=O)(=O)c1ccc(Cl)cc1,gamma secretase inhibitor,Phase 2
+avanafil,COc1ccc(CNc2nc(ncc2C(=O)NCc2ncccn2)N2CCC[C@H]2CO)cc1Cl,phosphodiesterase inhibitor,Launched
+avasimibe,CC(C)c1cc(C(C)C)c(CC(=O)NS(=O)(=O)Oc2c(cccc2C(C)C)C(C)C)c(c1)C(C)C,ACAT inhibitor,Phase 3
+AVL-292,COCCOc1ccc(Nc2ncc(F)c(Nc3cccc(NC(=O)C=C)c3)n2)cc1,Bruton's tyrosine kinase (BTK) inhibitor,Phase 2
+AVN-944,CC[C@H](CC#N)OC(=O)N[C@@H](C)c1cccc(NC(=O)Nc2ccc(-c3cnco3)c(OC)c2)c1,inosine monophosphate dehydrogenase inhibitor,Phase 2
+AZ-628,Cc1ccc(NC(=O)c2cccc(c2)C(C)(C)C#N)cc1Nc1ccc2ncn(C)c(=O)c2c1,RAF inhibitor,Preclinical
+azathioprine,Cn1cnc(c1Sc1ncnc2nc[nH]c12)[N+]([O-])=O,dehydrogenase inhibitor,Launched
+AZD1208,N[C@@H]1CCCN(C1)c1c(\C=C2/SC(=O)NC2=O)cccc1-c1ccccc1,Pim kinase inhibitor,Phase 1
+AZD1480,C[C@H](Nc1ncc(Cl)c(Nc2cc(C)n[nH]2)n1)c1ncc(F)cn1,JAK inhibitor,Phase 1
+AZD1981,CC(=O)Nc1cccc2n(CC(O)=O)c(C)c(Sc3ccc(Cl)cc3)c12,CRTH receptor antagonist,Phase 2
+AZD2014,CNC(=O)c1cccc(c1)-c1ccc2c(nc(nc2n1)N1CCOC[C@@H]1C)N1CCOC[C@@H]1C,mTOR inhibitor,Phase 2
+AZD3514,CC(=O)N1CCN(CCOc2ccc(cc2)C2CCN(CC2)C2=Nn3c(CC2)nnc3C(F)(F)F)CC1 |t:24|,androgen receptor modulator,Phase 1
+AZD4547,COc1cc(CCc2cc(NC(=O)c3ccc(cc3)N3C[C@H](C)N[C@H](C)C3)[nH]n2)cc(OC)c1,FGFR inhibitor,Phase 2/Phase 3
+AZD5363,NC1(CCN(CC1)c1ncnc2[nH]ccc12)C(=O)N[C@@H](CCO)c1ccc(Cl)cc1,AKT inhibitor,Phase 3
+AZD5438,CC(C)n1c(C)ncc1-c1ccnc(Nc2ccc(cc2)S(C)(=O)=O)n1,CDK inhibitor,Phase 1
+AZD7687,Cc1nc(C)c(nc1C(N)=O)-c1ccc(cc1)[C@H]1CC[C@H](CC(O)=O)CC1 |r|,diacylglycerol O acyltransferase inhibitor,Phase 1
+AZD7762,NC(=O)Nc1cc(sc1C(=O)N[C@H]1CCCNC1)-c1cccc(F)c1,CHK inhibitor,Phase 1
+AZD8330,Cc1cc(C(=O)NOCCO)c(Nc2ccc(I)cc2F)n(C)c1=O,MEK inhibitor,Phase 1
+AZD8931,CNC(=O)CN1CCC(CC1)Oc1cc2c(Nc3cccc(Cl)c3F)ncnc2cc1OC,EGFR inhibitor,Phase 2
+AZD9668,Cc1c(cc(C(=O)NCc2ccc(cn2)S(C)(=O)=O)c(=O)n1-c1cccc(c1)C(F)(F)F)-c1ccnn1C,elastase inhibitor,Phase 2
+azelaic-acid,OC(=O)CCCCCCCC(O)=O,tyrosinase inhibitor,Launched
+azelastine,CN1CCC[C@@H](CC1)n1nc(Cc2ccc(Cl)cc2)c2ccccc2c1=O |&1:5|,histamine receptor antagonist,Launched
+balaglitazone,Cn1c(COc2ccc(C[C@H]3SC(=O)NC3=O)cc2)nc2ccccc2c1=O |r|,insulin sensitizer|PPAR receptor partial agonist,Phase 3
+balapiravir,CC(C)C(=O)OC[C@]1(O[C@H]([C@H](OC(=O)C(C)C)[C@@H]1OC(=O)C(C)C)n1ccc(N)nc1=O)N=[N+]=[N-],RNA polymerase inhibitor,Phase 2
+balicatib,CCCN1CCN(CC1)c1ccc(cc1)C(=O)NC1(CCCCC1)C(=O)NCC#N,cathepsin inhibitor,Phase 2
+bambuterol,CN(C)C(=O)Oc1cc(OC(=O)N(C)C)cc(c1)C(O)CNC(C)(C)C,adrenergic receptor agonist,Launched
+barasertib,CCN(CCCOc1ccc2c(Nc3cc(CC(=O)Nc4cccc(F)c4)n[nH]3)ncnc2c1)CCOP(O)(O)=O,Aurora kinase inhibitor,Phase 2/Phase 3
+baricitinib,CCS(=O)(=O)N1CC(CC#N)(C1)n1cc(cn1)-c1ncnc2[nH]ccc12,JAK inhibitor,Launched
+basimglurant,Cc1nc(C#Cc2ccnc(Cl)c2)c(C)n1-c1ccc(F)cc1,glutamate receptor antagonist,Phase 2
+bavisant,O=C(N1CCN(CC1)C1CC1)c1ccc(CN2CCOCC2)cc1,histamine receptor antagonist,Phase 2
+BAY-K-8644-(+/-),"COC(=O)C1=C(C)NC(C)=C([C@@H]1c1ccccc1C(F)(F)F)[N+]([O-])=O |r,c:4,9|",L-type calcium channel blocker,Preclinical
+BAY-87-2243,Cc1cc(nn1Cc1ccnc(c1)N1CCN(CC1)C1CC1)-c1nc(no1)-c1ccc(OC(F)(F)F)cc1,hypoxia inducible factor inhibitor,Phase 1
+bazedoxifene,Cc1c(-c2ccc(O)cc2)n(Cc2ccc(OCCN3CCCCCC3)cc2)c2ccc(O)cc12,selective estrogen receptor modulator (SERM),Launched
+BCI-540,Cc1oc2nc3CCCCc3c(NC(=O)CN3CCCC3=O)c2c1C,glutamate receptor agonist,Phase 2
+belinostat,ONC(=O)\C=C\c1cccc(c1)S(=O)(=O)Nc1ccccc1,HDAC inhibitor,Launched
+bemegride,CCC1(C)CC(=O)NC(=O)C1,chemoreceptor agonist,Launched
+benazepril,CCOC(=O)[C@H](CCc1ccccc1)N[C@H]1CCc2ccccc2N(CC(O)=O)C1=O,angiotensin converting enzyme inhibitor,Launched
+bendamustine,Cn1c(CCCC(O)=O)nc2cc(ccc12)N(CCCl)CCCl,DNA inhibitor,Launched
+bendroflumethiazide,"NS(=O)(=O)c1cc2c(N[C@@H](Cc3ccccc3)NS2(=O)=O)cc1C(F)(F)F |&1:9,r|",sodium/potassium/chloride transporter inhibitor,Launched
+benzbromarone,CCc1oc2ccccc2c1C(=O)c1cc(Br)c(O)c(Br)c1,chloride channel blocker,Launched
+benzthiazide,NS(=O)(=O)c1cc2c(NC(NS2(=O)=O)=CSCc2ccccc2)cc1Cl,carbonic anhydrase inhibitor,Launched
+benzydamine,CN(C)CCCOc1nn(Cc2ccccc2)c2ccccc12,prostanoid receptor antagonist,Launched
+benzylpenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(O)=O,penicillin binding protein inhibitor,Launched
+bepotastine,OC(=O)CCCN1CCC(CC1)O[C@@H](c1ccc(Cl)cc1)c1ccccn1,histamine receptor antagonist,Launched
+berberine,COc1ccc2cc3-c4cc5OCOc5cc4CC[n+]3cc2c1OC,LDL receptor activator,Launched
+betahistine,CNCCc1ccccn1,histamine receptor agonist|histamine receptor antagonist,Launched
+betrixaban,COc1ccc(NC(=O)c2ccc(cc2)C(=N)N(C)C)c(c1)C(=O)Nc1ccc(Cl)cn1,coagulation factor inhibitor,Launched
+bevirimat-dimeglumine,CC(=C)[C@@H]1CC[C@@]2(CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](OC(=O)CC(C)(C)C(O)=O)C(C)(C)[C@@H]5CC[C@@]34C)[C@@H]12)C(O)=O,HIV capsid assembly inhibitor,Phase 2
+bexarotene,Cc1cc2c(cc1C(=C)c1ccc(cc1)C(O)=O)C(C)(C)CCC2(C)C,retinoid receptor agonist,Launched
+bezafibrate,CC(C)(Oc1ccc(CCNC(=O)c2ccc(Cl)cc2)cc1)C(O)=O,PPAR receptor agonist,Launched
+BI-2536,CC[C@H]1N(C2CCCC2)c2nc(Nc3ccc(cc3OC)C(=O)NC3CCN(C)CC3)ncc2N(C)C1=O,PLK inhibitor,Phase 2
+BIBX-1382,CN1CCC(CC1)Nc1ncc2ncnc(Nc3ccc(F)c(Cl)c3)c2n1,EGFR inhibitor,Phase 1
+bicalutamide,CC(O)(CS(=O)(=O)c1ccc(F)cc1)C(=O)Nc1ccc(C#N)c(c1)C(F)(F)F |&1:1|,androgen receptor antagonist,Launched
+bifemelane,CNCCCCOc1ccccc1Cc1ccccc1,acetylcholine release enhancer,Launched
+bifonazole,"c1cn(cn1)[C@@H](c1ccccc1)c1ccc(cc1)-c1ccccc1 |&1:5,r|",sterol demethylase inhibitor,Launched
+BIIB021,COc1c(C)cnc(Cn2cnc3c(Cl)nc(N)nc23)c1C,HSP inhibitor,Phase 2
+bindarit,CC(C)(OCc1nn(Cc2ccccc2)c2ccccc12)C(O)=O,NFkB pathway inhibitor,Phase 2
+binimetinib,Cn1cnc2c(F)c(Nc3ccc(Br)cc3F)c(cc12)C(=O)NOCCO,MEK inhibitor,Launched
+birinapant,CC[C@H](NC(=O)[C@H](C)NC)C(=O)N1C[C@@H](O)C[C@H]1Cc1c([nH]c2cc(F)ccc12)-c1[nH]c2cc(F)ccc2c1C[C@@H]1C[C@H](O)CN1C(=O)[C@H](CC)NC(=O)[C@H](C)NC,XIAP inhibitor,Phase 2
+bisoprolol,CC(C)NC[C@@H](O)COc1ccc(COCCOC(C)C)cc1 |&1:5|,adrenergic receptor antagonist,Launched
+bitopertin,C[C@H](Oc1ccc(cc1C(=O)N1CCN(CC1)c1ncc(cc1F)C(F)(F)F)S(C)(=O)=O)C(F)(F)F,glycine transporter inhibitor,Phase 3
+blonanserin,CCN1CCN(CC1)c1cc(-c2ccc(F)cc2)c2CCCCCCc2n1,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+BMS-299897,C[C@@H](N(c1cc(F)ccc1F)S(=O)(=O)c1ccc(Cl)cc1)c1ccc(F)cc1CCCC(O)=O,gamma secretase inhibitor,Phase 1
+BMS-599626,Cc1c(NC(=O)OC[C@@H]2COCCN2)cn2ncnc(Nc3ccc4n(Cc5cccc(F)c5)ncc4c3)c12,EGFR inhibitor|protein tyrosine kinase inhibitor,Phase 1
+BMS-707035,Cn1c(nc(C(=O)NCc2ccc(F)cc2)c(O)c1=O)N1CCCCS1(=O)=O,HIV integrase inhibitor,Phase 2
+BMS-777607,CCOc1ccn(-c2ccc(F)cc2)c(=O)c1C(=O)Nc1ccc(Oc2ccnc(N)c2Cl)c(F)c1,AXL kinase inhibitor|c-Met inhibitor|FLT3 inhibitor|hepatocyte growth factor receptor inhibitor|macrophage migration inhibiting factor inhibitor|tyrosine kinase inhibitor,Phase 1/Phase 2
+BMY-14802,O[C@@H](CCCN1CCN(CC1)c1ncc(F)cn1)c1ccc(F)cc1 |&1:1|,sigma receptor antagonist,Phase 2
+bortezomib,CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O,NFkB pathway inhibitor|proteasome inhibitor,Launched
+bosentan,COc1ccccc1Oc1c(NS(=O)(=O)c2ccc(cc2)C(C)(C)C)nc(nc1OCCO)-c1ncccn1,endothelin receptor antagonist,Launched
+bosutinib,COc1cc(Nc2c(cnc3cc(OCCCN4CCN(C)CC4)c(OC)cc23)C#N)c(Cl)cc1Cl,Abl kinase inhibitor|Bcr-Abl kinase inhibitor|SRC inhibitor,Launched
+brequinar,Cc1c(nc2ccc(F)cc2c1C(O)=O)-c1ccc(cc1)-c1ccccc1F,dihydroorotate dehydrogenase inhibitor,Phase 2
+bretazenil,CC(C)(C)OC(=O)c1ncn-2c1[C@@H]1CCCN1C(=O)c1c(Br)cccc-21,GABA benzodiazepine site receptor partial agonist,Phase 2
+brexpiprazole,O=c1ccc2ccc(OCCCCN3CCN(CC3)c3cccc4sccc34)cc2[nH]1,dopamine receptor partial agonist,Launched
+brivanib,C[C@@H](O)COc1cn2ncnc(Oc3ccc4[nH]c(C)cc4c3F)c2c1C,FGFR inhibitor|VEGFR inhibitor,Phase 3
+brivudine,"OC[C@H]1O[C@H](C[C@@H]1O)n1cc(\C=C\Br)c(=O)[nH]c1=O |a:2,4,&1:6|",DNA directed DNA polymerase inhibitor,Launched
+bropirimine,Nc1nc(=O)c(Br)c([nH]1)-c1ccccc1,interferon inducer,Phase 3
+broxuridine,OC[C@H]1O[C@H](C[C@@H]1O)n1cc(Br)c(=O)[nH]c1=O,antimetabolite,Phase 2
+bruceantin,"COC(=O)[C@]12OC[C@@]34[C@H]1[C@@H](OC(=O)\C=C(/C)C(C)C)C(=O)O[C@@H]3C[C@H]1[C@@H](C)C(=O)C(=O)C[C@]1(C)[C@H]4[C@@H](O)[C@@H]2O |a:4,7,8,9,22,24,32,34,35,37,&1:25|",protein synthesis inhibitor,Phase 2
+BTS-54505,CC(C)C[C@@H](N)C1(CCC1)c1ccc(Cl)cc1 |&1:4|,dopamine reuptake inhibitor,Withdrawn
+budipine,CC(C)(C)N1CCC(CC1)(c1ccccc1)c1ccccc1,glutamate receptor antagonist,Launched
+buflomedil,COc1cc(OC)c(C(=O)CCCN2CCCC2)c(OC)c1,adrenergic receptor antagonist|calcium channel blocker,Launched
+bumetanide,CCCCNc1cc(cc(c1Oc1ccccc1)S(N)(=O)=O)C(O)=O,solute carrier family member inhibitor,Launched
+buparlisib,Nc1cc(c(cn1)-c1cc(nc(n1)N1CCOCC1)N1CCOCC1)C(F)(F)F,PI3K inhibitor,Phase 3
+buspirone,O=C1CC2(CCCC2)CC(=O)N1CCCCN1CCN(CC1)c1ncccn1,serotonin receptor agonist,Launched
+busulfan,CS(=O)(=O)OCCCCOS(C)(=O)=O,DNA inhibitor,Launched
+BVD-523,CC(C)Nc1cc(-c2c[nH]c(c2)C(=O)N[C@H](CO)c2cccc(Cl)c2)c(Cl)cn1,MAP kinase inhibitor,Phase 2
+cabaletta,OC[C@H]1O[C@H](O[C@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)[C@H](O)[C@@H](O)[C@@H]1O,pharmacological chaperone,Phase 2
+cabergoline,CCNC(=O)N(CCCN(C)C)C(=O)[C@@H]1C[C@H]2[C@@H](Cc3c[nH]c4cccc2c34)N(CC=C)C1,dopamine receptor agonist,Launched
+cabozantinib,COc1cc2nccc(Oc3ccc(NC(=O)C4(CC4)C(=O)Nc4ccc(F)cc4)cc3)c2cc1OC,RET tyrosine kinase inhibitor|VEGFR inhibitor,Launched
+caffeine,Cn1cnc2n(C)c(=O)n(C)c(=O)c12,adenosine receptor antagonist|phosphodiesterase inhibitor,Launched
+camicinal,C[C@H]1CN(Cc2ccc(CC(=O)N3CCC(CC3)Nc3cccc(F)c3)cc2)CCN1,motilin receptor agonist,Phase 2
+camostat-mesilate,CN(C)C(=O)COC(=O)Cc1ccc(OC(=O)c2ccc(NC(N)=N)cc2)cc1,protease inhibitor,Launched
+camptothecin,CC[C@@]1(O)C(=O)OCc2c1cc1-c3nc4ccccc4cc3Cn1c2=O,topoisomerase inhibitor,Phase 3
+canagliflozin,Cc1ccc(cc1Cc1ccc(s1)-c1ccc(F)cc1)[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,sodium/glucose cotransporter inhibitor,Launched
+candesartan,CCOc1nc2cccc(C(O)=O)c2n1Cc1ccc(cc1)-c1ccccc1-c1nn[nH]n1,angiotensin receptor antagonist,Launched
+canertinib,Fc1ccc(Nc2ncnc3cc(OCCCN4CCOCC4)c(NC(=O)C=C)cc23)cc1Cl,EGFR inhibitor,Phase 3
+capsaicin,COc1cc(CNC(=O)CCCC\C=C\C(C)C)ccc1O,TRPV agonist,Launched
+carbachol,C[N+](C)(C)CCOC(N)=O,cholinergic receptor agonist,Launched
+carbamazepine,NC(=O)N1c2ccccc2C=Cc2ccccc12 |c:11|,carboxamide antiepileptic,Launched
+carbimazole,CCOC(=O)n1ccn(C)c1=S,antithyroid agent,Launched
+carfilzomib,CC(C)C[C@H](NC(=O)[C@H](CCc1ccccc1)NC(=O)CN1CCOCC1)C(=O)N[C@@H](Cc1ccccc1)C(=O)N[C@@H](CC(C)C)C(=O)[C@@]1(C)CO1,proteasome inhibitor,Launched
+carglumic-acid,NC(=O)N[C@@H](CCC(O)=O)C(O)=O,carbamoyl phosphate synthase activator,Launched
+cariporide,CC(C)c1ccc(cc1S(C)(=O)=O)C(=O)N=C(N)N,sodium/hydrogen exchanger inhibitor,Phase 3
+cariprazine,CN(C)C(=O)N[C@H]1CC[C@H](CCN2CCN(CC2)c2cccc(Cl)c2Cl)CC1 |r|,dopamine receptor antagonist,Launched
+carprofen,"C[C@@H](C(O)=O)c1ccc2c(c1)[nH]c1ccc(Cl)cc21 |&1:1,r|",cyclooxygenase inhibitor,Launched
+castanospermine,O[C@H]1CCN2C[C@H](O)[C@@H](O)[C@H](O)[C@@H]12,glucosidase inhibitor,Phase 2
+CB-10-277,CN(C)\N=N\c1ccc(cc1)C(O)=O,DNA synthesis inhibitor,Phase 1
+CC-930,O[C@H]1CC[C@@H](CC1)Nc1ncc2nc(Nc3c(F)cc(F)cc3F)n([C@H]3CCOC3)c2n1,JNK inhibitor,Phase 2
+cediranib,COc1cc2c(Oc3ccc4[nH]c(C)cc4c3F)ncnc2cc1OCCCN1CCCC1,KIT inhibitor|VEGFR inhibitor,Phase 3
+cefdinir,Nc1nc(cs1)C(=N\O)\C(=O)N[C@H]1[C@H]2SCC(C=C)=C(N2C1=O)C(O)=O |c:19|,bacterial cell wall synthesis inhibitor,Launched
+cefepime,"CO\N=C(\C(=O)N[C@H]1[C@H]2SCC(C[N+]3(C)CCCC3)=C(N2C1=O)C(O)=O)c1csc(N)n1 |&1:7,&2:8,c:19|",bacterial cell wall synthesis inhibitor,Launched
+cefoperazone,CCN1CCN(C(=O)N[C@@H](C(=O)N[C@H]2[C@H]3SCC(CSc4nnnn4C)=C(N3C2=O)C(O)=O)c2ccc(O)cc2)C(=O)C1=O |c:26|,bacterial cell wall synthesis inhibitor,Launched
+cefotetan,"CO[C@]1(NC(=O)C2SC(S2)=C(C(N)=O)C(O)=O)[C@H]2SCC(CSc3nnnn3C)=C(N2C1=O)C(O)=O |a:2,&1:17,c:30|",bacterial cell wall synthesis inhibitor,Launched
+cefozopran,CO\N=C(/C(=O)N[C@H]1[C@H]2SCC(C[n+]3ccn4ncccc34)=C(N2C1=O)C(O)=O)c1nsc(N)n1 |c:23|,bacterial cell wall synthesis inhibitor,Launched
+celecoxib,Cc1ccc(cc1)-c1cc(nn1-c1ccc(cc1)S(N)(=O)=O)C(F)(F)F,cyclooxygenase inhibitor,Launched
+CEP-32496,COc1cc2ncnc(Oc3cccc(NC(=O)Nc4cc(on4)C(C)(C)C(F)(F)F)c3)c2cc1OC,RAF inhibitor,Phase 1/Phase 2
+CEP-37440,CNC(=O)c1ccccc1Nc1nc(Nc2ccc3C[C@H](CCCc3c2OC)N2CCN(CCO)CC2)ncc1Cl,ALK tyrosine kinase receptor inhibitor,Phase 1
+cepharanthine,COc1ccc2C[C@H]3N(C)CCc4cc(OC)c(Oc5c6OCOc6cc6CCN(C)[C@@H](Cc7ccc(Oc1c2)cc7)c56)cc34,NFkB pathway inhibitor,Phase 2
+CGP-12177,CC(C)(C)NC[C@@H](O)COc1cccc2[nH]c(=O)[nH]c12 |&1:6|,adrenergic receptor agonist,Phase 1
+CGS-20625,COc1ccc(cc1)-n1[nH]c2c3CCCCCc3ncc2c1=O,benzodiazepine receptor agonist|GABA benzodiazepine site receptor partial agonist,Phase 1
+chlorambucil,OC(=O)CCCc1ccc(cc1)N(CCCl)CCCl,DNA inhibitor,Launched
+chlormezanone,"CN1[C@@H](c2ccc(Cl)cc2)S(=O)(=O)CCC1=O |&1:2,r|",GABA receptor modulator,Withdrawn
+chloroquine,CCN(CC)CCC[C@@H](C)Nc1ccnc2cc(Cl)ccc12 |&1:8|,antimalarial agent,Launched
+chloroxine,Oc1c(Cl)cc(Cl)c2cccnc12,opioid receptor antagonist,Launched
+chlorpromazine,CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc12,dopamine receptor antagonist,Launched
+chlorpropamide,CCCNC(=O)NS(=O)(=O)c1ccc(Cl)cc1,ATP channel blocker,Launched
+chlorthalidone,"NS(=O)(=O)c1cc(ccc1Cl)[C@@]1(O)NC(=O)c2ccccc12 |&1:11,r|",carbonic anhydrase inhibitor,Launched
+cholic-acid,C[C@H](CCC(O)=O)[C@H]1CC[C@H]2[C@@H]3[C@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C,bile acid,Launched
+chromium-picolinate,O=C(O[Cr](OC(=O)c1ccccn1)OC(=O)c1ccccn1)c1ccccn1,insulin sensitizer,Launched
+chrysin,Oc1cc(O)c2c(c1)oc(cc2=O)-c1ccccc1,breast cancer resistance protein inhibitor,Phase 1
+CI-966,OC(=O)C1=CCCN(CCOC(c2ccc(cc2)C(F)(F)F)c2ccc(cc2)C(F)(F)F)C1 |t:3|,GAT inhibitor,Phase 1
+CI-976,CCCCCCCCCCC(C)(C)C(=O)Nc1c(OC)cc(OC)cc1OC,ACAT inhibitor,Phase 1
+cianidanol,O[C@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1ccc(O)c(O)c1,fatty acid synthase inhibitor,Withdrawn
+ciclesonide,"CC(C)C(=O)OCC(=O)[C@@]12O[C@@H](O[C@@H]1C[C@H]1[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@H]3[C@@H](O)C[C@]21C)C1CCCCC1 |c:24,t:20|",glucocorticoid receptor agonist,Launched
+ciglitazone,CC1(COc2ccc(C[C@H]3SC(=O)NC3=O)cc2)CCCCC1 |r|,PPAR receptor agonist,Phase 2
+cilengitide,CC(C)[C@@H]1N(C)C(=O)[C@@H](Cc2ccccc2)NC(=O)[C@H](CC(O)=O)NC(=O)CNC(=O)[C@H](CCCNC(N)=N)NC1=O,integrin antagonist,Phase 3
+cilostazol,O=C1CCc2cc(OCCCCc3nnnn3C3CCCCC3)ccc2N1,phosphodiesterase inhibitor,Launched
+cimetidine,CN\C(NCCSCc1[nH]cnc1C)=N/C#N,histamine receptor antagonist,Launched
+cinaciguat,OC(=O)CCCCN(CCc1ccccc1OCc1ccc(CCc2ccccc2)cc1)Cc1ccc(cc1)C(O)=O,guanylate cyclase activator,Phase 2
+cinepazide,COc1cc(\C=C\C(=O)N2CCN(CC(=O)N3CCCC3)CC2)cc(OC)c1OC,calcium channel activator,Withdrawn
+cinnarazine,C(\C=C\c1ccccc1)N1CCN(CC1)C(c1ccccc1)c1ccccc1,calcium channel blocker,Launched
+cinoxacin,CCn1nc(C(O)=O)c(=O)c2cc3OCOc3cc12,topoisomerase inhibitor,Launched
+ciprofloxacin,OC(=O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,bacterial DNA gyrase inhibitor,Launched
+cisatracurium,COc1ccc(C[C@@H]2c3cc(OC)c(OC)cc3CC[N@+]2(C)CCC(=O)OCCCCCOC(=O)CC[N@@+]2(C)CCc3cc(OC)c(OC)cc3[C@H]2Cc2ccc(OC)c(OC)c2)cc1OC,acetylcholine receptor antagonist,Launched
+citalopram,CN(C)CCC[C@]1(OCc2cc(ccc12)C#N)c1ccc(F)cc1 |&1:6|,selective serotonin reuptake inhibitor (SSRI),Launched
+CL-218872,Cc1nnc2ccc(nn12)-c1cccc(c1)C(F)(F)F,benzodiazepine receptor agonist,Phase 1
+cladribine,Nc1nc(Cl)nc2n(cnc12)[C@H]1C[C@H](O)[C@@H](CO)O1,adenosine deaminase inhibitor|ribonucleotide reductase inhibitor,Launched
+clemizole,Clc1ccc(Cn2c(CN3CCCC3)nc3ccccc23)cc1,HCV inhibitor,Launched
+climbazole,"CC(C)(C)C(=O)[C@@H](Oc1ccc(Cl)cc1)n1ccnc1 |&1:6,r|",enzyme inducer,Launched
+clinofibrate,"CCC(C)(Oc1ccc(cc1)C1(CCCCC1)c1ccc(O[C@](C)(CC)C(O)=O)cc1)C(O)=O |&1:22,&2:2,r|",lipase clearing factor inhibitor,Launched
+clioquinol,Oc1c(I)cc(Cl)c2cccnc12,chelating agent,Withdrawn
+clofarabine,Nc1nc(Cl)nc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1F,ribonucleotide reductase inhibitor,Launched
+clofazimine,CC(C)\N=c1/cc2n(-c3ccc(Cl)cc3)c3ccccc3nc2cc1Nc1ccc(Cl)cc1,GK0582 inhibitor,Launched
+clofibrate,CCOC(=O)C(C)(C)Oc1ccc(Cl)cc1,PPAR receptor agonist,Launched
+clofibric-acid,CC(C)(Oc1ccc(Cl)cc1)C(O)=O,PPAR receptor agonist,Launched
+clofoctol,CC(C)(C)CC(C)(C)c1ccc(O)c(Cc2ccc(Cl)cc2Cl)c1,protein synthesis inhibitor,Launched
+clomethiazole,Cc1ncsc1CCCl,GABA receptor antagonist|GABA receptor modulator,Launched
+clomifene,CCN(CC)CCOc1ccc(cc1)C(=C(/Cl)c1ccccc1)\c1ccccc1,estrogen receptor antagonist,Launched
+clomipramine,CN(C)CCCN1c2ccccc2CCc2ccc(Cl)cc12,serotonin transporter (SERT) inhibitor,Launched
+clonidine,Clc1cccc(Cl)c1NC1=NCCN1 |t:10|,adrenergic receptor agonist,Launched
+clotrimazole,Clc1ccccc1C(c1ccccc1)(c1ccccc1)n1ccnc1,cytochrome P450 inhibitor|imidazoline receptor ligand,Launched
+clozapine,CN1CCN(CC1)C1=Nc2cc(Cl)ccc2Nc2ccccc12 |t:8|,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+CNQX,[O-][N+](=O)c1cc2[nH]c(=O)c(=O)[nH]c2cc1C#N,glutamate receptor antagonist,Phase 1
+CO-102862,NC(=O)N\N=C\c1ccc(Oc2ccc(F)cc2)cc1,sodium channel blocker,Phase 1
+cobicistat,CC(C)c1nc(CN(C)C(=O)N[C@@H](CCN2CCOCC2)C(=O)N[C@H](CC[C@H](Cc2ccccc2)NC(=O)OCc2cncs2)Cc2ccccc2)cs1,cytochrome P450 inhibitor,Launched
+cobimetinib,OC1(CN(C1)C(=O)c1ccc(F)c(F)c1Nc1ccc(I)cc1F)[C@@H]1CCCCN1,MEK inhibitor,Launched
+colchicine,COc1cc2CC[C@H](NC(C)=O)c3cc(=O)c(OC)ccc3-c2c(OC)c1OC,microtubule inhibitor,Launched
+colforsin-daproate,CN(C)CCC(=O)O[C@@H]1[C@H](OC(C)=O)[C@@]2(C)O[C@](C)(CC(=O)[C@]2(O)[C@@]2(C)[C@@H](O)CCC(C)(C)[C@H]12)C=C,adenylyl cyclase activator,Launched
+combretastatin-A-4,COc1ccc(\C=C/c2cc(OC)c(OC)c(OC)c2)cc1O,tubulin polymerization inhibitor,Phase 2
+conivaptan,Cc1nc-2c(CCN(C(=O)c3ccc(NC(=O)c4ccccc4-c4ccccc4)cc3)c3ccccc-23)[nH]1,vasopressin receptor antagonist,Launched
+cordycepin,Nc1ncnc2n(cnc12)[C@@H]1O[C@H](CO)C[C@H]1O,DNA inhibitor,Phase 1/Phase 2
+CP-724714,COCC(=O)NC\C=C\c1ccc2ncnc(Nc3ccc(Oc4ccc(C)nc4)c(C)c3)c2c1,EGFR inhibitor|protein tyrosine kinase inhibitor,Phase 2
+"CP-945,598",CCNC1(CCN(CC1)c1ncnc2n(c(nc12)-c1ccccc1Cl)-c1ccc(Cl)cc1)C(N)=O,cannabinoid receptor antagonist,Phase 3
+CPI-1189,CC(=O)Nc1ccc(cc1)C(=O)NC(C)(C)C,tumor necrosis factor release inhibitor,Phase 2
+CPI-613,"OC(=O)CCCC[C@@H](CCSCc1ccccc1)SCc1ccccc1 |&1:7,r|",pyruvate dehydrogenase inhibitor,Phase 3
+crizotinib,C[C@@H](Oc1cc(cnc1N)-c1cnn(c1)C1CCNCC1)c1c(Cl)ccc(F)c1Cl,ALK tyrosine kinase receptor inhibitor,Launched
+cromakalim,CC1(C)Oc2ccc(cc2[C@H]([C@@H]1O)N1CCCC1=O)C#N.CC1(C)Oc2ccc(cc2[C@@H]([C@H]1O)N1CCCC1=O)C#N,,Phase 2
+cromoglicic-acid,OC(COc1cccc2oc(cc(=O)c12)C(O)=O)COc1cccc2oc(cc(=O)c12)C(O)=O,immunosuppressant,Launched
+CT-7758,OC(=O)[C@H](Cc1ccc(Nc2nccc3ccncc23)cc1)NC1=C(Br)C(=O)C11CCCCC1 |c:26|,integrin antagonist,Phase 2
+CTS-1027,ONC(=O)C1(CS(=O)(=O)c2ccc(Oc3ccc(Cl)cc3)cc2)CCOCC1,metalloproteinase inhibitor,Phase 2
+curcumin,COc1cc(\C=C\C(O)=CC(=O)\C=C\c2ccc(O)c(OC)c2)ccc1O,cyclooxygenase inhibitor|histone acetyltransferase inhibitor|lipoxygenase inhibitor|NFkB pathway inhibitor,Launched
+cutamesine,COc1ccc(CCN2CCN(CCCc3ccccc3)CC2)cc1OC,sigma receptor agonist,Phase 2
+CX-4945,OC(=O)c1ccc2c(c1)nc(Nc1cccc(Cl)c1)c1ccncc21,casein kinase inhibitor,Phase 1/Phase 2
+CX-516,O=C(N1CCCCC1)c1ccc2OCOc2c1,glutamate receptor modulator,Phase 2/Phase 3
+CX-5461,CN1CCCN(CC1)c1ccc2c(n1)n1c3ccccc3sc1c(C(=O)NCc1cnc(C)cn1)c2=O,RNA polymerase inhibitor,Phase 1
+cyclizine,CN1CCN(CC1)C(c1ccccc1)c1ccccc1,histamine receptor modulator,Launched
+cyclobenzaprine,CN(C)CCC=C1c2ccccc2C=Cc2ccccc12 |c:14|,adrenergic receptor agonist|serotonin receptor agonist,Launched
+cyproheptadine,CN1CCC(CC1)=C1c2ccccc2C=Cc2ccccc12 |c:16|,histamine receptor antagonist,Launched
+CYT-997,CCC[C@H](Nc1nc(ncc1C)-c1ccc(NC(=O)NCC)c(OC)c1)c1cccnc1,tubulin polymerization inhibitor,Phase 2
+cytarabine,Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)c(=O)n1,ribonucleotide reductase inhibitor,Launched
+cyt387,O=C(NCC#N)c1ccc(cc1)-c1ccnc(Nc2ccc(cc2)N2CCOCC2)n1,JAK inhibitor,Phase 3
+D-serine,N[C@H](CO)C(O)=O,glutamate receptor agonist,Launched
+D-4476,NC(=O)c1ccc(cc1)-c1nc(c([nH]1)-c1ccc2OCCOc2c1)-c1ccccn1,TGF beta receptor inhibitor,Preclinical
+dabigatran-etexilate,CCCCCCOC(=O)\N=C(\N)c1ccc(NCc2nc3cc(ccc3n2C)C(=O)N(CCC(=O)OCC)c2ccccn2)cc1,thrombin inhibitor,Launched
+dabrafenib,CC(C)(C)c1nc(c(s1)-c1ccnc(N)n1)-c1cccc(NS(=O)(=O)c2c(F)cccc2F)c1F,RAF inhibitor,Launched
+dacarbazine,CN(C)\N=N\c1nc[nH]c1C(N)=O,DNA alkylating agent,Launched
+dacinostat,OCCN(CCc1c[nH]c2ccccc12)Cc1ccc(\C=C\C(=O)NO)cc1,HDAC inhibitor,Phase 1
+dacomitinib,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)\C=C\CN1CCCCC1,EGFR inhibitor,Launched
+dalfampridine,Nc1ccncc1,potassium channel blocker,Launched
+danegaptide,NCC(=O)N1C[C@@H](C[C@H]1C(O)=O)NC(=O)c1ccccc1,gap junction modulator,Phase 2
+dantrolene,[O-][N+](=O)c1ccc(cc1)-c1ccc(\C=N\N2CC(=O)NC2=O)o1,calcium channel blocker,Launched
+danusertib,CO[C@@H](C(=O)N1Cc2n[nH]c(NC(=O)c3ccc(cc3)N3CCN(C)CC3)c2C1)c1ccccc1,Aurora kinase inhibitor|growth factor receptor inhibitor,Phase 2
+dapivirine,Cc1cc(C)c(Nc2ccnc(Nc3ccc(cc3)C#N)n2)c(C)c1,non-nucleoside reverse transcriptase inhibitor,Phase 3
+dapsone,Nc1ccc(cc1)S(=O)(=O)c1ccc(N)cc1,bacterial antifolate,Launched
+darapladib,CCN(CC)CCN(Cc1ccc(cc1)-c1ccc(cc1)C(F)(F)F)C(=O)Cn1c2CCCc2c(=O)nc1SCc1ccc(F)cc1,phospholipase inhibitor,Phase 3
+darifenacin,NC(=O)C([C@@H]1CCN(CCc2ccc3OCCc3c2)C1)(c1ccccc1)c1ccccc1,acetylcholine receptor antagonist,Launched
+darunavir,CC(C)CN(C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CO[C@H]2OCC[C@@H]12)S(=O)(=O)c1ccc(N)cc1,HIV protease inhibitor,Launched
+dasabuvir,COc1c(cc(cc1C(C)(C)C)-n1ccc(=O)[nH]c1=O)-c1ccc2cc(NS(C)(=O)=O)ccc2c1,HCV inhibitor,Launched
+dasatinib,Cc1nc(Nc2ncc(s2)C(=O)Nc2c(C)cccc2Cl)cc(n1)N1CCN(CCO)CC1,Bcr-Abl kinase inhibitor|ephrin inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|SRC inhibitor|tyrosine kinase inhibitor,Launched
+dazmegrel,Cc1c(Cn2ccnc2)c2ccccc2n1CCC(O)=O,thromboxane synthase inhibitor,Phase 2
+dazoxiben,OC(=O)c1ccc(OCCn2ccnc2)cc1,thromboxane synthase inhibitor,Phase 2
+decitabine,Nc1ncn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)n1,DNA methyltransferase inhibitor,Launched
+defactinib,CNC(=O)c1ccc(Nc2ncc(c(NCc3nccnc3N(C)S(C)(=O)=O)n2)C(F)(F)F)cc1,focal adhesion kinase inhibitor,Phase 2
+deferasirox,OC(=O)c1ccc(cc1)-n1nc(nc1-c1ccccc1O)-c1ccccc1O,chelating agent,Launched
+deferiprone,Cc1c(O)c(=O)ccn1C,chelating agent,Launched
+delanzomib,CC(C)C[C@H](NC(=O)[C@@H](NC(=O)c1cccc(n1)-c1ccccc1)[C@@H](C)O)B(O)O,proteasome inhibitor,Phase 1/Phase 2
+delivert,CC[C@H](C)[C@H](NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@@H](NC(=O)[C@@H](CCCNC(N)=N)NC(=O)[C@@H](N)CC(O)=O)C(C)C)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N1CCC[C@@H]1C(=O)N[C@H](Cc1ccccc1)C(O)=O,angiotensin receptor agonist,Launched
+deoxycholic-acid,C[C@H](CCC(O)=O)[C@H]1CC[C@H]2[C@@H]3CC[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3C[C@H](O)[C@]12C,biliverdin reductase A activator|G protein-coupled receptor agonist,Launched
+dequalinium,Cc1cc(N)c2ccccc2[n+]1CCCCCCCCCC[n+]1c(C)cc(N)c2ccccc12,PKC inhibitor,Launched
+desoxypeganine,C1CN2Cc3ccccc3N=C2C1 |c:11|,acetylcholinesterase inhibitor|monoamine oxidase inhibitor,Phase 1
+dexloxiglumide,CCCCCN(CCCOC)C(=O)[C@@H](CCC(O)=O)NC(=O)c1ccc(Cl)c(Cl)c1,CCK receptor antagonist,Phase 3
+dexniguldipine,"COC(=O)C1=C(C)NC(C)=C([C@@H]1c1cccc(c1)[N+]([O-])=O)C(=O)OCCCN1CCC(CC1)(c1ccccc1)c1ccccc1 |c:4,9|",calmodulin antagonist,Phase 2
+dextromethorphan,COc1ccc2C[C@H]3[C@H]4CCCC[C@@]4(CCN3C)c2c1,glutamate receptor antagonist|sigma receptor agonist,Launched
+diacerein,CC(=O)Oc1cccc2C(=O)c3cc(cc(OC(C)=O)c3C(=O)c12)C(O)=O,interleukin inhibitor,Launched
+diazoxide,CC1=Nc2ccc(Cl)cc2S(=O)(=O)N1 |t:1|,potassium channel activator,Launched
+diclofenac,OC(=O)Cc1ccccc1Nc1c(Cl)cccc1Cl,cyclooxygenase inhibitor,Launched
+diclofensine,COc1ccc2[C@@H](CN(C)Cc2c1)c1ccc(Cl)c(Cl)c1 |&1:6|,dopamine reuptake inhibitor,Phase 3
+dicloxacillin,Cc1onc(c1C(=O)N[C@H]1[C@H]2SC(C)(C)[C@@H](N2C1=O)C(O)=O)-c1c(Cl)cccc1Cl,bacterial cell wall synthesis inhibitor,Launched
+dicoumarol,Oc1c(Cc2c(O)c3ccccc3oc2=O)c(=O)oc2ccccc12,NADPH inhibitor,Launched
+dideoxyadenosine,Nc1ncnc2n(cnc12)[C@H]1CC[C@@H](CO)O1,nucleoside reverse transcriptase inhibitor,Phase 1
+diethylcarbamazine,CCN(CC)C(=O)N1CCN(C)CC1,lipoxygenase inhibitor,Launched
+diethylstilbestrol,CC\C(=C(\CC)c1ccc(O)cc1)c1ccc(O)cc1,estrogen receptor agonist,Withdrawn
+diflunisal,OC(=O)c1cc(ccc1O)-c1ccc(F)cc1F,prostanoid receptor antagonist,Launched
+dihydroergocristine,CC(C)[C@@]1(NC(=O)[C@@H]2C[C@H]3[C@@H](Cc4c[nH]c5cccc3c45)N(C)C2)O[C@@]2(O)[C@@H]3CCCN3C(=O)[C@H](Cc3ccccc3)N2C1=O,adrenergic receptor antagonist|prolactin inhibitor,Launched
+dihydroergotamine,CN1C[C@@H](C[C@H]2[C@H]1Cc1c[nH]c3cccc2c13)C(=O)N[C@]1(C)O[C@@]2(O)[C@@H]3CCCN3C(=O)[C@H](Cc3ccccc3)N2C1=O,serotonin receptor agonist,Launched
+dilazep,COc1cc(cc(OC)c1OC)C(=O)OCCCN1CCCN(CCCOC(=O)c2cc(OC)c(OC)c(OC)c2)CC1,adenosine reuptake inhibitor,Launched
+dimesna,OS(=O)(=O)CCSSCCS(O)(=O)=O,tubulin polymerization inhibitor,Phase 3
+dimethyl-fumarate,COC(=O)\C=C\C(=O)OC,nuclear factor erythroid derived|like (NRF2) activator,Launched
+diminazene-aceturate,NC(=N)c1ccc(N\N=N\c2ccc(cc2)C(N)=N)cc1,angiotensin converting enzyme activator,Phase 3
+dinaciclib,CCc1cnn2c(NCc3ccc[n+]([O-])c3)cc(nc12)N1CCCC[C@H]1CCO,CDK inhibitor,Phase 3
+dinoprost,CCCCC[C@H](O)\C=C\[C@H]1[C@H](O)C[C@H](O)[C@@H]1C\C=C/CCCC(O)=O,prostacyclin analog,Launched
+diosmin,COc1ccc(cc1O)-c1cc(=O)c2c(O)cc(O[C@@H]3O[C@H](CO[C@@H]4O[C@@H](C)[C@H](O)[C@@H](O)[C@H]4O)[C@@H](O)[C@H](O)[C@H]3O)cc2o1,aryl hydrocarbon receptor agonist|capillary stabilizing agent,Launched
+diphenidol,OC(CCCN1CCCCC1)(c1ccccc1)c1ccccc1,acetylcholine receptor agonist,Launched
+diphenylpyraline,CN1CCC(CC1)OC(c1ccccc1)c1ccccc1,dopamine reuptake inhibitor,Launched
+dipraglurant,Fc1ccc2nc(CCC#Cc3ccccn3)cn2c1,glutamate receptor negative allosteric modulator,Phase 2
+dipyridamole,OCCN(CCO)c1nc(N2CCCCC2)c2nc(nc(N3CCCCC3)c2n1)N(CCO)CCO,phosphodiesterase inhibitor,Launched
+disopyramide,CC(C)N(CCC(C(N)=O)(c1ccccc1)c1ccccn1)C(C)C |&1:6|,sodium channel blocker,Launched
+disulfiram,CCN(CC)C(=S)SSC(=S)N(CC)CC,aldehyde dehydrogenase inhibitor|DNA methyltransferase inhibitor|TRPV agonist,Launched
+DMP-543,Fc1cc(CC2(Cc3ccnc(F)c3)c3ccccc3C(=O)c3ccccc23)ccn1,acetylcholine release enhancer,Phase 2
+DMP-777,CCC[C@@H](NC(=O)N1[C@@H](Oc2ccc(cc2)C(=O)N2CCN(C)CC2)C(CC)(CC)C1=O)c1ccc2OCOc2c1,elastase inhibitor,Phase 2
+dofequidar,OC(COc1cccc2ncccc12)CN1CCN(CC1)C(=O)C(c1ccccc1)c1ccccc1,MRP inhibitor|P glycoprotein inhibitor,Phase 3
+dolastatin-10,CC[C@H](C)[C@@H]([C@@H](CC(=O)N1CCC[C@H]1[C@H](OC)[C@@H](C)C(=O)N[C@@H](Cc1ccccc1)c1nccs1)OC)N(C)C(=O)[C@@H](NC(=O)[C@H](C(C)C)N(C)C)C(C)C,tubulin polymerization inhibitor,Phase 2
+donepezil,COc1cc2C[C@@H](CC3CCN(Cc4ccccc4)CC3)C(=O)c2cc1OC |r|,acetylcholinesterase inhibitor,Launched
+donitriptan,NCCc1c[nH]c2ccc(OCC(=O)N3CCN(CC3)c3ccc(cc3)C#N)cc12,serotonin receptor agonist,Phase 2
+dopamine,NCCc1ccc(O)c(O)c1,dopamine receptor agonist,Launched
+doramapimod,Cc1ccc(cc1)-n1nc(cc1NC(=O)Nc1ccc(OCCN2CCOCC2)c2ccccc12)C(C)(C)C,p38 MAPK inhibitor,Phase 2
+dosulepin,CN(C)CC\C=C1/c2ccccc2CSc2ccccc12,norepinephrine reuptake inhibitor|serotoninÃ¢Â€Â“norepinephrine reuptake inhibitor (SNRI)|tricyclic antidepressant,Launched
+doxepin,CN(C)CC\C=C1\c2ccccc2COc2ccccc12,histamine receptor antagonist,Launched
+doxofylline,Cn1c2ncn(CC3OCCO3)c2c(=O)n(C)c1=O,adenosine receptor antagonist,Launched
+doxorubicin,COc1cccc2C(=O)c3c(O)c4C[C@](O)(C[C@H](O[C@H]5C[C@H](N)[C@H](O)[C@H](C)O5)c4c(O)c3C(=O)c12)C(=O)CO,topoisomerase inhibitor,Launched
+DPCPX,CCCn1c2nc([nH]c2c(=O)n(CCC)c1=O)C1CCCC1,adenosine receptor antagonist,Phase 1
+DPI-201106,"O[C@@H](COc1cccc2[nH]c(cc12)C#N)CN1CCN(CC1)C(c1ccccc1)c1ccccc1 |&1:1,r|",sodium channel activator,Phase 2
+dronedarone,CCCCN(CCCC)CCCOc1ccc(cc1)C(=O)c1c(CCCC)oc2ccc(NS(C)(=O)=O)cc12,adrenergic receptor antagonist,Launched
+droperidol,Fc1ccc(cc1)C(=O)CCCN1CCC(=CC1)n1c2ccccc2[nH]c1=O |c:16|,dopamine receptor antagonist,Launched
+DU-728,N[C@@H](CCCNC(N)=N)C(=O)NCC(=O)N[C@@H](CC(O)=O)C(=O)N[C@@H](CO)C(O)=O,structural glycoprotein antagonist,Phase 1
+duloxetine,CNCC[C@H](Oc1cccc2ccccc12)c1cccs1,norepinephrine reuptake inhibitor|serotoninÃ¢Â€Â“norepinephrine reuptake inhibitor (SNRI),Launched
+E-2012,COc1cc(\C=C2/CCCN([C@@H](C)c3ccc(F)cc3)C2=O)ccc1-n1cnc(C)c1,gamma secretase modulator,Phase 1
+ebselen,O=c1n([se]c2ccccc12)-c1ccccc1,cyclooxygenase inhibitor|glutathione peroxidase agonist|H+/K+-ATPase inhibitor|nitric oxide synthase inhibitor,Phase 2/Phase 3
+ecabet,CC(C)c1cc2CC[C@H]3[C@@](C)(CCC[C@]3(C)c2cc1S(O)(=O)=O)C(O)=O,gastrin inhibitor|urease inhibitor,Launched
+econazole,Clc1ccc(CO[C@@H](Cn2ccnc2)c2ccc(Cl)cc2Cl)cc1 |&1:7|,lanosterol demethylase inhibitor|sterol demethylase inhibitor,Launched
+edoxudine,CCc1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[nH]c1=O,DNA directed DNA polymerase inhibitor,Launched
+efaproxiral,Cc1cc(C)cc(NC(=O)Cc2ccc(OC(C)(C)C(O)=O)cc2)c1,hemoglobin oxygen release stimulant,Phase 3
+efatutazone,Cc1cc(Oc2ccc3nc(COc4ccc(C[C@H]5SC(=O)NC5=O)cc4)n(C)c3c2)cc(C)c1N |r|,PPAR receptor agonist,Phase 2
+efavirenz,FC(F)(F)[C@]1(OC(=O)Nc2ccc(Cl)cc12)C#CC1CC1,HIV protease inhibitor,Launched
+eflornithine,NCCCC(N)(C(F)F)C(O)=O |&1:4|,ornithine decarboxylase inhibitor,Launched
+elacridar,COc1cc2CCN(CCc3ccc(NC(=O)c4cccc5c4[nH]c4c(OC)cccc4c5=O)cc3)Cc2cc1OC,P glycoprotein inhibitor,Phase 1
+elesclomol,CN(NC(=O)CC(=O)NN(C)C(=S)c1ccccc1)C(=S)c1ccccc1,oxidative stress inducer,Phase 3
+ellagic-acid,Oc1cc2c3c(oc(=O)c4cc(O)c(O)c(oc2=O)c34)c1O,glutathione transferase inhibitor|non-nucleoside reverse transcriptase inhibitor,Phase 2
+elvitegravir,COc1cc2n(cc(C(O)=O)c(=O)c2cc1Cc1cccc(Cl)c1F)[C@H](CO)C(C)C,HIV integrase inhibitor,Launched
+EMD-1214063,CN1CCC(COc2cnc(nc2)-c2cccc(Cn3nc(ccc3=O)-c3cccc(c3)C#N)c2)CC1,hepatocyte growth factor receptor inhibitor,Phase 2
+EMD-53998,"COc1ccc(cc1OC)C(=O)N1CCCc2cc(ccc12)C1=NNC(=O)S[C@@H]1C |r,t:25|",phosphodiesterase inhibitor,Phase 1
+emedastine,CCOCCn1c(nc2ccccc12)N1CCCN(C)CC1,histamine receptor antagonist,Launched
+empagliflozin,OC[C@H]1O[C@H]([C@H](O)[C@@H](O)[C@@H]1O)c1ccc(Cl)c(Cc2ccc(O[C@H]3CCOC3)cc2)c1,sodium/glucose cotransporter inhibitor,Launched
+emtricitabine,Nc1nc(=O)n(cc1F)[C@@H]1CS[C@H](CO)O1,nucleoside reverse transcriptase inhibitor,Launched
+enalapril,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1CCC[C@H]1C(O)=O,angiotensin converting enzyme inhibitor,Launched
+ENMD-2076,CN1CCN(CC1)c1cc(Nc2cc(C)n[nH]2)nc(\C=C\c2ccccc2)n1,Aurora kinase inhibitor|FLT3 inhibitor|VEGFR inhibitor,Phase 2
+enoxacin,CCn1cc(C(O)=O)c(=O)c2cc(F)c(nc12)N1CCNCC1,topoisomerase inhibitor,Launched
+enprofylline,CCCn1c2nc[nH]c2c(=O)[nH]c1=O,phosphodiesterase inhibitor,Phase 3
+entecavir,Nc1nc(=O)c2ncn([C@H]3C[C@H](O)[C@@H](CO)C3=C)c2[nH]1,DNA replication inhibitor|nucleoside reverse transcriptase inhibitor,Launched
+entinostat,Nc1ccccc1NC(=O)c1ccc(CNC(=O)OCc2cccnc2)cc1,HDAC inhibitor,Phase 3
+enzalutamide,CNC(=O)c1ccc(cc1F)N1C(=S)N(C(=O)C1(C)C)c1ccc(C#N)c(c1)C(F)(F)F,androgen receptor antagonist,Launched
+enzastaurin,Cn1cc(C2=C(C(=O)NC2=O)c2cn(C3CCN(Cc4ccccn4)CC3)c3ccccc23)c2ccccc12 |t:4|,PKC inhibitor,Phase 3
+eperezolid,CC(=O)NC[C@H]1CN(C(=O)O1)c1ccc(N2CCN(CC2)C(=O)CO)c(F)c1,bacterial 30S ribosomal subunit inhibitor,Phase 1
+epinastine,"NC1=NC[C@H]2N1c1ccccc1Cc1ccccc21 |&1:4,t:1|",histamine receptor antagonist,Launched
+epinephrine,CNC[C@H](O)c1ccc(O)c(O)c1,adrenergic receptor agonist|carbonic anhydrase activator|neurotransmitter,Launched
+epirizole,COc1cc(C)nn1-c1nc(C)cc(OC)n1,cyclooxygenase inhibitor,Launched
+epitiostanol,C[C@]12CC[C@H]3[C@@H](CC[C@H]4C[C@@H]5S[C@@H]5C[C@]34C)[C@@H]1CC[C@@H]2O,androgen receptor agonist,Launched
+eplerenone,COC(=O)[C@@H]1CC2=CC(=O)CC[C@]2(C)[C@@]23O[C@@H]2C[C@@]2(C)[C@@H](CC[C@@]22CCC(=O)O2)[C@H]13 |t:6|,cytochrome P450 inhibitor,Launched
+equol,Oc1ccc(cc1)[C@H]1COc2cc(O)ccc2C1,estrogen receptor agonist,Launched
+ercalcitriol,C[C@H](\C=C\[C@H](C)C(C)(C)O)[C@H]1CC[C@H]2\C(CCC[C@]12C)=C\C=C1\C[C@@H](O)C[C@H](O)C1=C,vitamin D receptor agonist,Phase 1
+erlotinib,COCCOc1cc2ncnc(Nc3cccc(c3)C#C)c2cc1OCCOC,EGFR inhibitor,Launched
+erteberel,Oc1ccc(cc1)[C@@H]1Oc2ccc(O)cc2[C@@H]2CCC[C@H]12,estrogen receptor agonist,Phase 2
+erythromycin,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@@H]([C@H]2O)N(C)C)[C@](C)(O)C[C@@H](C)C(=O)[C@H](C)[C@@H](O)[C@]1(C)O,NFkB pathway inhibitor,Launched
+erythromycin-ethylsuccinate,CCOC(=O)CCC(=O)O[C@H]1[C@H](O[C@@H]2[C@@H](C)[C@H](O[C@H]3C[C@@](C)(OC)[C@@H](O)[C@H](C)O3)[C@@H](C)C(=O)O[C@H](CC)[C@@](C)(O)[C@H](O)[C@@H](C)C(=O)[C@H](C)C[C@@]2(C)O)O[C@H](C)C[C@@H]1N(C)C,cytochrome P450 inhibitor|protein synthesis inhibitor,Launched
+escitalopram,CN(C)CCC[C@]1(OCc2cc(ccc12)C#N)c1ccc(F)cc1,selective serotonin reuptake inhibitor (SSRI),Launched
+estramustine,"C[C@]12CC[C@H]3[C@@H](CCc4cc(OC(=O)N(CCCl)CCCl)ccc34)[C@@H]1CC[C@@H]2O |a:1,27,&1:4,&2:5,&3:24|",DNA alkylating agent,Launched
+estramustine-phosphate,C[C@]12CC[C@H]3[C@@H](CCc4cc(OC(=O)N(CCCl)CCCl)ccc34)[C@@H]1CC[C@@H]2OP(O)(O)=O,DNA synthesis inhibitor|microtubule inhibitor,Launched
+etacrynic-acid,CCC(=C)C(=O)c1ccc(OCC(O)=O)c(Cl)c1Cl,sodium/potassium/chloride transporter inhibitor,Launched
+etanidazole,OCCNC(=O)Cn1ccnc1[N+]([O-])=O,bacterial cell wall synthesis inhibitor,Phase 3
+etazolate,CCOC(=O)c1cnc2n(CC)ncc2c1NN=C(C)C,phosphodiesterase inhibitor,Phase 2
+ethylenediaminetetraacetic-acid,OC(=O)CN(CCN(CC(O)=O)CC(O)=O)CC(O)=O,PKC inhibitor,Launched
+etizolam,CCc1cc2c(s1)-n1c(C)nnc1CN=C2c1ccccc1Cl |c:16|,benzodiazepine receptor agonist,Launched
+etodolac,"CCc1cccc2c3CCO[C@@](CC)(CC(O)=O)c3[nH]c12 |&1:11,r|",cyclooxygenase inhibitor,Launched
+etofenamate,OCCOCCOC(=O)c1ccccc1Nc1cccc(c1)C(F)(F)F,cyclooxygenase inhibitor,Launched
+etofylline-clofibrate,Cn1c2ncn(CCOC(=O)C(C)(C)Oc3ccc(Cl)cc3)c2c(=O)n(C)c1=O,platelet aggregation inhibitor,Launched
+etomoxir,CCOC(=O)[C@@]1(CCCCCCOc2ccc(Cl)cc2)CO1,carnitine palmitoyltransferase inhibitor,Phase 2
+etoricoxib,Cc1ccc(cn1)-c1ncc(Cl)cc1-c1ccc(cc1)S(C)(=O)=O,cyclooxygenase inhibitor,Launched
+etravirine,Cc1cc(cc(C)c1Oc1nc(Nc2ccc(cc2)C#N)nc(N)c1Br)C#N,non-nucleoside reverse transcriptase inhibitor,Launched
+eugenol,COc1cc(CC=C)ccc1O,androgen receptor antagonist,Launched
+EVP-6124,Clc1cccc2cc(sc12)C(=O)N[C@H]1CN2CCC1CC2,acetylcholine receptor agonist,Phase 3
+EX-527,"NC(=O)[C@H]1CCCc2c1[nH]c1ccc(Cl)cc21 |&1:3,r|",SIRT inhibitor,Phase 2
+exalamide,CCCCCCOc1ccccc1C(N)=O,membrane permeability inhibitor,Launched
+exherin,CC(C)[C@@H]1NC(=O)[C@H](C)NC(=O)[C@H](Cc2cnc[nH]2)NC(=O)[C@H](CSSC[C@H](NC1=O)C(N)=O)NC(C)=O,cadherin antagonist,Phase 2
+fadrozole,N#Cc1ccc(cc1)[C@H]1CCCc2cncn12 |&1:8|,aromatase inhibitor,Launched
+famciclovir,CC(=O)OCC(CCn1cnc2cnc(N)nc12)COC(C)=O,DNA polymerase inhibitor,Launched
+famotidine,NC(=N)Nc1nc(CSCC\C(N)=N/S(N)(=O)=O)cs1,histamine receptor antagonist,Launched
+faropenem,"C[C@@H](O)[C@H]1[C@H]2SC([C@H]3CCCO3)=C(N2C1=O)C(O)=O |&1:1,&2:3,&3:4,&4:7,r,c:12|",lactamase inhibitor,Launched
+fasudil,O=S(=O)(N1CCCNCC1)c1cccc2cnccc12,rho associated kinase inhibitor,Launched
+favipiravir,NC(=O)c1nc(F)c[nH]c1=O,RNA polymerase inhibitor,Phase 3
+fdcyd,Nc1nc(=O)n(cc1F)[C@H]1C[C@H](O)[C@@H](CO)O1,DNA methyltransferase inhibitor,Phase 2
+febuxostat,CC(C)COc1ccc(cc1C#N)-c1nc(C)c(s1)C(O)=O,xanthine oxidase inhibitor,Launched
+felbamate,NC(=O)OCC(COC(N)=O)c1ccccc1,glutamate receptor antagonist,Launched
+felbinac,OC(=O)Cc1ccc(cc1)-c1ccccc1,cyclooxygenase inhibitor,Launched
+felodipine,"CCOC(=O)C1=C(C)NC(C)=C([C@@H]1c1cccc(Cl)c1Cl)C(=O)OC |&1:12,r,c:5,10|",calcium channel blocker,Launched
+fenobam,CN1CC(=O)N=C1NC(=O)Nc1cccc(Cl)c1 |c:5|,glutamate receptor antagonist,Phase 2
+fentiazac,OC(=O)Cc1sc(nc1-c1ccc(Cl)cc1)-c1ccccc1,cyclooxygenase inhibitor,Launched
+fenticonazole,Clc1ccc([C@@H](Cn2ccnc2)OCc2ccc(Sc3ccccc3)cc2)c(Cl)c1 |&1:5|,bacterial cell wall synthesis inhibitor,Launched
+fexofenadine,CC(C)(C(O)=O)c1ccc(cc1)[C@@H](O)CCCN1CCC(CC1)C(O)(c1ccccc1)c1ccccc1 |&1:12|,histamine receptor antagonist,Launched
+fiacitabine,Nc1nc(=O)n(cc1I)[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1F,DNA synthesis inhibitor,Phase 2
+fidarestat,"NC(=O)[C@H]1C[C@]2(NC(=O)NC2=O)c2cc(F)ccc2O1 |&1:3,&2:5,r|",aldose reductase inhibitor,Phase 3
+filgotinib,O=C(Nc1nc2cccc(-c3ccc(CN4CCS(=O)(=O)CC4)cc3)n2n1)C1CC1,JAK inhibitor,Phase 3
+fingolimod,CCCCCCCCc1ccc(CCC(N)(CO)CO)cc1,immunosuppressant|sphingosine 1-phosphate receptor agonist,Launched
+fipronil,"Nc1c(c(nn1-c1c(Cl)cc(cc1Cl)C(F)(F)F)C#N)[S@@](=O)C(F)(F)F |&1:20,r|",chloride channel blocker|GABA gated chloride channel blocker,Launched
+firategrast,CCOCc1cc(OC)c(c(OC)c1)-c1ccc(C[C@H](NC(=O)c2c(F)cccc2F)C(O)=O)cc1,integrin antagonist,Phase 2
+FK-866,O=C(NCCCCC1CCN(CC1)C(=O)c1ccccc1)\C=C\c1cccnc1,niacinamide phosphoribosyltransferase inhibitor,Phase 2
+FK-888,CN(Cc1ccccc1)C(=O)[C@H](Cc1ccc2ccccc2c1)NC(=O)[C@@H]1C[C@@H](O)CN1C(=O)c1cn(C)c2ccccc12,tachykinin antagonist,Phase 2
+flavoxate,Cc1c(oc2c(cccc2c1=O)C(=O)OCCN1CCCCC1)-c1ccccc1,acetylcholine receptor antagonist,Launched
+flecainide,FC(F)(F)COc1ccc(OCC(F)(F)F)c(c1)C(=O)NCC1CCCCN1,sodium channel blocker,Launched
+fluconazole,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,sterol demethylase inhibitor,Launched
+fludarabine-phosphate,Nc1nc(F)nc2n(cnc12)[C@@H]1O[C@H](COP(O)(O)=O)[C@@H](O)[C@@H]1O,ribonucleotide reductase inhibitor,Launched
+flumatinib,CN1CCN(Cc2ccc(cc2C(F)(F)F)C(=O)Nc2cnc(C)c(Nc3nccc(n3)-c3cccnc3)c2)CC1,Bcr-Abl kinase inhibitor,Phase 3
+flumazenil,CCOC(=O)c1ncn-2c1CN(C)C(=O)c1cc(F)ccc-21,benzodiazepine receptor antagonist,Launched
+fluoxetine,CNCCC(Oc1ccc(cc1)C(F)(F)F)c1ccccc1,selective serotonin reuptake inhibitor (SSRI),Launched
+fluphenazine,OCCN1CCN(CCCN2c3ccccc3Sc3ccc(cc23)C(F)(F)F)CC1,dopamine receptor antagonist,Launched
+fluspirilene,Fc1ccc(cc1)C(CCCN1CCC2(CC1)N(CNC2=O)c1ccccc1)c1ccc(F)cc1,dopamine receptor antagonist,Launched
+flutamide,CC(C)C(=O)Nc1ccc(c(c1)C(F)(F)F)[N+]([O-])=O,androgen receptor antagonist,Launched
+fluticasone-propionate,"CCC(=O)O[C@@]1([C@H](C)C[C@H]2[C@@H]3C[C@H](F)C4=CC(=O)C=C[C@]4(C)[C@@]3(F)[C@@H](O)C[C@]12C)C(=O)SCF |c:18,t:14|",glucocorticoid receptor agonist,Launched
+flutrimazole,Fc1ccc(cc1)C(c1ccccc1)(c1ccccc1F)n1ccnc1 |&1:7|,sterol demethylase inhibitor,Launched
+fluvoxamine,COCCCC\C(=N/OCCN)c1ccc(cc1)C(F)(F)F,selective serotonin reuptake inhibitor (SSRI),Launched
+folic-acid,Nc1nc(=O)c2nc(CNc3ccc(cc3)C(=O)N[C@@H](CCC(O)=O)C(O)=O)cnc2[nH]1,folate receptor ligand,Launched
+fomepizole,Cc1cn[nH]c1,alcohol dehydrogenase inhibitor,Launched
+fomocaine,C(CN1CCOCC1)Cc1ccc(COc2ccccc2)cc1,voltage-gated sodium channel modulator,Launched
+foretinib,COc1cc2c(Oc3ccc(NC(=O)C4(CC4)C(=O)Nc4ccc(F)cc4)cc3F)ccnc2cc1OCCCN1CCOCC1,VEGFR inhibitor,Phase 2
+formestane,"C[C@]12CC[C@H]3[C@@H](CC[C@H]4C(=O)C(=O)CC[C@]34C)[C@@H]1CCC2=O |a:1,4,5,15,17,&1:8|",aromatase inhibitor,Launched
+formoterol,COc1ccc(C[C@H](C)NC[C@@H](O)c2ccc(O)c(NC=O)c2)cc1,adrenergic receptor agonist,Launched
+forskolin,CC(=O)O[C@H]1[C@@H](O)[C@H]2C(C)(C)CC[C@H](O)[C@]2(C)[C@@]2(O)C(=O)C[C@@](C)(O[C@]12C)C=C,adenylyl cyclase activator,Launched
+fosinopril,"CCC(=O)O[C@@H](OP(=O)(CCCCc1ccccc1)CC(=O)N1C[C@@H](C[C@H]1C(O)=O)C1CCCCC1)C(C)C |a:5,24,26,&1:7|",angiotensin converting enzyme inhibitor,Launched
+FPL-55712,"CCCc1c(OC[C@@H](O)COc2ccc3c(oc(cc3=O)C(O)=O)c2CCC)ccc(C(C)=O)c1O |&1:7,r|",leukotriene receptor antagonist,Phase 1
+FPL-62064,COc1ccc(Nc2ccn(n2)-c2ccccc2)cc1,cyclooxygenase inhibitor|lipoxygenase inhibitor,Phase 2
+ftorafur,Fc1cn([C@H]2CCCO2)c(=O)[nH]c1=O,thymidylate synthase inhibitor,Launched
+furosemide,NS(=O)(=O)c1cc(C(O)=O)c(NCc2ccco2)cc1Cl,diuretic,Launched
+gabapentin,NCC1(CC(O)=O)CCCCC1,calcium channel blocker,Launched
+gaboxadol,O=c1[nH]oc2CNCCc12,benzodiazepine receptor agonist,Phase 3
+gallopamil,COc1ccc(CCN(C)CCCC(C#N)(C(C)C)c2cc(OC)c(OC)c(OC)c2)cc1OC |&1:13|,L-type calcium channel blocker,Launched
+ganaxolone,CC(=O)[C@H]1CC[C@H]2[C@@H]3CC[C@H]4C[C@](C)(O)CC[C@]4(C)[C@H]3CC[C@]12C,GABA receptor modulator,Phase 3
+ganciclovir,Nc1nc(=O)c2ncn(COC(CO)CO)c2[nH]1,DNA polymerase inhibitor,Launched
+ganetespib,CC(C)c1cc(-c2n[nH]c(=O)n2-c2ccc3n(C)ccc3c2)c(O)cc1O,HSP inhibitor,Phase 3
+GDC-0152,CN[C@@H](C)C(=O)N[C@@H](C1CCCCC1)C(=O)N1CCC[C@H]1C(=O)Nc1snnc1-c1ccccc1,XIAP inhibitor,Phase 1
+GDC-0834,"CN1CCN(C)C(=O)[C@@H]1c1ccc(Nc2nc(cn(C)c2=O)-c2cccc(NC(=O)c3cc4CCCCc4s3)c2C)cc1 |&1:8,r|",Bruton's tyrosine kinase (BTK) inhibitor,Phase 1
+GDC-0941,CS(=O)(=O)N1CCN(Cc2cc3nc(nc(N4CCOCC4)c3s2)-c2cccc3n[nH]cc23)CC1,PI3K inhibitor,Phase 2
+GDC-0980,C[C@H](O)C(=O)N1CCN(Cc2sc3c(nc(nc3c2C)-c2cnc(N)nc2)N2CCOCC2)CC1,mTOR inhibitor|PI3K inhibitor,Phase 2
+gefitinib,COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1,EGFR inhibitor,Launched
+gemcitabine,Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)C2(F)F)c(=O)n1,ribonucleotide reductase inhibitor,Launched
+gemfibrozil,Cc1ccc(C)c(OCCCC(C)(C)C(O)=O)c1,lipoprotein lipase activator,Launched
+gemifloxacin,CO\N=C1/CN(C[C@@H]1CN)c1nc2n(cc(C(O)=O)c(=O)c2cc1F)C1CC1 |&1:7|,bacterial DNA gyrase inhibitor,Launched
+genistein,Oc1ccc(cc1)-c1coc2cc(O)cc(O)c2c1=O,tyrosine kinase inhibitor,Phase 2/Phase 3
+genz-644282,CNCCn1c2c3cc4OCOc4cc3ncc2c2cc(OC)c(OC)cc2c1=O,topoisomerase inhibitor,Phase 1
+gestrinone,"CC[C@]12C=CC3=C4CCC(=O)C=C4CC[C@H]3[C@@H]1CC[C@@]2(O)C#C |c:3,5,11|",progesterone receptor antagonist,Launched
+GF109203X,CN(C)CCCn1cc(C2=C(C(=O)NC2=O)c2c[nH]c3ccccc23)c2ccccc12 |t:9|,PKC inhibitor,Preclinical
+gimeracil,Oc1cc(=O)[nH]cc1Cl,dihydropyrimidine dehydrogenase inhibitor,Launched
+glasdegib,CN1CC[C@H](C[C@@H]1c1nc2ccccc2[nH]1)NC(=O)Nc1ccc(cc1)C#N,hedgehog pathway inhibitor,Launched
+gliclazide,"Cc1ccc(cc1)S(=O)(=O)NC(=O)NN1C[C@H]2CCC[C@@H]2C1 |&1:16,&2:20,r|",ATP channel blocker|insulin secretagogue,Launched
+glimepiride,"CCC1=C(C)CN(C(=O)NCCc2ccc(cc2)S(=O)(=O)NC(=O)N[C@H]2CC[C@H](C)CC2)C1=O |r,c:2|",insulin secretagogue,Launched
+glipizide,Cc1cnc(cn1)C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1,sulfonylurea,Launched
+gliquidone,COc1ccc2c(c1)C(=O)N(CCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1)C(=O)C2(C)C,sulfonylurea,Launched
+glyburide,COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1,ATP channel blocker|insulin secretagogue|sulfonylurea,Launched
+glycitein,COc1cc2c(cc1O)occ(-c1ccc(O)cc1)c2=O,tumor necrosis factor release inhibitor,Phase 3
+glycopyrrolate,"C[N+]1(C)CC[C@@H](C1)OC(=O)[C@@](O)(C1CCCC1)c1ccccc1 |&1:5,&2:10|",acetylcholine receptor antagonist,Launched
+golvatinib,CN1CCN(CC1)C1CCN(CC1)C(=O)Nc1cc(Oc2ccc(NC(=O)C3(CC3)C(=O)Nc3ccc(F)cc3)c(F)c2)ccn1,VEGFR inhibitor,Phase 2
+goserelin-acetate,CC(C)C[C@H](NC(=O)[C@@H](COC(C)(C)C)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H]1CCC(=O)N1)C(=O)N[C@@H](CCCNC(N)=N)C(=O)N1CCC[C@H]1C(=O)NNC(N)=O,gonadotropin releasing factor hormone receptor agonist,Launched
+granisetron,"CN1[C@H]2CCC[C@@H]1C[C@@H](C2)NC(=O)c1nn(C)c2ccccc12 |&1:2,&2:6,&3:8|",serotonin receptor antagonist,Launched
+grazoprevir,COc1ccc2nc3CCCCC[C@@H]4C[C@H]4OC(=O)N[C@H](C(=O)N4C[C@@H](C[C@H]4C(=O)N[C@@]4(C[C@H]4C=C)C(=O)NS(=O)(=O)C4CC4)Oc3nc2c1)C(C)(C)C,HCV inhibitor,Launched
+GSK1070916,CCn1cc(c(n1)-c1ccc(NC(=O)N(C)C)cc1)-c1ccnc2[nH]c(cc12)-c1cccc(CN(C)C)c1,Aurora kinase inhibitor,Phase 1
+GSK1292263,CC(C)c1noc(n1)N1CCC(COc2ccc(nc2)-c2ccc(cc2)S(C)(=O)=O)CC1,glucose dependent insulinotropic receptor agonist,Phase 2
+GSK2110183,Cn1ncc(Cl)c1-c1cc(sc1Cl)C(=O)N[C@H](CN)Cc1cccc(F)c1,AKT inhibitor,Phase 2
+GSK256066,COc1cccc(Nc2c(cnc3c(C)cc(cc23)S(=O)(=O)c2cccc(c2)C(=O)N(C)C)C(N)=O)c1,phosphodiesterase inhibitor,Phase 2
+GSK2636771,Cc1nc2c(cc(cc2n1Cc1cccc(c1C)C(F)(F)F)N1CCOCC1)C(O)=O,PI3K inhibitor,Phase 2
+GSK461364,C[C@@H](Oc1cc(sc1C(N)=O)-n1cnc2ccc(CN3CCN(C)CC3)cc12)c1ccccc1C(F)(F)F,PLK inhibitor,Phase 1
+GSK923295,CC(C)Oc1ccc(cc1Cl)C(=O)N[C@H](CNC(=O)CN(C)C)Cc1ccc(cc1)-c1cn2cccc([C@H](C)O)c2n1,centromere associated protein inhibitor,Phase 1
+guanadrel,NC(=N)NC[C@H]1COC2(CCCCC2)O1 |&1:5|,adrenergic inhibitor,Launched
+guanethidine,NC(=N)NCCN1CCCCCCC1,adrenergic inhibitor,Launched
+GW-842166,FC(F)(F)c1nc(Nc2ccc(Cl)cc2Cl)ncc1C(=O)NCC1CCOCC1,cannabinoid receptor agonist,Phase 2
+halofantrine,CCCCN(CCCC)CC[C@@H](O)c1cc2c(Cl)cc(Cl)cc2c2cc(ccc12)C(F)(F)F |&1:11|,antimalarial agent,Launched
+haloperidol,OC1(CCN(CCCC(=O)c2ccc(F)cc2)CC1)c1ccc(Cl)cc1,dopamine receptor antagonist,Launched
+HC-030031,CC(C)c1ccc(NC(=O)Cn2cnc3n(C)c(=O)n(C)c(=O)c23)cc1,TRPA1 channel blocker,Phase 1
+hexachlorophene,Oc1c(Cl)cc(Cl)c(Cl)c1Cc1c(O)c(Cl)cc(Cl)c1Cl,potassium channel activator,Launched
+histamine,NCCc1cnc[nH]1,histamine receptor agonist,Launched
+HMN-214,COc1ccc(cc1)S(=O)(=O)N(C(C)=O)c1ccccc1\C=C\c1cc[n+]([O-])cc1,PLK inhibitor,Phase 1
+homoharringtonine,COC(=O)C[C@](O)(CCCC(C)(C)O)C(=O)O[C@H]1[C@H]2c3cc4OCOc4cc3CCN3CCC[C@]23C=C1OC |c:39|,protein synthesis inhibitor,Launched
+honokiol,Oc1ccc(cc1CC=C)-c1cc(CC=C)ccc1O,AKT inhibitor,Phase 3
+hydroflumethiazide,NS(=O)(=O)c1cc2c(NCNS2(=O)=O)cc1C(F)(F)F,sodium/potassium/chloride transporter inhibitor,Launched
+hydroxyurea,NC(=O)NO,ribonucleotide reductase inhibitor,Launched
+hymecromone,Cc1cc(=O)oc2cc(O)ccc12,monoamine oxidase inhibitor,Phase 2
+hypericin,Cc1cc(O)c2c3c1c1c(C)cc(O)c4c1c1c3c3c(c(O)cc(O)c3c2=O)c2c(O)cc(O)c(c12)c4=O,tyrosine kinase inhibitor,Phase 3
+I-BET-762,CCNC(=O)C[C@@H]1N=C(c2ccc(Cl)cc2)c2cc(OC)ccc2-n2c(C)nnc12 |t:7|,bromodomain inhibitor,Phase 2
+IB-MECA,CNC(=O)[C@H]1O[C@H]([C@H](O)[C@@H]1O)n1cnc2c(NCc3cccc(I)c3)ncnc12,adenosine receptor agonist,Phase 3
+ibrutinib,Nc1ncnc2n(nc(-c3ccc(Oc4ccccc4)cc3)c12)[C@@H]1CCCN(C1)C(=O)C=C,Bruton's tyrosine kinase (BTK) inhibitor,Launched
+ibudilast,CC(C)C(=O)c1c(nn2ccccc12)C(C)C,leukotriene receptor antagonist|phosphodiesterase inhibitor,Launched
+ibuprofen,"CC(C)Cc1ccc(cc1)[C@@H](C)C(O)=O |&1:10,r|",cyclooxygenase inhibitor,Launched
+ibutamoren,CC(C)(N)C(=O)N[C@H](COCc1ccccc1)C(=O)N1CCC2(CN(c3ccccc23)S(C)(=O)=O)CC1,growth hormone secretagogue receptor agonist,Phase 2
+ibutilide,CCCCCCCN(CC)CCC[C@@H](O)c1ccc(NS(C)(=O)=O)cc1 |&1:13|,potassium channel blocker,Launched
+"ICI-185,282",OC(=O)CCC\C=C/C[C@@H]1CO[C@@H](O[C@@H]1c1ccccc1O)C(F)(F)F,thromboxane receptor antagonist,Phase 1
+ICI-192605,OC(=O)CC\C=C/C[C@@H]1CO[C@@H](O[C@@H]1c1ccccc1O)c1ccccc1Cl,thromboxane receptor antagonist,Phase 2
+idalopirdine,FC(F)C(F)(F)COc1cccc(CNCCc2c[nH]c3cc(F)ccc23)c1,serotonin receptor antagonist,Phase 3
+idasanutlin,COc1cc(ccc1NC(=O)[C@@H]1N[C@@H](CC(C)(C)C)[C@@](C#N)([C@H]1c1cccc(Cl)c1F)c1ccc(Cl)cc1F)C(O)=O,MDM inhibitor,Phase 3
+idebenone,"COC1=C(OC)C(=O)C(CCCCCCCCCCO)=C(C)C1=O |c:2,t:19|",calcium channel modulator,Launched
+idelalisib,CC[C@H](Nc1ncnc2nc[nH]c12)c1nc2cccc(F)c2c(=O)n1-c1ccccc1,PI3K inhibitor,Launched
+ifosfamide,ClCCN[P@@]1(=O)OCCCN1CCCl |r|,DNA alkylating agent,Launched
+iguratimod,CS(=O)(=O)Nc1cc2occ(NC=O)c(=O)c2cc1Oc1ccccc1,cyclooxygenase inhibitor|NFkB pathway inhibitor,Launched
+IKK-2-inhibitor-V,Oc1ccc(Cl)cc1C(=O)Nc1cc(cc(c1)C(F)(F)F)C(F)(F)F,IKK inhibitor|NFkB pathway inhibitor,Phase 1
+ilomastat,CNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](CC(C)C)CC(=O)NO,matrix metalloprotease inhibitor,Phase 3
+imatinib,CN1CCN(Cc2ccc(cc2)C(=O)Nc2ccc(C)c(Nc3nccc(n3)-c3cccnc3)c2)CC1,Bcr-Abl kinase inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor,Launched
+imexon,"NC1=NC(=O)N2C[C@@H]12 |r,t:1|",apoptosis stimulant|ribonucleotide reductase inhibitor,Phase 2
+imiloxan,CCn1ccnc1C[C@H]1COc2ccccc2O1 |&1:8|,adrenergic receptor antagonist,Phase 1
+imipramine,CN(C)CCCN1c2ccccc2CCc2ccccc12,norepinephrine reputake inhibitor|serotonin reuptake inhibitor,Launched
+imiquimod,CC(C)Cn1cnc2c(N)nc3ccccc3c12,interferon inducer|toll-like receptor agonist,Launched
+indacaterol,CCc1cc2CC(Cc2cc1CC)NC[C@H](O)c1ccc(O)c2[nH]c(=O)ccc12,adrenergic receptor agonist,Launched
+indapamide,"C[C@H]1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(c1)S(N)(=O)=O |&1:1,r|",thiazide diuretic,Launched
+indibulin,Clc1ccc(Cn2cc(C(=O)C(=O)Nc3ccncc3)c3ccccc23)cc1,tubulin polymerization inhibitor,Phase 1/Phase 2
+indinavir,CC(C)(C)NC(=O)[C@@H]1CN(Cc2cccnc2)CCN1C[C@@H](O)C[C@@H](Cc1ccccc1)C(=O)N[C@@H]1[C@H](O)Cc2ccccc12,HIV protease inhibitor,Launched
+indiplon,CN(C(C)=O)c1cccc(c1)-c1ccnc2c(cnn12)C(=O)c1cccs1,benzodiazepine receptor agonist,Phase 3
+indirubin,O=C1Nc2ccccc2\C1=C1\Nc2ccccc2C1=O,CDK inhibitor|glycogen synthase kinase inhibitor,Phase 2/Phase 3
+indobufen,"CC[C@@H](C(O)=O)c1ccc(cc1)N1Cc2ccccc2C1=O |&1:2,r|",cyclooxygenase inhibitor|platelet aggregation inhibitor,Launched
+indole-3-carbinol,OCc1c[nH]c2ccccc12,"aryl hydrocarbon receptor agonist|indoleamine 2,3-dioxygenase inhibitor",Phase 2/Phase 3
+indomethacin,COc1ccc2n(C(=O)c3ccc(Cl)cc3)c(C)c(CC(O)=O)c2c1,cyclooxygenase inhibitor,Launched
+indoprofen,"C[C@@H](C(O)=O)c1ccc(cc1)N1Cc2ccccc2C1=O |&1:1,r|",cyclooxygenase inhibitor|prostanoid receptor antagonist,Withdrawn
+indoramin,O=C(NC1CCN(CCc2c[nH]c3ccccc23)CC1)c1ccccc1,adrenergic receptor antagonist,Launched
+indoximod,Cn1cc(C[C@@H](N)C(O)=O)c2ccccc12,"indoleamine 2,3-dioxygenase inhibitor",Phase 2
+ingenol-mebutate,"C\C=C(\C)C(=O)O[C@H]1C(C)=C[C@@]23[C@H](C)C[C@@H]4[C@H]([C@H](C=C(CO)[C@@H](O)[C@]12O)C3=O)C4(C)C |c:9,t:18|",PKC activator,Launched
+iniparib,NC(=O)c1ccc(I)c(c1)[N+]([O-])=O,PARP inhibitor,Phase 3
+inositol,O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@H](O)[C@@H]1O,insulin sensitizer,Launched
+IOWH032,Oc1c(Br)cc(cc1Br)-c1noc(n1)C(=O)NCc1ccc(Oc2ccccc2)cc1,CFTR channel antagonist,Phase 2
+ipriflavone,CC(C)Oc1ccc2c(c1)occ(-c1ccccc1)c2=O,bone resorption inhibitor,Launched
+irbesartan,CCCCC1=NC2(CCCC2)C(=O)N1Cc1ccc(cc1)-c1ccccc1-c1nn[nH]n1 |t:4|,angiotensin receptor antagonist,Launched
+irinotecan,CCc1c2Cn3c(cc4c(COC(=O)[C@]4(O)CC)c3=O)-c2nc2ccc(OC(=O)N3CCC(CC3)N3CCCCC3)cc12,topoisomerase inhibitor,Launched
+irsogladine,Nc1nc(N)nc(n1)-c1cc(Cl)ccc1Cl,phosphodiesterase inhibitor,Launched
+isbufylline,CC(C)Cn1cnc2n(C)c(=O)n(C)c(=O)c12,phosphodiesterase inhibitor,Phase 2
+isofloxythepin,"CC(C)c1ccc2Sc3cc(F)ccc3C[C@@H](N3CCN(CCO)CC3)c2c1 |&1:16,r|",dopamine receptor antagonist,Phase 2
+isoniazid,NNC(=O)c1ccncc1,FABI inhibitor,Launched
+isosorbide-mononitrate,O[C@H]1CO[C@@H]2[C@@H](CO[C@H]12)O[N+]([O-])=O,nitric oxide stimulant,Launched
+isradipine,"COC(=O)C1=C(C)NC(C)=C([C@@H]1c1cccc2nonc12)C(=O)OC(C)C |r,c:4,9|",calcium channel blocker,Launched
+istaroxime,C[C@]12CC[C@H]3[C@@H](CC(=O)[C@H]4C\C(CC[C@]34C)=N\OCCN)[C@@H]1CCC2=O,ATPase inhibitor,Phase 2
+itopride,COc1ccc(cc1OC)C(=O)NCc1ccc(OCCN(C)C)cc1,dopamine receptor antagonist,Launched
+ivacaftor,CC(C)(C)c1cc(c(NC(=O)c2c[nH]c3ccccc3c2=O)cc1O)C(C)(C)C,CFTR channel potentiator,Launched
+ixabepilone,C[C@H]1CCC[C@@]2(C)O[C@H]2C[C@H](NC(=O)C[C@H](O)C(C)(C)C(=O)[C@H](C)[C@H]1O)C(\C)=C\c1csc(C)n1,microtubule stabilizing agent,Launched
+ixazomib,CC(C)C[C@H](NC(=O)CNC(=O)c1cc(Cl)ccc1Cl)B(O)O,proteasome inhibitor,Launched
+ixazomib-citrate,"CC(C)C[C@H](NC(=O)CNC(=O)c1cc(Cl)ccc1Cl)B1OC(=O)C[C@@](CC(O)=O)(O1)C(O)=O |a:4,&1:25|",proteasome inhibitor,Launched
+JNJ-26481585,Cn1cc(CNCC2CCN(CC2)c2ncc(cn2)C(=O)NO)c2ccccc12,HDAC inhibitor,Phase 2
+JNJ-38877605,Cn1cc(cn1)-c1ccc2nnc(n2n1)C(F)(F)c1ccc2ncccc2c1,tyrosine kinase inhibitor,Phase 1
+JTC-801,CCc1ccc(OCc2ccccc2C(=O)Nc2ccc3nc(C)cc(N)c3c2)cc1,opioid receptor antagonist,Phase 2
+JTE-907,CCCCCOc1c(OC)ccc2cc(C(=O)NCc3ccc4OCOc4c3)c(=O)[nH]c12,cannabinoid receptor inverse agonist,Phase 1
+kakonein,"OC[C@H]1O[C@@H]([C@@H](O)[C@@H](O)[C@@H]1O)c1c(O)ccc2c1occ(-c1ccc(O)cc1)c2=O |&1:2,&2:4,&3:5,&4:7,&5:9,r|",GABA receptor antagonist|serotonin receptor antagonist,Phase 2
+KBG,"O[C@H]1O[C@@H]2CO[C@@H](O[C@H]2[C@H](O)[C@H]1O)c1ccccc1 |a:3,8,9,11,&1:1,&2:6|",neprilysin inhibitor,Phase 2
+KD-023,CCCCCCCCCCCCCCOc1ccc(o1)C(O)=O,ACAT inhibitor,Phase 2
+KD025,CC(C)NC(=O)COc1cccc(c1)-c1nc(Nc2ccc3n[nH]cc3c2)c2ccccc2n1,rho associated kinase inhibitor,Phase 2
+ketanserin,Fc1ccc(cc1)C(=O)C1CCN(CCn2c(=O)[nH]c3ccccc3c2=O)CC1,serotonin receptor antagonist,Launched
+ketoprofen,"C[C@@H](C(O)=O)c1cccc(c1)C(=O)c1ccccc1 |&1:1,r|",cyclooxygenase inhibitor,Launched
+ketotifen,CN1CCC(CC1)=C1c2ccsc2C(O)=Cc2ccccc12 |c:16|,histamine receptor agonist|leukotriene receptor antagonist|phosphodiesterase inhibitor,Launched
+KW-2449,O=C(N1CCNCC1)c1ccc(\C=C\c2[nH]nc3ccccc23)cc1,Abl kinase inhibitor|Aurora kinase inhibitor|FLT3 inhibitor,Phase 1
+KW-2478,CCc1c(O)cc(O)c(C(=O)c2ccc(OCCN3CCOCC3)c(OC)c2)c1CC(=O)N(CCOC)CCOC,HSP inhibitor,Phase 1/Phase 2
+KX2-391,O=C(Cc1ccc(cn1)-c1ccc(OCCN2CCOCC2)cc1)NCc1ccccc1,SRC inhibitor|tubulin polymerization inhibitor,Phase 3
+L-citrulline,"N[C@@H](CCCNC(N)=O)C(O)=O |&1:1,r|",nitric oxide stimulant,Launched
+L-ergothioneine,C[N+](C)(C)[C@@H](Cc1c[nH]c(=S)[nH]1)C(O)=O,free radical scavenger,Phase 3
+L-NAME,COC(=O)[C@@H](N)CCCNC(N)=N[N+]([O-])=O,nitric oxide synthase inhibitor,Phase 2/Phase 3
+L-655240,Cc1c(CC(C)(C)C(O)=O)n(Cc2ccc(Cl)cc2)c2ccc(F)cc12,thromboxane receptor antagonist,Phase 1
+L-690330,CC(Oc1ccc(O)cc1)(P(O)(O)=O)P(O)(O)=O,inositol monophosphatase inhibitor,Preclinical
+lacidipine,"CCOC(=O)C1=C(C)NC(C)=C(C1c1ccccc1\C=C\C(=O)OC(C)(C)C)C(=O)OCC |c:5,10|",calcium channel blocker,Launched
+lamivudine,Nc1ccn([C@@H]2CS[C@H](CO)O2)c(=O)n1,nucleoside reverse transcriptase inhibitor,Launched
+lamotrigine,Nc1nnc(c(N)n1)-c1cccc(Cl)c1Cl,serotonin receptor antagonist|sodium channel blocker,Launched
+lapatinib,CS(=O)(=O)CCNCc1ccc(o1)-c1ccc2ncnc(Nc3ccc(OCc4cccc(F)c4)c(Cl)c3)c2c1,EGFR inhibitor,Launched
+laropiprant,CS(=O)(=O)c1cc(F)cc2c3CC[C@H](CC(O)=O)c3n(Cc3ccc(Cl)cc3)c12,prostanoid receptor antagonist,Launched
+latanoprost,CC(C)OC(=O)CCC\C=C/C[C@H]1[C@@H](O)C[C@@H](O)[C@@H]1CC[C@@H](O)CCc1ccccc1,prostanoid receptor agonist,Launched
+LCL-161,CN[C@@H](C)C(=O)N[C@@H](C1CCCCC1)C(=O)N1CCC[C@H]1c1nc(cs1)C(=O)c1ccc(F)cc1,XIAP inhibitor,Phase 2
+LCQ908,OC(=O)C[C@H]1CC[C@@H](CC1)c1ccc(cc1)-c1ccc(Nc2ccc(nc2)C(F)(F)F)cn1 |r|,diacylglycerol O acyltransferase inhibitor,Phase 3
+ledipasvir,COC(=O)N[C@@H](C(C)C)C(=O)N1CC2(CC2)C[C@H]1c1nc(c[nH]1)-c1ccc2-c3ccc(cc3C(F)(F)c2c1)-c1ccc2nc([nH]c2c1)[C@@H]1[C@H]2CC[C@H](C2)N1C(=O)[C@@H](NC(=O)OC)C(C)C,HCV inhibitor,Launched
+leflunomide,Cc1oncc1C(=O)Nc1ccc(cc1)C(F)(F)F,dihydroorotate dehydrogenase inhibitor|PDGFR tyrosine kinase receptor inhibitor,Launched
+lenalidomide,"Nc1cccc2C(=O)N(Cc12)[C@H]1CCC(=O)NC1=O |&1:11,r|",anticancer agent,Launched
+lenvatinib,COc1cc2nccc(Oc3ccc(NC(=O)NC4CC4)c(Cl)c3)c2cc1C(N)=O,FGFR inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|VEGFR inhibitor,Launched
+lerisetron,C(c1ccccc1)n1c(nc2ccccc12)N1CCNCC1,serotonin receptor antagonist,Phase 3
+lersivirine,CCc1nn(CCO)c(CC)c1Oc1cc(cc(c1)C#N)C#N,non-nucleoside reverse transcriptase inhibitor,Phase 2
+lesinurad,OC(=O)CSc1nnc(Br)n1-c1ccc(C2CC2)c2ccccc12,uric acid diuretic,Launched
+lestaurtinib,"C[C@]12O[C@@H](C[C@]1(O)CO)n1c3ccccc3c3c4C(=O)NCc4c4c5ccccc5n2c4c13 |a:1,5,&1:3|",FLT3 inhibitor|growth factor receptor inhibitor|JAK inhibitor,Phase 3
+letermovir,COc1cccc(c1)N1CCN(CC1)C1=Nc2c(F)cccc2[C@H](CC(O)=O)N1c1cc(ccc1OC)C(F)(F)F |t:16|,CMV terminase inhibitor,Launched
+letrozole,N#Cc1ccc(cc1)C(c1ccc(cc1)C#N)n1cncn1,aromatase inhibitor,Launched
+levalbuterol,CC(C)(C)NC[C@H](O)c1ccc(O)c(CO)c1,adrenergic receptor agonist,Launched
+levamisole,C1CN2C[C@@H](N=C2S1)c1ccccc1 |c:5|,acetylcholine receptor agonist,Withdrawn
+levetiracetam,CC[C@H](N1CCCC1=O)C(N)=O,calcium channel blocker,Launched
+levobunolol,CC(C)(C)NC[C@H](O)COc1cccc2C(=O)CCCc12,adrenergic receptor antagonist,Launched
+levocabastine,C[C@@H]1CN(CC[C@]1(C(O)=O)c1ccccc1)[C@H]1CC[C@](CC1)(C#N)c1ccc(F)cc1,histamine receptor antagonist,Launched
+levocetirizine,OC(=O)COCCN1CCN(CC1)[C@H](c1ccccc1)c1ccc(Cl)cc1,histamine receptor antagonist,Launched
+levofloxacin,C[C@H]1COc2c(N3CCN(C)CC3)c(F)cc3c2n1cc(C(O)=O)c3=O,bacterial DNA gyrase inhibitor,Launched
+levomequitazine,"C([C@H]1CN2CCC1CC2)N1c2ccccc2Sc2ccccc12 |&1:1,r|",histamine receptor antagonist,Phase 2
+levonorgestrel,CC[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@H]34)[C@@H]1CC[C@@]2(O)C#C |t:9|,estrogen receptor agonist|glucocorticoid receptor antagonist|progesterone receptor agonist|progesterone receptor antagonist,Launched
+levosimendan,C[C@@H]1CC(=O)NN=C1c1ccc(NN=C(C#N)C#N)cc1 |c:6|,calcium sensitizer,Launched
+levothyroxine,N[C@@H](Cc1cc(I)c(Oc2cc(I)c(O)c(I)c2)c(I)c1)C(O)=O,thyroid hormone stimulant,Launched
+licarbazepine,"NC(=O)N1c2ccccc2C[C@@H](O)c2ccccc12 |&1:11,r|",voltage-gated sodium channel blocker,Phase 3
+lidamidine,CNC(=N)NC(=O)Nc1c(C)cccc1C,adrenergic receptor agonist,Launched
+lidocaine,CCN(CC)CC(=O)Nc1c(C)cccc1C,histamine receptor agonist,Launched
+lidoflazine,Cc1cccc(C)c1NC(=O)CN1CCN(CCCC(c2ccc(F)cc2)c2ccc(F)cc2)CC1,calcium channel blocker,Launched
+linagliptin,CC#CCn1c(nc2n(C)c(=O)n(Cc3nc(C)c4ccccc4n3)c(=O)c12)N1CCC[C@@H](N)C1,dipeptidyl peptidase inhibitor,Launched
+linezolid,CC(=O)NC[C@H]1CN(C(=O)O1)c1ccc(N2CCOCC2)c(F)c1,bacterial 50S ribosomal subunit inhibitor,Launched
+linifanib,Cc1ccc(F)c(NC(=O)Nc2ccc(cc2)-c2cccc3n[nH]c(N)c23)c1,PDGFR tyrosine kinase receptor inhibitor|VEGFR inhibitor,Phase 3
+linopirdine,O=C1N(c2ccccc2C1(Cc1ccncc1)Cc1ccncc1)c1ccccc1,potassium channel blocker,Phase 3
+linsidomine,Nc1c[n+](no1)N1CCOCC1,nitric oxide donor,Launched
+linsitinib,C[C@@]1(O)C[C@@H](C1)c1nc(-c2ccc3ccc(nc3c2)-c2ccccc2)c2c(N)nccn12 |r|,IGF-1 inhibitor,Phase 3
+liranaftate,COc1cccc(n1)N(C)C(=S)Oc1ccc2CCCCc2c1,fungal squalene epoxidase inhibitor,Launched
+lirimilast,CS(=O)(=O)Oc1ccc2c(NC(N)=O)c(oc2c1)C(=O)c1ccc(Cl)cc1Cl,phosphodiesterase inhibitor,Phase 2
+lisinopril,NCCCC[C@H](N[C@@H](CCc1ccccc1)C(O)=O)C(=O)N1CCC[C@H]1C(O)=O,angiotensin converting enzyme inhibitor,Launched
+lisofylline,"C[C@@H](O)CCCCn1c(=O)n(C)c2ncn(C)c2c1=O |&1:1,r|",interleukin receptor antagonist|STAT inhibitor,Phase 2
+lobenzarit,OC(=O)c1ccccc1Nc1cc(Cl)ccc1C(O)=O,immunosuppressant,Launched
+lodoxamide,OC(=O)C(=O)Nc1cc(cc(NC(=O)C(O)=O)c1Cl)C#N,histamine receptor antagonist,Launched
+lofexidine,"C[C@@H](Oc1c(Cl)cccc1Cl)C1=NCCN1 |r,t:12|",adrenergic receptor agonist,Launched
+lomeguatrib,Nc1nc(OCc2cc(Br)cs2)c2[nH]cnc2n1,O6-alkylguanine-DNA alkyltransferase inhibitor,Phase 2
+lomerizine,COc1ccc(CN2CCN(CC2)C(c2ccc(F)cc2)c2ccc(F)cc2)c(OC)c1OC,calcium channel blocker,Launched
+lomitapide,FC(F)(F)CNC(=O)C1(CCCCN2CCC(CC2)NC(=O)c2ccccc2-c2ccc(cc2)C(F)(F)F)c2ccccc2-c2ccccc12,microsomal trigylceride transfer protein inhibitor,Launched
+lonafarnib,NC(=O)N1CCC(CC(=O)N2CCC(CC2)[C@H]2c3ncc(Br)cc3CCc3cc(Cl)cc(Br)c23)CC1,farnesyltransferase inhibitor,Phase 3
+lonidamine,OC(=O)c1nn(Cc2ccc(Cl)cc2Cl)c2ccccc12,glucokinase inhibitor,Launched
+loperamide,CN(C)C(=O)C(CCN1CCC(O)(CC1)c1ccc(Cl)cc1)(c1ccccc1)c1ccccc1,opioid receptor agonist,Launched
+lopinavir,CC(C)[C@H](N1CCCNC1=O)C(=O)N[C@H](C[C@H](O)[C@H](Cc1ccccc1)NC(=O)COc1c(C)cccc1C)Cc1ccccc1,HIV protease inhibitor,Launched
+loratadine,CCOC(=O)N1CCC(CC1)=C1c2ccc(Cl)cc2CCc2cccnc12,histamine receptor antagonist,Launched
+losartan,CCCCc1nc(Cl)c(CO)n1Cc1ccc(cc1)-c1ccccc1-c1nn[nH]n1,angiotensin receptor antagonist,Launched
+losmapimod,Cc1c(F)cc(cc1-c1ccc(cn1)C(=O)NCC(C)(C)C)C(=O)NC1CC1,p38 MAPK inhibitor,Phase 3
+lucitanib,CNC(=O)c1cccc2cc(Oc3ccnc4cc(OCC5(N)CC5)c(OC)cc34)ccc12,FGFR inhibitor|VEGFR inhibitor,Phase 2
+luliconazole,Clc1ccc([C@@H]2CS\C(S2)=C(\C#N)n2ccnc2)c(Cl)c1,sterol demethylase inhibitor,Launched
+lumacaftor,Cc1ccc(NC(=O)C2(CC2)c2ccc3OC(F)(F)Oc3c2)nc1-c1cccc(c1)C(O)=O,CFTR channel agonist,Launched
+lurasidone,O=C1[C@H]2[C@@H]3CC[C@@H](C3)[C@H]2C(=O)N1C[C@@H]1CCCC[C@H]1CN1CCN(CC1)c1nsc2ccccc12,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+luteolin,Oc1cc(O)c2c(c1)oc(cc2=O)-c1ccc(O)c(O)c1,glucosidase inhibitor,Phase 2
+LXR-623,Fc1ccc(cc1)-c1n(Cc2ccc(F)cc2Cl)nc2c(cccc12)C(F)(F)F,LXR agonist,Phase 1
+LX1031,COc1cccc(c1)-c1ccc(cc1)[C@@H](Oc1cc(nc(N)n1)-c1ccc(C[C@H](N)C(O)=O)cc1)C(F)(F)F,tryptophan hydroxylase inhibitor,Phase 2
+LY2090314,Fc1cc2CN(CCn3cc(C4=C(C(=O)NC4=O)c4cnc5ccccn45)c(c1)c23)C(=O)N1CCCCC1 |t:11|,glycogen synthase kinase inhibitor,Phase 2
+LY215490,OC(=O)[C@@H]1C[C@H]2C[C@@H](CCc3nn[nH]n3)CC[C@H]2CN1,glutamate receptor antagonist,Phase 1
+LY2157299,Cc1cccc(n1)-c1nn2CCCc2c1-c1ccnc2ccc(cc12)C(N)=O,TGF beta receptor inhibitor,Phase 2/Phase 3
+LY2228820,CC(C)(C)Cn1c(N)nc2ccc(nc12)-c1nc([nH]c1-c1ccc(F)cc1)C(C)(C)C,p38 MAPK inhibitor,Phase 2
+LY2334737,CCCC(CCC)C(=O)Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)C2(F)F)c(=O)n1,antitumor agent|ribonucleotide reductase inhibitor,Phase 1
+LY2784544,Cc1cc(Nc2cc(CN3CCOCC3)c3nc(C)c(Cc4ccc(Cl)cc4F)n3n2)[nH]n1,JAK inhibitor,Phase 2
+LY2801653,Cc1ccc(C(=O)Nc2ccc(Oc3cc4cnn(C)c4cc3-c3cn[nH]c3)c(F)c2)c(=O)n1-c1ccc(F)cc1,MET inhibitor,Phase 2
+LY2811376,C[C@]1(CCSC(N)=N1)c1cc(c(F)cc1F)-c1cncnc1 |c:6|,beta-secretase inhibitor,Phase 1
+LY2874455,C[C@@H](Oc1ccc2n[nH]c(\C=C\c3cnn(CCO)c3)c2c1)c1c(Cl)cncc1Cl,FGFR antagonist,Phase 1
+macitentan,CCCNS(=O)(=O)Nc1ncnc(OCCOc2ncc(Br)cn2)c1-c1ccc(Br)cc1,endothelin receptor antagonist,Launched
+malotilate,CC(C)OC(=O)C(C(=O)OC(C)C)=C1SC=CS1 |c:15|,protein synthesis stimulant,Launched
+maribavir,CC(C)Nc1nc2cc(Cl)c(Cl)cc2n1[C@H]1O[C@@H](CO)[C@H](O)[C@@H]1O,cytomegalovirus inhibitor|protein kinase inhibitor,Phase 3
+marimastat,CNC(=O)[C@@H](NC(=O)[C@H](CC(C)C)[C@H](O)C(=O)NO)C(C)(C)C,matrix metalloprotease inhibitor,Phase 3
+masitinib,CN1CCN(Cc2ccc(cc2)C(=O)Nc2ccc(C)c(Nc3nc(cs3)-c3cccnc3)c2)CC1,KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|SRC inhibitor,Launched
+masoprocol,"C[C@@H](Cc1ccc(O)c(O)c1)[C@@H](C)Cc1ccc(O)c(O)c1 |&1:1,&2:11,r|",lipoxygenase inhibitor,Launched
+MBX-2982,CCc1cnc(nc1)N1CCC(CC1)c1nc(COc2ccc(cc2)-n2cnnn2)cs1,glucose dependent insulinotropic receptor agonist,Phase 2
+mCPP,Clc1cccc(c1)N1CCNCC1,serotonin receptor agonist,Phase 2
+MD-920,C[C@@]12[C@H]3[C@H](C(O)=O)[C@@]45CC(=C)[C@@](O)(C4)CC[C@H]5[C@]3(OC1=O)C=C[C@@H]2O |c:25|,NFkB pathway inhibitor,Phase 1
+mebendazole,COC(=O)Nc1nc2ccc(cc2[nH]1)C(=O)c1ccccc1,tubulin polymerization inhibitor,Launched
+mecamylamine,CNC1(C)C2CCC(C2)C1(C)C,acetylcholine receptor antagonist,Launched
+meclofenamic-acid,Cc1ccc(Cl)c(Nc2ccccc2C(O)=O)c1Cl,cyclooxygenase inhibitor|prostanoid receptor antagonist,Launched
+meglitinide,COc1ccc(Cl)cc1C(=O)NCCc1ccc(cc1)C(O)=O,potassium channel blocker,Phase 2
+meisoindigo,CN1C(=O)\C(=C2\C(=O)Nc3ccccc23)c2ccccc12,STAT inhibitor,Phase 3
+melatonin,COc1ccc2[nH]cc(CCNC(C)=O)c2c1,melatonin receptor agonist|nitric oxide synthase inhibitor,Launched
+melperone,CC1CCN(CCCC(=O)c2ccc(F)cc2)CC1,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+menadione,CC1=CC(=O)c2ccccc2C1=O |t:1|,mitochondrial DNA polymerase inhibitor|phosphatase inhibitor,Launched
+mepacrine,CCN(CC)CCC[C@@H](C)Nc1c2ccc(Cl)cc2nc2ccc(OC)cc12 |&1:8|,cytokine production inhibitor|NFkB pathway inhibitor|TP53 activator,Launched
+mephentermine,CNC(C)(C)Cc1ccccc1,adrenergic receptor agonist,Launched
+mepivacaine,CN1CCCC[C@@H]1C(=O)Nc1c(C)cccc1C |&1:6|,potassium channel blocker|sodium channel blocker,Launched
+meptazinol,CC[C@]1(CCCCN(C)C1)c1cccc(O)c1 |&1:2|,opioid receptor agonist,Launched
+mepyramine,COc1ccc(CN(CCN(C)C)c2ccccn2)cc1,histamine receptor antagonist,Launched
+merbarone,Oc1[nH]c(=S)[nH]c(=O)c1C(=O)Nc1ccccc1,topoisomerase inhibitor,Phase 2
+mercaptopurine,S=c1nc[nH]c2nc[nH]c12,immunosuppressant|protein synthesis inhibitor|purine antagonist,Launched
+mericitabine,CC(C)C(=O)OC[C@H]1O[C@@H](n2ccc(N)nc2=O)[C@](C)(F)[C@@H]1OC(=O)C(C)C,HCV inhibitor,Phase 2
+merimepodib,COc1cc(NC(=O)Nc2cccc(CNC(=O)O[C@H]3CCOC3)c2)ccc1-c1cnco1,inosine monophosphate dehydrogenase inhibitor,Phase 2
+mestinon,CN(C)C(=O)Oc1ccc[n+](C)c1,cholinesterase inhibitor,Launched
+mesulergine,CN(C)S(=O)(=O)N[C@H]1C[C@H]2[C@@H](Cc3cn(C)c4cccc2c34)N(C)C1,dopamine receptor agonist,Phase 2
+metamizole,CN(CS(O)(=O)=O)c1c(C)n(C)n(-c2ccccc2)c1=O,cyclooxygenase inhibitor|opioid receptor agonist,Withdrawn
+metatinib,Nc1nccc(Oc2ccc(NC(=O)c3c[nH]cc(-c4ccc(F)cc4)c3=O)cc2F)c1Cl,Bcr-Abl kinase inhibitor,Phase 1
+metenkephalin,"CSCC[C@@H](NC(=O)[C@@H](Cc1ccccc1)NC(=O)CNC(=O)CNC(=O)[C@@H](N)Cc1ccc(O)cc1)C(O)=O |&1:4,&2:8,&3:27,r|",immunostimulant,Phase 2
+metformin,CN(C)C(=N)N=C(N)N,insulin sensitizer,Launched
+methimazole,Cn1cc[nH]c1=S,antithyroid agent,Launched
+methocarbamol,"COc1ccccc1OC[C@@H](O)COC(N)=O |&1:10,r|",muscle relaxant,Launched
+methoxsalen,COc1c2occc2cc2ccc(=O)oc12,DNA synthesis inhibitor,Launched
+methyldopa,C[C@](N)(Cc1ccc(O)c(O)c1)C(O)=O,adrenergic receptor agonist,Launched
+metoclopramide,CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+metolazone,"C[C@H]1Nc2cc(Cl)c(cc2C(=O)N1c1ccccc1C)S(N)(=O)=O |&1:1,r|",carbonic anhydrase inhibitor,Launched
+metronidazole,Cc1ncc(n1CCO)[N+]([O-])=O,DNA inhibitor,Launched
+MF-101,Oc1ccc(cc1)[C@@H]1CC(=O)c2ccc(O)cc2O1,estrogen receptor agonist,Phase 3
+MG-132,CC(C)C[C@H](NC(=O)[C@H](CC(C)C)NC(=O)[C@H](CC(C)C)NC(=O)OCc1ccccc1)C=O,proteasome inhibitor,Preclinical
+mianserin,CN1CCN2C(C1)c1ccccc1Cc1ccccc21,serotonin receptor antagonist,Launched
+mibampator,CC(C)S(=O)(=O)NC[C@H](C)c1ccc(cc1)-c1ccc(CCNS(C)(=O)=O)cc1,glutamate receptor modulator,Phase 2
+mibefradil,COCC(=O)O[C@]1(CCN(C)CCCc2nc3ccccc3[nH]2)CCc2cc(F)ccc2[C@@H]1C(C)C,T-type calcium channel blocker,Withdrawn
+midodrine,COc1ccc(OC)c(c1)[C@@H](O)CNC(=O)CN |&1:10|,adrenergic receptor agonist,Launched
+midostaurin,CO[C@@H]1[C@@H](C[C@H]2O[C@]1(C)n1c3ccccc3c3c4CNC(=O)c4c4c5ccccc5n2c4c13)N(C)C(=O)c1ccccc1,FLT3 inhibitor|KIT inhibitor|PKC inhibitor,Launched
+miglustat,CCCCN1C[C@H](O)[C@@H](O)[C@H](O)[C@H]1CO,glycosyl transferase inhibitor,Launched
+milacemide,CCCCCNCC(N)=O,monoamine oxidase inhibitor,Phase 3
+milrinone,Cc1[nH]c(=O)c(cc1-c1ccncc1)C#N,phosphodiesterase inhibitor,Launched
+minaprine,Cc1cc(nnc1NCCN1CCOCC1)-c1ccccc1,serotonin reuptake inhibitor,Withdrawn
+minoxidil,Nc1cc(nc(N)[n+]1[O-])N1CCCCC1,KATP activator|Kir6 channel (KATP) activator|vasodilator,Launched
+mirodenafil,CCCOc1ccc(cc1-c1nc2c(CCC)cn(CC)c2c(=O)[nH]1)S(=O)(=O)N1CCN(CCO)CC1,phosphodiesterase inhibitor,Launched
+mirtazapine,"CN1CCN2[C@@H](C1)c1ccccc1Cc1cccnc21 |&1:5,r|",adrenergic receptor antagonist|serotonin receptor antagonist,Launched
+mitiglinide,OC(=O)[C@H](CC(=O)N1C[C@H]2CCCC[C@H]2C1)Cc1ccccc1,insulin secretagogue,Launched
+mitoxantrone,OCCNCCNc1ccc(NCCNCCO)c2C(=O)c3c(O)ccc(O)c3C(=O)c12,topoisomerase inhibitor,Launched
+mizolastine,CN(C1CCN(CC1)c1nc2ccccc2n1Cc1ccc(F)cc1)c1nc(=O)cc[nH]1,histamine receptor antagonist,Launched
+MK-0752,OC(=O)CC[C@H]1CC[C@@](CC1)(c1cc(F)ccc1F)S(=O)(=O)c1ccc(Cl)cc1 |r|,gamma secretase inhibitor,Phase 1/Phase 2
+MK-0773,CN1[C@@H]2CC[C@H]3[C@@H]4CC[C@H](C(=O)NCc5nc6ncccc6[nH]5)[C@@]4(C)CC[C@@H]3[C@@]2(C)C=C(F)C1=O |t:35|,androgen receptor modulator,Phase 2
+MK-0812,CO[C@@H]1COCC[C@@H]1N[C@@H]1CC[C@](C1)(C(C)C)C(=O)N1CCc2ncc(cc2C1)C(F)(F)F,CC chemokine receptor antagonist,Phase 2
+MK-0893,COc1ccc2cc(ccc2c1)-c1cc(nn1[C@@H](C)c1ccc(cc1)C(=O)NCCC(O)=O)-c1cc(Cl)cc(Cl)c1,glucagon receptor antagonist,Phase 2
+MK-1775,CN1CCN(CC1)c1ccc(Nc2ncc3c(n2)n(-c2cccc(n2)C(C)(C)O)n(CC=C)c3=O)cc1,WEE1 kinase inhibitor,Phase 2
+MK-2206,NC1(CCC1)c1ccc(cc1)-c1nc2ccn3c(n[nH]c3=O)c2cc1-c1ccccc1,AKT inhibitor,Phase 2
+MK-2461,CN(C[C@@H]1COCCO1)S(=O)(=O)Nc1ccc2ccc3ncc(cc3c(=O)c2c1)-c1cnn(C)c1,FGFR inhibitor|VEGFR inhibitor,Phase 1/Phase 2
+MK-3207,Fc1cc(F)cc(c1)[C@@H]1CNC2(CCCC2)C(=O)N1CC(=O)Nc1ccc2C[C@]3(Cc2c1)C(=O)Nc1ncccc31,calcitonin antagonist,Phase 2
+MK-5108,OC(=O)[C@@]1(Cc2cccc(Nc3nccs3)n2)CC[C@@H](CC1)Oc1cccc(Cl)c1F |r|,Aurora kinase inhibitor,Phase 1
+MK-8033,Cn1cc(cn1)-c1cnc2ccc3ccc(CS(=O)(=O)NCc4ccccn4)cc3c(=O)c2c1,c-Met inhibitor,Phase 1
+MK-8245,OC(=O)Cn1nnc(n1)-c1cc(no1)N1CCC(CC1)Oc1cc(F)ccc1Br,stearoyl-CoA desaturase inhibitor,Phase 2
+MLN0128,CC(C)n1nc(-c2ccc3oc(N)nc3c2)c2c(N)ncnc12,mTOR inhibitor,Phase 2
+MLN2480,C[C@@H](NC(=O)c1ncnc(N)c1Cl)c1ncc(s1)C(=O)Nc1cc(c(Cl)cn1)C(F)(F)F,RAF inhibitor,Phase 1/Phase 2
+MLN8054,OC(=O)c1ccc(Nc2ncc3CN=C(c4cc(Cl)ccc4-c3n2)c2c(F)cccc2F)cc1 |c:13|,Aurora kinase inhibitor,Phase 1
+moclobemide,Clc1ccc(cc1)C(=O)NCCN1CCOCC1,monoamine oxidase inhibitor,Launched
+molindone,CCc1c(C)[nH]c2CC[C@@H](CN3CCOCC3)C(=O)c12 |r|,dopamine receptor antagonist,Launched
+molsidomine,CCOC(=O)Nc1c[n+](no1)N1CCOCC1,guanylate cyclase stimulant,Launched
+moracizine,CCOC(=O)Nc1ccc2Sc3ccccc3N(C(=O)CCN3CCOCC3)c2c1,sodium channel blocker,Withdrawn
+moxifloxacin,COc1c(N2C[C@@H]3CCCN[C@@H]3C2)c(F)cc2c1n(cc(C(O)=O)c2=O)C1CC1,bacterial DNA gyrase inhibitor,Launched
+moxisylyte,CC(C)c1cc(OC(C)=O)c(C)cc1OCCN(C)C,adrenergic receptor antagonist,Withdrawn
+moxonidine,COc1nc(C)nc(Cl)c1NC1=NCCN1 |t:12|,imidazoline receptor agonist,Launched
+mozavaptan,"CN(C)[C@H]1CCCN(C(=O)c2ccc(NC(=O)c3ccccc3C)cc2)c2ccccc12 |&1:3,r|",vasopressin receptor antagonist,Launched
+mubritinib,FC(F)(F)c1ccc(\C=C\c2nc(COc3ccc(CCCCn4ccnn4)cc3)co2)cc1,protein tyrosine kinase inhibitor,Phase 1
+mycophenolate-mofetil,COc1c(C)c2COC(=O)c2c(O)c1C\C=C(/C)CCC(=O)OCCN1CCOCC1,dehydrogenase inhibitor|inositol monophosphatase inhibitor,Launched
+mycophenolic-acid,COc1c(C)c2COC(=O)c2c(O)c1C\C=C(/C)CCC(O)=O,dehydrogenase inhibitor|inositol monophosphatase inhibitor,Launched
+nafamostat,NC(=N)Nc1ccc(cc1)C(=O)Oc1ccc2cc(ccc2c1)C(N)=N,serine protease inhibitor,Launched
+naftidrofuryl,"CCN(CC)CCOC(=O)[C@@H](C[C@H]1CCCO1)Cc1cccc2ccccc12 |&1:10,&2:12|",adrenergic receptor antagonist,Launched
+naftifine,CN(C\C=C\c1ccccc1)Cc1cccc2ccccc12,fungal squalene epoxidase inhibitor,Launched
+nalbuphine,O[C@H]1CC[C@@]2(O)[C@H]3Cc4ccc(O)c5O[C@@H]1[C@]2(CCN3CC1CCC1)c45,opioid receptor agonist|opioid receptor antagonist,Launched
+naphazoline,C(C1=NCCN1)c1cccc2ccccc12 |t:1|,adrenergic receptor agonist,Launched
+naproxen,COc1ccc2cc(ccc2c1)[C@H](C)C(O)=O,cyclooxygenase inhibitor,Launched
+naringenin,Oc1ccc(cc1)[C@@H]1CC(=O)c2c(O)cc(O)cc2O1,aromatase inhibitor|TRPV antagonist,Phase 1
+narlaprevir,CCCC[C@H](NC(=O)[C@@H]1[C@@H]2[C@H](CN1C(=O)[C@@H](NC(=O)NC1(CS(=O)(=O)C(C)(C)C)CCCCC1)C(C)(C)C)C2(C)C)C(=O)C(=O)NC1CC1,HCV inhibitor,Phase 3
+nateglinide,CC(C)[C@H]1CC[C@@H](CC1)C(=O)N[C@H](Cc1ccccc1)C(O)=O,insulin secretagogue,Launched
+navitoclax,CC1(C)CCC(=C(CN2CCN(CC2)c2ccc(cc2)C(=O)NS(=O)(=O)c2ccc(N[C@H](CCN3CCOCC3)CSc3ccccc3)c(c2)S(=O)(=O)C(F)(F)F)C1)c1ccc(Cl)cc1 |t:5|,BCL inhibitor,Phase 2
+nefazodone,CCc1nn(CCCN2CCN(CC2)c2cccc(Cl)c2)c(=O)n1CCOc1ccccc1,adrenergic inhibitor|norepinephrine reuptake inhibitor|serotonin receptor antagonist|serotonin reuptake inhibitor,Withdrawn
+nefiracetam,Cc1cccc(C)c1NC(=O)CN1CCCC1=O,acetylcholine receptor agonist|benzodiazepine receptor agonist,Phase 3
+nelarabine,COc1nc(N)nc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1O,DNA synthesis inhibitor|T cell inhibitor,Launched
+neostigmine,CN(C)C(=O)Oc1cccc(c1)[N+](C)(C)C,acetylcholinesterase inhibitor,Launched
+nepafenac,NC(=O)Cc1cccc(C(=O)c2ccccc2)c1N,cyclooxygenase inhibitor,Launched
+neratinib,CCOc1cc2ncc(C#N)c(Nc3ccc(OCc4ccccn4)c(Cl)c3)c2cc1NC(=O)\C=C\CN(C)C,EGFR inhibitor,Launched
+nesbuvir,CNC(=O)c1c(oc2cc(N(CCO)S(C)(=O)=O)c(cc12)C1CC1)-c1ccc(F)cc1,RNA polymerase inhibitor,Phase 2
+netupitant,CN(C(=O)C(C)(C)c1cc(cc(c1)C(F)(F)F)C(F)(F)F)c1cnc(cc1-c1ccccc1C)N1CCN(C)CC1,tachykinin antagonist,Launched
+nevirapine,Cc1ccnc2N(C3CC3)c3ncccc3C(=O)Nc12,non-nucleoside reverse transcriptase inhibitor,Launched
+niacin,OC(=O)c1cccnc1,NAD precursor|vitamin B,Launched
+nicaraven,"C[C@@H](CNC(=O)c1cccnc1)NC(=O)c1cccnc1 |&1:1,r|",free radical scavenger,Phase 3
+nicardipine,"COC(=O)C1=C(C)NC(C)=C([C@@H]1c1cccc(c1)[N+]([O-])=O)C(=O)OCCN(C)Cc1ccccc1 |r,c:4,9|",calcium channel blocker,Launched
+nicergoline,CO[C@]12C[C@@H](COC(=O)c3cncc(Br)c3)CN(C)[C@@H]1Cc1cn(C)c3cccc2c13,adrenergic receptor antagonist,Launched
+niclosamide,Oc1ccc(Cl)cc1C(=O)Nc1ccc(cc1Cl)[N+]([O-])=O,DNA replication inhibitor|STAT inhibitor,Launched
+nicotinamide,NC(=O)c1cccnc1,protein synthesis stimulant,Launched
+nicotine,CN1CCC[C@H]1c1cccnc1,acetylcholine receptor agonist,Launched
+nikethamide,CCN(CC)C(=O)c1cccnc1,immunostimulant,Withdrawn
+nilotinib,Cc1cn(cn1)-c1cc(NC(=O)c2ccc(C)c(Nc3nccc(n3)-c3cccnc3)c2)cc(c1)C(F)(F)F,Abl kinase inhibitor|Bcr-Abl kinase inhibitor,Launched
+nimesulide,CS(=O)(=O)Nc1ccc(cc1Oc1ccccc1)[N+]([O-])=O,cyclooxygenase inhibitor,Launched
+nimodipine,"COCCOC(=O)C1=C(C)NC(C)=C([C@@H]1c1cccc(c1)[N+]([O-])=O)C(=O)OC(C)C |r,c:7,12|",calcium channel blocker,Launched
+nintedanib,COC(=O)c1ccc2\C(=C(\Nc3ccc(cc3)N(C)C(=O)CN3CCN(C)CC3)c3ccccc3)C(=O)Nc2c1,FGFR inhibitor|PDGFR tyrosine kinase receptor inhibitor|VEGFR inhibitor,Launched
+nitrendipine,"CCOC(=O)C1=C(C)NC(C)=C([C@@H]1c1cccc(c1)[N+]([O-])=O)C(=O)OC |r,c:5,10|",calcium channel blocker,Launched
+nizofenone,CCN(CC)Cc1nccn1-c1ccc(cc1C(=O)c1ccccc1Cl)[N+]([O-])=O,ion channel antagonist,Launched
+NMS-1286937,CN1CCN(CC1)c1ccc(OC(F)(F)F)c(Nc2ncc3CCc4c(nn(CCO)c4-c3n2)C(N)=O)c1,PLK inhibitor,Phase 2
+norfloxacin,CCn1cc(C(O)=O)c(=O)c2cc(F)c(cc12)N1CCNCC1,bacterial DNA gyrase inhibitor,Launched
+norgestrel,"CC[C@]12CC[C@H]3[C@@H](CCC4=CC(=O)CC[C@H]34)[C@@H]1CC[C@@]2(O)C#C |a:2,6,15,16,19,&1:5,t:9|",progesterone receptor agonist,Launched
+nortriptyline,CNCCC=C1c2ccccc2CCc2ccccc12,tricyclic antidepressant,Launched
+novobiocin,CO[C@@H]1[C@@H](OC(N)=O)[C@@H](O)[C@H](Oc2ccc3c(O)c(NC(=O)c4ccc(O)c(CC=C(C)C)c4)c(=O)oc3c2C)OC1(C)C,bacterial DNA gyrase inhibitor,Launched
+NSC-4644,CC(=C)[C@@H]1CC[C@]2(CO)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@@]34C)[C@@H]12,ACAT inhibitor|sterol regulatory element binding protein (SREBP) inhibitor,Phase 2
+NSI-189,CC(C)CCNc1ncccc1C(=O)N1CCN(Cc2ccccc2)CC1,neurotrophic agent,Phase 2
+NVP-BEZ235,Cn1c2cnc3ccc(cc3c2n(-c2ccc(cc2)C(C)(C)C#N)c1=O)-c1cnc2ccccc2c1,mTOR inhibitor|PI3K inhibitor,Phase 3
+NVP-DPP728,O=C(CNCCNc1ccc(cn1)C#N)N1CCC[C@H]1C#N,dipeptidyl peptidase inhibitor,Phase 2
+NXY-059,CC(C)(C)[N+](\[O-])=C\c1ccc(cc1S(O)(=O)=O)S(O)(=O)=O,free radical scavenger,Phase 3
+N6022,Cc1cc(ccc1-n1c(CCC(O)=O)ccc1-c1ccc(cc1)-n1ccnc1)C(N)=O,alcohol dehydrogenase inhibitor,Phase 1/Phase 2
+OCO-1112,CC(C)c1ccc(cc1)C(=O)NCCOc1ccc(cc1)C(O)=O,cholesterol inhibitor,Phase 2
+odanacatib,CC(C)(F)C[C@H](N[C@@H](c1ccc(cc1)-c1ccc(cc1)S(C)(=O)=O)C(F)(F)F)C(=O)NC1(CC1)C#N,cathepsin inhibitor,Phase 3
+oglemilast,CS(=O)(=O)Nc1ccc2oc3c(OC(F)F)ccc(C(=O)Nc4c(Cl)cncc4Cl)c3c2c1,phosphodiesterase inhibitor,Phase 2
+olanzapine,CN1CCN(CC1)C1=Nc2ccccc2Nc2sc(C)cc12 |t:8|,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+olaparib,Fc1ccc(Cc2n[nH]c(=O)c3ccccc23)cc1C(=O)N1CCN(CC1)C(=O)C1CC1,PARP inhibitor,Launched
+olmesartan-medoxomil,CCCc1nc(c(C(=O)OCc2oc(=O)oc2C)n1Cc1ccc(cc1)-c1ccccc1-c1nn[nH]n1)C(C)(C)O,angiotensin receptor antagonist,Launched
+olprinone,Cc1[nH]c(=O)c(cc1-c1ccc2nccn2c1)C#N,phosphodiesterase inhibitor,Launched
+omecamtiv-mecarbil,COC(=O)N1CCN(Cc2cccc(NC(=O)Nc3ccc(C)nc3)c2F)CC1,cardiac myosin activator,Phase 3
+omeprazole,COc1ccc2nc([nH]c2c1)[S@@](=O)Cc1ncc(C)c(OC)c1C |r|,ATPase inhibitor,Launched
+orantinib,Cc1[nH]c(\C=C2/C(=O)Nc3ccccc23)c(C)c1CCC(O)=O,FGFR inhibitor|PDGFR tyrosine kinase receptor inhibitor|VEGFR inhibitor,Phase 3
+ORE1001,CC(C)C[C@H](N[C@@H](Cc1cncn1Cc1cc(Cl)cc(Cl)c1)C(O)=O)C(O)=O,angiotensin converting enzyme inhibitor,Phase 1/Phase 2
+ORG-9768,CC1(CN)Cc2ccccc2C1,adrenergic receptor antagonist,Phase 1
+orlistat,CCCCCCCCCCC[C@@H](C[C@@H]1OC(=O)[C@H]1CCCCCC)OC(=O)[C@H](CC(C)C)NC=O,lipase inhibitor,Launched
+ornidazole,"Cc1ncc(n1C[C@@H](O)CCl)[N+]([O-])=O |&1:7,r|",antiprotozoal agent,Launched
+orphenadrine,CN(C)CCO[C@@H](c1ccccc1)c1ccccc1C |&1:6|,acetylcholine receptor antagonist,Launched
+orteronel,CNC(=O)c1ccc2cc(ccc2c1)[C@]1(O)CCn2cncc12,androgen biosynthesis inhibitor|androgen receptor antagonist|cytochrome P450 inhibitor,Phase 3
+oseltamivir-carboxylate,CCC(CC)O[C@@H]1C=C(C[C@H](N)[C@H]1NC(C)=O)C(O)=O |c:7|,neuraminidase inhibitor,Launched
+osimertinib,COc1cc(N(C)CCN(C)C)c(NC(=O)C=C)cc1Nc1nccc(n1)-c1cn(C)c2ccccc12,EGFR inhibitor,Launched
+ostarine,C[C@](O)(COc1ccc(cc1)C#N)C(=O)Nc1ccc(C#N)c(c1)C(F)(F)F,androgen receptor modulator,Phase 3
+otamixaban,COC(=O)[C@H](Cc1cccc(c1)C(N)=N)[C@@H](C)NC(=O)c1ccc(cc1)-c1cc[n+]([O-])cc1,coagulation factor inhibitor,Phase 3
+otilonium,CCCCCCCCOc1ccccc1C(=O)Nc1ccc(cc1)C(=O)OCC[N+](C)(CC)CC,acetylcholine receptor antagonist,Launched
+OTS167,CN(C)C[C@H]1CC[C@@H](CC1)Nc1c(cnc2ccc(nc12)-c1cc(Cl)c(O)c(Cl)c1)C(C)=O |r|,maternal embryonic leucine zipper kinase inhibitor,Phase 1/Phase 2
+oxaprozin,OC(=O)CCc1nc(c(o1)-c1ccccc1)-c1ccccc1,cyclooxygenase inhibitor,Launched
+oxfendazole,COC(=O)Nc1nc2ccc(cc2[nH]1)[S@@](=O)c1ccccc1 |r|,anthelmintic agent,Launched
+oxiconazole,Clc1ccc(CO\N=C(/Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1,bacterial cell wall synthesis inhibitor,Launched
+oxiperomide,O=c1[nH]c2ccccc2n1C1CCN(CCOc2ccccc2)CC1,dopamine receptor antagonist,Phase 2
+oxybenzone,COc1ccc(C(=O)c2ccccc2)c(O)c1,lipase inhibitor,Launched
+oxybuprocaine,CCCCOc1cc(ccc1N)C(=O)OCCN(CC)CC,local anesthetic,Launched
+oxymetazoline,Cc1cc(c(O)c(C)c1CC1=NCCN1)C(C)(C)C |t:11|,adrenergic receptor agonist,Launched
+oxypurinol,O=c1nc2[nH][nH]cc2c(=O)[nH]1,xanthine oxidase inhibitor,Phase 2/Phase 3
+ozagrel,OC(=O)\C=C\c1ccc(Cn2ccnc2)cc1,thromboxane synthase inhibitor,Launched
+O6-benzylguanine,Nc1nc(OCc2ccccc2)c2[nH]cnc2n1,O6-alkylguanine-DNA alkyltransferase inhibitor,Phase 3
+palbociclib,CC(=O)c1c(C)c2cnc(Nc3ccc(cn3)N3CCNCC3)nc2n(C2CCCC2)c1=O,CDK inhibitor,Launched
+palmitoylethanolamide,CCCCCCCCCCCCCCCC(=O)NCCO,cannabinoid receptor agonist,Launched
+palomid-529,"COc1ccc(COc2cc3oc(=O)c4cc(ccc4c3cc2OC)[C@@H](C)O)cc1 |&1:25,r|",AKT inhibitor|mTOR inhibitor,Phase 1
+palonosetron,O=C1N(C[C@H]2CCCc3cccc1c23)[C@@H]1CN2CCC1CC2,serotonin receptor antagonist,Launched
+palovarotene,CC1(C)CCC(C)(C)c2cc(\C=C\c3ccc(cc3)C(O)=O)c(Cn3cccn3)cc12,retinoid receptor agonist,Phase 3
+papaverine,COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC,phosphodiesterase inhibitor,Launched
+paracetamol,CC(=O)Nc1ccc(O)cc1,cyclooxygenase inhibitor,Launched
+paricalcitol,C[C@H](\C=C\[C@H](C)C(C)(C)O)[C@H]1CC[C@H]2\C(CCC[C@]12C)=C\C=C1C[C@@H](O)C[C@H](O)C1,vitamin D receptor agonist,Launched
+paroxetine,Fc1ccc(cc1)[C@@H]1CCNC[C@H]1COc1ccc2OCOc2c1,selective serotonin reuptake inhibitor (SSRI),Launched
+pasireotide,NCCCC[C@@H]1NC(=O)[C@@H](Cc2c[nH]c3ccccc23)NC(=O)[C@@H](NC(=O)[C@@H]2C[C@H](CN2C(=O)[C@H](Cc2ccccc2)NC(=O)[C@H](Cc2ccc(OCc3ccccc3)cc2)NC1=O)OC(=O)NCCN)c1ccccc1,somatostatin receptor agonist,Launched
+pazopanib,CN(c1ccc2c(C)n(C)nc2c1)c1ccnc(Nc2ccc(C)c(c2)S(N)(=O)=O)n1,KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|VEGFR inhibitor,Launched
+pazufloxacin,C[C@H]1COc2c(c(F)cc3c2n1cc(C(O)=O)c3=O)C1(N)CC1,topoisomerase inhibitor,Launched
+PCA-4248,"COC(=O)C1=C(C)NC(C)=C([C@@H]1C)C(=O)OCCSc1ccccc1 |&1:11,r,c:4,9|",platelet activating factor receptor antagonist,Phase 1
+PCI-24781,CN(C)Cc1c(oc2ccccc12)C(=O)NCCOc1ccc(cc1)C(=O)NO,HDAC inhibitor,Phase 3
+PD-0325901,OC[C@@H](O)CONC(=O)c1ccc(F)c(F)c1Nc1ccc(I)cc1F,MEK inhibitor,Phase 2
+PD-123319,CN(C)c1ccc(Cn2cnc3CN([C@@H](Cc23)C(O)=O)C(=O)C(c2ccccc2)c2ccccc2)cc1C,angiotensin antagonist,Phase 1
+PD-153035,COc1cc2ncnc(Nc3cccc(Br)c3)c2cc1OC,EGFR inhibitor,Phase 1
+PD-184352,Fc1ccc(C(=O)NOCC2CC2)c(Nc2ccc(I)cc2Cl)c1F,MEK inhibitor,Phase 2
+pelitinib,CCOc1cc2ncc(C#N)c(Nc3ccc(F)c(Cl)c3)c2cc1NC(=O)\C=C\CN(C)C,EGFR inhibitor,Phase 2
+pemirolast,Cc1cccn2c1ncc(-c1nn[nH]n1)c2=O,mediator release inhibitor,Launched
+penciclovir,Nc1nc(=O)c2ncn(CCC(CO)CO)c2[nH]1,DNA directed DNA polymerase inhibitor,Launched
+penfluridol,OC1(CCN(CCCC(c2ccc(F)cc2)c2ccc(F)cc2)CC1)c1ccc(Cl)c(c1)C(F)(F)F,T-type calcium channel blocker,Launched
+penicillin-v-potassium,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(O)=O,bacterial cell wall synthesis inhibitor,Launched
+pentamidine,NC(=N)c1ccc(OCCCCCOc2ccc(cc2)C(N)=N)cc1,anti-pneumocystis agent,Launched
+pentoxifylline,CC(=O)CCCCn1c(=O)n(C)c2ncn(C)c2c1=O,phosphodiesterase inhibitor,Launched
+perhexiline,C(C(C1CCCCC1)C1CCCCC1)[C@H]1CCCCN1 |&1:14|,carnitine palmitoyltransferase inhibitor,Launched
+perindopril,CCC[C@H](N[C@@H](C)C(=O)N1[C@H]2CCCC[C@H]2C[C@H]1C(O)=O)C(=O)OCC,angiotensin converting enzyme inhibitor,Launched
+pevonedistat,NS(=O)(=O)OC[C@@H]1C[C@H](C[C@@H]1O)n1ccc2c(N[C@H]3CCc4ccccc34)ncnc12,nedd activating enzyme inhibitor,Phase 3
+PF-02545920,Cn1cc(c(n1)-c1ccc(OCc2ccc3ccccc3n2)cc1)-c1ccncc1,phosphodiesterase inhibitor,Phase 2
+PF-03084014,CCC[C@H](N[C@H]1CCc2cc(F)cc(F)c2C1)C(=O)Nc1cn(cn1)C(C)(C)CNCC(C)(C)C,gamma secretase inhibitor,Phase 3
+PF-03758309,CN(C)C[C@@H](NC(=O)N1Cc2c(Nc3nc(C)nc4ccsc34)[nH]nc2C1(C)C)c1ccccc1,p21 activated kinase inhibitor,Phase 1
+PF-03814735,CC(=O)NCC(=O)N1[C@H]2CC[C@@H]1c1cc(Nc3ncc(c(NC4CCC4)n3)C(F)(F)F)ccc21,Aurora kinase inhibitor,Phase 1
+PF-04136309,O[C@]1(CC[C@@H](CC1)N[C@H]1CCN(C1)C(=O)CNC(=O)c1cccc(c1)C(F)(F)F)c1ccc(cn1)-c1ncccn1,CC chemokine receptor antagonist,Phase 2
+PF-04217903,OCCn1cc(cn1)-c1cnc2nnn(Cc3ccc4ncccc4c3)c2n1,c-Met inhibitor,Phase 1
+PF-04447943,C[C@@H]1CN(Cc2ncccn2)C[C@H]1c1nc(=O)c2cnn(C3CCOCC3)c2[nH]1,phosphodiesterase inhibitor,Phase 2
+PF-04457845,FC(F)(F)c1ccc(Oc2cccc(C=C3CCN(CC3)C(=O)Nc3cccnn3)c2)nc1,FAAH inhibitor,Phase 2
+PF-04620110,Nc1ncnc2OCCN(c3ccc(cc3)[C@H]3CC[C@H](CC(O)=O)CC3)C(=O)c12 |r|,diacylglycerol O acyltransferase inhibitor,Phase 1
+PF-04691502,COc1ccc(cn1)-c1cc2c(C)nc(N)nc2n([C@H]2CC[C@@H](CC2)OCCO)c1=O |r|,mTOR inhibitor|PI3K inhibitor,Phase 2
+PF-562271,CN(c1ncccc1CNc1nc(Nc2ccc3NC(=O)Cc3c2)ncc1C(F)(F)F)S(C)(=O)=O,focal adhesion kinase inhibitor,Phase 1
+PH-797804,CNC(=O)c1ccc(C)c(c1)-n1c(C)cc(OCc2ccc(F)cc2F)c(Br)c1=O,p38 MAPK inhibitor,Phase 2
+PHA-793887,CC(C)CC(=O)Nc1[nH]nc2c1CN(C(=O)C1CCN(C)CC1)C2(C)C,CDK inhibitor,Phase 1
+PHA-848125,CNC(=O)c1nn(C)c-2c1C(C)(C)Cc1cnc(Nc3ccc(cc3)N3CCN(C)CC3)nc-21,CDK inhibitor|growth factor receptor inhibitor,Phase 2
+phenazone,Cc1cc(=O)n(-c2ccccc2)n1C,cyclooxygenase inhibitor,Launched
+phenformin,NC(N)=NC(=N)NCCc1ccccc1,AMPK activator,Withdrawn
+phenprocoumon,"CC[C@@H](c1ccccc1)c1c(O)c2ccccc2oc1=O |&1:2,r|",vitamin K antagonist,Launched
+phensuximide,"CN1C(=O)C[C@@H](C1=O)c1ccccc1 |&1:5,r|",succinimide antiepileptic,Launched
+phentolamine,Cc1ccc(cc1)N(CC1=NCCN1)c1cccc(O)c1 |t:10|,adrenergic receptor antagonist,Launched
+phenylacetylglutamine,NC(=O)CC[C@H](NC(=O)Cc1ccccc1)C(O)=O,DNA methylase inhibitor|protein synthesis inhibitor,Phase 2
+phenylbutazone,CCCCC1C(=O)N(N(C1=O)c1ccccc1)c1ccccc1,cyclooxygenase inhibitor|prostanoid receptor antagonist,Withdrawn
+phenylbutyrate,OC(=O)CCCc1ccccc1,HDAC inhibitor,Launched
+phenylephrine,CNC[C@H](O)c1cccc(O)c1,adrenergic receptor agonist,Launched
+phenytoin,O=C1NC(=O)C(N1)(c1ccccc1)c1ccccc1,hydantoin antiepileptic,Launched
+physostigmine,CNC(=O)Oc1ccc2N(C)[C@H]3N(C)CC[C@@]3(C)c2c1,acetylcholinesterase inhibitor|cholinesterase inhibitor,Launched
+PI-103,Oc1cccc(c1)-c1nc(N2CCOCC2)c2oc3ncccc3c2n1,mTOR inhibitor|PI3K inhibitor,Preclinical
+pibenzimol,CN1CCN(CC1)c1ccc2nc([nH]c2c1)-c1ccc2nc([nH]c2c1)-c1ccc(O)cc1,DNA inhibitor,Phase 2
+piclamilast,COc1ccc(cc1OC1CCCC1)C(=O)Nc1c(Cl)cncc1Cl,phosphodiesterase inhibitor,Phase 2
+picotamide,COc1ccc(cc1C(=O)NCc1cccnc1)C(=O)NCc1cccnc1,thromboxane receptor antagonist|thromboxane synthase inhibitor,Launched
+pidotimod,OC(=O)[C@@H]1CSCN1C(=O)[C@@H]1CCC(=O)N1,interferon receptor agonist|interleukin receptor agonist,Launched
+piketoprofen,"C[C@@H](C(=O)Nc1cc(C)ccn1)c1cccc(c1)C(=O)c1ccccc1 |&1:1,r|",cyclooxygenase inhibitor,Launched
+pilaralisib,COc1ccc(Cl)c(Nc2nc3ccccc3nc2NS(=O)(=O)c2cccc(NC(=O)C(C)(C)N)c2)c1,PI3K inhibitor,Phase 2
+pilocarpine,CC[C@H]1[C@@H](Cc2cncn2C)COC1=O,acetylcholine receptor agonist,Launched
+pimavanserin,CC(C)COc1ccc(CNC(=O)N(Cc2ccc(F)cc2)C2CCN(C)CC2)cc1,serotonin receptor inverse agonist,Launched
+pimozide,Fc1ccc(cc1)C(CCCN1CCC(CC1)n1c2ccccc2[nH]c1=O)c1ccc(F)cc1,dopamine receptor antagonist,Launched
+pinacidil,"C[C@@H](NC(Nc1ccncc1)=NC#N)C(C)(C)C |&1:1,r|",ATP channel activator|potassium channel activator,Launched
+pindolol,"CC(C)NC[C@@H](O)COc1cccc2[nH]ccc12 |&1:5,r|",adrenergic receptor antagonist,Launched
+piperidolate,CCN1CCC[C@@H](C1)OC(=O)C(c1ccccc1)c1ccccc1 |&1:6|,acetylcholine receptor antagonist,Launched
+piracetam,NC(=O)CN1CCCC1=O,acetylcholine receptor agonist,Launched
+pirenoxine,OC(=O)c1cc(=O)c2c3nc4ccccc4oc3cc(=O)c2[nH]1,AGE inhibitor,Launched
+pirenzepine,CN1CCN(CC(=O)N2c3ccccc3C(=O)Nc3cccnc23)CC1,acetylcholine receptor antagonist,Launched
+piretanide,NS(=O)(=O)c1cc(cc(N2CCCC2)c1Oc1ccccc1)C(O)=O,glucocorticoid receptor agonist,Launched
+pirfenidone,Cc1ccc(=O)n(c1)-c1ccccc1,TGF beta receptor inhibitor,Launched
+piribedil,C(N1CCN(CC1)c1ncccn1)c1ccc2OCOc2c1,dopamine receptor agonist,Launched
+pitavastatin,O[C@H](C[C@H](O)\C=C\c1c(nc2ccccc2c1-c1ccc(F)cc1)C1CC1)CC(O)=O,HMGCR inhibitor,Launched
+PK-11195,"CC[C@@H](C)N(C)C(=O)c1cc2ccccc2c(n1)-c1ccccc1Cl |&1:2,r|",benzodiazepine receptor antagonist,Phase 1
+PKI-179,"O=C(Nc1ccncc1)Nc1ccc(cc1)-c1nc(nc(n1)N1CCOCC1)N1[C@H]2CC[C@@H]1COC2 |&1:29,&2:32|",mTOR inhibitor|PI3K inhibitor,Phase 1
+podophyllotoxin,COc1cc(cc(OC)c1OC)[C@H]1[C@@H]2[C@H](COC2=O)[C@@H](O)c2cc3OCOc3cc12,microtubule inhibitor|tubulin polymerization inhibitor,Launched
+pomalidomide,"Nc1cccc2C(=O)N([C@H]3CCC(=O)NC3=O)C(=O)c12 |&1:9,r|",angiogenesis inhibitor|tumor necrosis factor production inhibitor,Launched
+pralatrexate,"Nc1nc(N)c2nc(C[C@@H](CC#C)c3ccc(cc3)C(=O)N[C@@H](CCC(O)=O)C(O)=O)cnc2n1 |a:22,&1:9|",dihydrofolate reductase inhibitor,Launched
+pramipexole,CCCN[C@H]1CCc2nc(N)sc2C1,dopamine receptor agonist,Launched
+pranlukast,O=C(Nc1cccc2c1oc(cc2=O)-c1nn[nH]n1)c1ccc(OCCCCc2ccccc2)cc1,leukotriene receptor antagonist,Launched
+praziquantel,"O=C(C1CCCCC1)N1C[C@H]2N(CCc3ccccc23)C(=O)C1 |&1:10,r|",anthelmintic agent,Launched
+prazosin,COc1cc2nc(nc(N)c2cc1OC)N1CCN(CC1)C(=O)c1ccco1,adrenergic receptor antagonist,Launched
+preladenant,COCCOc1ccc(cc1)N1CCN(CCn2ncc3c2nc(N)n2nc(nc32)-c2ccco2)CC1,adenosine receptor antagonist,Phase 3
+pretomanid,[O-][N+](=O)c1cn2C[C@@H](COc2n1)OCc1ccc(OC(F)(F)F)cc1,nitric oxide donor,Launched
+primidone,CCC1(C(=O)NCNC1=O)c1ccccc1,GABA receptor antagonist,Launched
+pritelivir,CN(C(=O)Cc1ccc(cc1)-c1ccccn1)c1nc(C)c(s1)S(N)(=O)=O,helicase primase inhibitor,Phase 2
+probenecid,CCCN(CCC)S(=O)(=O)c1ccc(cc1)C(O)=O,uricosuric blocker,Launched
+probucol,CC(C)(Sc1cc(c(O)c(c1)C(C)(C)C)C(C)(C)C)Sc1cc(c(O)c(c1)C(C)(C)C)C(C)(C)C,atherogenesis inhibitor,Launched
+procainamide,CCN(CC)CCNC(=O)c1ccc(N)cc1,sodium channel blocker,Launched
+procaine,CCN(CC)CCOC(=O)c1ccc(N)cc1,HMGCR inhibitor,Launched
+prochlorperazine,CN1CCN(CCCN2c3ccccc3Sc3ccc(Cl)cc23)CC1,dopamine receptor antagonist,Launched
+proguanil,CC(C)NC(=N)N=C(N)Nc1ccc(Cl)cc1,dihydrofolate reductase inhibitor,Launched
+propentofylline,CCCn1cnc2n(C)c(=O)n(CCCCC(C)=O)c(=O)c12,adenosine reuptake inhibitor|phosphodiesterase inhibitor,Launched
+propranolol,CC(C)NCC(O)COc1cccc2ccccc12,adrenergic receptor antagonist,Launched
+propylthiouracil,CCCc1cc(=O)[nH]c(=S)[nH]1,thyroid peroxidase inhibitor,Launched
+protriptyline,CNCCCC1c2ccccc2C=Cc2ccccc12 |c:13|,tricyclic antidepressant,Launched
+PRX-08066,Fc1ccc(CN2CCC(CC2)Nc2ncnc3sc(Cl)cc23)cc1C#N,serotonin receptor antagonist,Phase 2
+PSI-6130,C[C@@]1(F)[C@H](O)[C@@H](CO)O[C@H]1n1ccc(N)nc1=O,RNA polymerase inhibitor,Phase 1
+PSI-7976,CC(C)OC(=O)[C@H](C)N[P@@](=O)(OC[C@H]1O[C@@H](n2ccc(=O)[nH]c2=O)[C@](C)(F)[C@@H]1O)Oc1ccccc1,HCV inhibitor,Preclinical
+PS178990,Cc1c(Cl)c(ccc1N1C(=O)[C@@H]2[C@H](O)CCN2C1=O)C#N,androgen receptor modulator,Phase 1
+PX-12,"CC[C@@H](C)SSc1ncc[nH]1 |&1:2,r|",thioredoxin inhibitor,Phase 2
+PYM50028,C[C@H]1[C@H]2[C@H](C[C@H]3[C@@H]4CC[C@@H]5C[C@@H](O)CC[C@]5(C)[C@H]4CC[C@]23C)O[C@]11CC[C@H](C)CO1,neurotrophic agent,Phase 2
+pyrazinamide,NC(=O)c1cnccn1,fatty acid synthase inhibitor,Launched
+pyrazinoylguanidine,NC(=N)NC(=O)c1cnccn1,diuretic,Phase 1
+pyrimethamine,CCc1nc(N)nc(N)c1-c1ccc(Cl)cc1,dihydrofolate reductase inhibitor,Launched
+quercetin,Oc1cc(O)c2c(c1)oc(-c1ccc(O)c(O)c1)c(O)c2=O,polar auxin transport inhibitor,Launched
+quetiapine,OCCOCCN1CCN(CC1)C1=Nc2ccccc2Sc2ccccc12 |t:13|,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+quiflapon,CC(C)(C)Sc1c(CC(C)(C)C(O)=O)n(Cc2ccc(Cl)cc2)c2ccc(OCc3ccc4ccccc4n3)cc12,leukotriene synthesis inhibitor,Phase 2
+quinapril,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1Cc2ccccc2C[C@H]1C(O)=O,angiotensin converting enzyme inhibitor,Launched
+quinidine,COc1ccc2nccc([C@H](O)[C@H]3C[C@@H]4CC[N@]3C[C@@H]4C=C)c2c1,sodium channel blocker,Launched
+quizartinib,CC(C)(C)c1cc(NC(=O)Nc2ccc(cc2)-c2cn3c(n2)sc2cc(OCCN4CCOCC4)ccc32)no1,FLT3 inhibitor,Phase 3
+R-428,Nc1nc(Nc2ccc3CC[C@@H](CCc3c2)N2CCCC2)nn1-c1cc2CCCc3ccccc3-c2nn1,AXL kinase inhibitor,Phase 2
+racecadotril,"CC(=O)SC[C@@H](Cc1ccccc1)C(=O)NCC(=O)OCc1ccccc1 |&1:5,r|",enkephalinase inhibitor,Launched
+raclopride,CCN1CCC[C@H]1CNC(=O)c1c(O)c(Cl)cc(Cl)c1OC,dopamine receptor antagonist,Launched
+radezolid,CC(=O)NC[C@H]1CN(C(=O)O1)c1ccc(c(F)c1)-c1ccc(CNCc2cn[nH]n2)cc1,bacterial 30S ribosomal subunit inhibitor|bacterial 50S ribosomal subunit inhibitor,Phase 2
+RAF265,Cn1c(Nc2ccc(cc2)C(F)(F)F)nc2cc(Oc3ccnc(c3)-c3ncc([nH]3)C(F)(F)F)ccc12,RAF inhibitor|VEGFR inhibitor,Phase 2
+raloxifene,Oc1ccc(cc1)-c1sc2cc(O)ccc2c1C(=O)c1ccc(OCCN2CCCCC2)cc1,estrogen receptor antagonist|selective estrogen receptor modulator (SERM),Launched
+raltegravir,Cc1nnc(o1)C(=O)NC(C)(C)c1nc(C(=O)NCc2ccc(F)cc2)c(O)c(=O)n1C,HIV integrase inhibitor,Launched
+ramatroban,OC(=O)CCn1c2CC[C@H](Cc2c2ccccc12)NS(=O)(=O)c1ccc(F)cc1,prostanoid receptor antagonist,Launched
+ramelteon,CCC(=O)NCC[C@@H]1CCc2ccc3OCCc3c12,melatonin receptor agonist,Launched
+ramipril,CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1[C@H]2CCC[C@H]2C[C@H]1C(O)=O,angiotensin converting enzyme inhibitor,Launched
+rasagiline,C#CCN[C@@H]1CCc2ccccc12,monoamine oxidase inhibitor,Launched
+rebamipide,"OC(=O)[C@@H](Cc1cc(=O)[nH]c2ccccc12)NC(=O)c1ccc(Cl)cc1 |&1:3,r|",free radical scavenger,Launched
+refametinib,COc1cc(F)c(F)c(Nc2ccc(I)cc2F)c1NS(=O)(=O)C1(C[C@H](O)CO)CC1,MEK inhibitor,Phase 2
+regorafenib,CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(c3)C(F)(F)F)c(F)c2)ccn1,FGFR inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|RAF inhibitor|RET tyrosine kinase inhibitor|VEGFR inhibitor,Launched
+relcovaptan,COc1ccc(cc1OC)S(=O)(=O)N1[C@@H](C(=O)N2CCC[C@H]2C(N)=O)[C@](O)(c2cc(Cl)ccc12)c1ccccc1Cl,vasopressin receptor antagonist,Phase 2
+repaglinide,CCOc1cc(CC(=O)N[C@@H](CC(C)C)c2ccccc2N2CCCCC2)ccc1C(O)=O,insulin secretagogue,Launched
+reparixin,CC(C)Cc1ccc(cc1)[C@@H](C)C(=O)NS(C)(=O)=O,CC chemokine receptor antagonist,Phase 3
+resatorvid,CCOC(=O)C1=CCCC[C@H]1S(=O)(=O)Nc1ccc(F)cc1Cl |t:5|,toll-like receptor inhibitor,Phase 3
+reserpine,CO[C@H]1[C@@H](C[C@@H]2CN3CCc4c([nH]c5cc(OC)ccc45)[C@H]3C[C@@H]2[C@@H]1C(=O)OC)OC(=O)c1cc(OC)c(OC)c(OC)c1,vesicular monoamine transporter inhibitor,Launched
+resiquimod,CCOCc1nc2c(N)nc3ccccc3c2n1CC(C)(C)O,toll-like receptor agonist,Phase 3
+resminostat,CN(C)Cc1ccc(cc1)S(=O)(=O)n1ccc(\C=C\C(=O)NO)c1,HDAC inhibitor,Phase 2
+resorcinol,Oc1cccc(O)c1,phosphodiesterase inhibitor,Launched
+resveratrol,Oc1ccc(\C=C\c2cc(O)cc(O)c2)cc1,cytochrome P450 inhibitor|SIRT activator,Launched
+REV-5901,"CCCCC[C@@H](O)c1cccc(OCc2ccc3ccccc3n2)c1 |&1:5,r|",leukotriene receptor antagonist|lipoxygenase inhibitor,Phase 2
+RG2833,Cc1ccc(cc1)C(=O)NCCCCCC(=O)Nc1ccccc1N,HDAC inhibitor,Phase 1
+RG4733,CC(C)(C(=O)NCC(F)(F)C(F)(F)F)C(=O)N[C@H]1c2ccccc2-c2ccccc2NC1=O,gamma secretase inhibitor,Phase 2
+rilmenidine,C1CC1C(NC1=NCCO1)C1CC1 |t:6|,adrenergic receptor agonist|imidazoline receptor agonist,Launched
+rilpivirine,Cc1cc(\C=C\C#N)cc(C)c1Nc1ccnc(Nc2ccc(cc2)C#N)n1,non-nucleoside reverse transcriptase inhibitor,Launched
+riluzole,Nc1nc2ccc(OC(F)(F)F)cc2s1,glutamate inhibitor,Launched
+rimcazole,C[C@H]1CN(CCCn2c3ccccc3c3ccccc23)C[C@@H](C)N1,sigma receptor antagonist,Phase 1
+rimegepant,N[C@H]1[C@@H](CC[C@@H](OC(=O)N2CCC(CC2)n2c3cccnc3[nH]c2=O)c2ncccc12)c1cccc(F)c1F,calcitonin antagonist,Launched
+rimexolone,"CCC(=O)[C@@]1(C)[C@H](C)C[C@H]2[C@@H]3CCC4=CC(=O)C=C[C@]4(C)[C@H]3[C@@H](O)C[C@]12C |c:17,t:13|",glucocorticoid receptor agonist,Launched
+rimonabant,Cc1c(nn(c1-c1ccc(Cl)cc1)-c1ccc(Cl)cc1Cl)C(=O)NN1CCCCC1,cannabinoid receptor antagonist,Withdrawn
+riociguat,COC(=O)N(C)c1c(N)nc(nc1N)-c1nn(Cc2ccccc2F)c2ncccc12,guanylate cyclase stimulant,Launched
+ripasudil,C[C@H]1CNCCCN1S(=O)(=O)c1cccc2cncc(F)c12,rho associated kinase inhibitor,Launched
+risperidone,Cc1nc2CCCCn2c(=O)c1CCN1CCC(CC1)c1noc2cc(F)ccc12,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+ritonavir,CC(C)[C@H](NC(=O)N(C)Cc1csc(n1)C(C)C)C(=O)N[C@H](C[C@H](O)[C@H](Cc1ccccc1)NC(=O)OCc1cncs1)Cc1ccccc1,HIV protease inhibitor,Launched
+rizatriptan,CN(C)CCc1c[nH]c2ccc(Cn3cncn3)cc12,serotonin receptor agonist,Launched
+Ro-4987655,OCCONC(=O)c1cc(CN2OCCCC2=O)c(F)c(F)c1Nc1ccc(I)cc1F,MEK inhibitor,Phase 1
+rociletinib,COc1cc(ccc1Nc1ncc(c(Nc2cccc(NC(=O)C=C)c2)n1)C(F)(F)F)N1CCN(CC1)C(C)=O,EGFR inhibitor,Phase 3
+roflumilast,FC(F)Oc1ccc(cc1OCC1CC1)C(=O)Nc1c(Cl)cncc1Cl,phosphodiesterase inhibitor,Launched
+rolipram,"COc1ccc(cc1OC1CCCC1)[C@H]1CNC(=O)C1 |&1:14,r|",phosphodiesterase inhibitor,Phase 3
+romidepsin,C\C=C1/NC(=O)[C@H]2CSSCC\C=C\[C@H](CC(=O)N[C@H](C(C)C)C(=O)N2)OC(=O)[C@@H](NC1=O)C(C)C |t:12|,HDAC inhibitor,Launched
+ropinirole,CCCN(CCC)CCc1cccc2NC(=O)Cc12,dopamine receptor agonist,Launched
+roquinimex,CN(C(=O)c1c(O)c2ccccc2n(C)c1=O)c1ccccc1,angiogenesis inhibitor|tumor necrosis factor production inhibitor,Phase 3
+roscovitine,CC[C@H](CO)Nc1nc(NCc2ccccc2)c2ncn(C(C)C)c2n1,CDK inhibitor,Phase 2
+rosuvastatin,CC(C)c1nc(nc(-c2ccc(F)cc2)c1\C=C\[C@@H](O)C[C@@H](O)CC(O)=O)N(C)S(C)(=O)=O,HMGCR inhibitor,Launched
+rotigotine,CCCN(CCc1cccs1)[C@H]1CCc2c(O)cccc2C1,dopamine receptor agonist,Launched
+rotundine,COc1cc2CCN3Cc4c(C[C@H]3c2cc1OC)ccc(OC)c4OC,serotonin receptor agonist,Launched
+RS-127445,CC(C)c1cc(nc(N)n1)-c1ccc(F)c2ccccc12,serotonin receptor antagonist,Phase 1
+RU-58841,CC1(C)N(CCCCO)C(=O)N(C1=O)c1ccc(C#N)c(c1)C(F)(F)F,androgen receptor antagonist,Phase 2
+rucinol,CCCCc1ccc(O)cc1O,tyrosinase inhibitor,Phase 1
+rufinamide,NC(=O)c1cn(Cc2c(F)cccc2F)nn1,voltage-gated sodium channel blocker,Launched
+rupatadine,Cc1cncc(CN2CCC(CC2)=C2c3ccc(Cl)cc3CCc3cccnc23)c1,histamine receptor antagonist|platelet activating factor receptor antagonist,Launched
+ruxolitinib,N#CC[C@H](C1CCCC1)n1cc(cn1)-c1ncnc2[nH]ccc12,JAK inhibitor,Launched
+R406,COc1cc(Nc2ncc(F)c(Nc3ccc4OC(C)(C)C(=O)Nc4n3)n2)cc(OC)c1OC,SYK inhibitor,Phase 1
+R547,COc1ccc(F)c(F)c1C(=O)c1cnc(NC2CCN(CC2)S(C)(=O)=O)nc1N,CDK inhibitor,Phase 1
+sacubitril,CCOC(=O)[C@H](C)C[C@@H](Cc1ccc(cc1)-c1ccccc1)NC(=O)CCC(O)=O,neprilysin inhibitor,Launched
+safinamide,C[C@H](NCc1ccc(OCc2cccc(F)c2)cc1)C(N)=O,dopamine reuptake inhibitor|glutamate inhibitor|monoamine oxidase inhibitor,Launched
+safingol,CCCCCCCCCCCCCCC[C@@H](O)[C@@H](N)CO,PKC inhibitor,Phase 1
+salirasib,CC(C)=CCC\C(C)=C\CC\C(C)=C\CSc1ccccc1C(O)=O,mTOR inhibitor,Phase 2
+salvinorin-A,COC(=O)[C@@H]1C[C@H](OC(C)=O)C(=O)[C@H]2[C@@]1(C)CC[C@H]1C(=O)O[C@@H](C[C@]21C)c1ccoc1,opioid receptor agonist,Phase 1
+saracatinib,CN1CCN(CCOc2cc(OC3CCOCC3)c3c(Nc4c5OCOc5ccc4Cl)ncnc3c2)CC1,SRC inhibitor,Phase 2/Phase 3
+sarcosine,CNCC(O)=O,glycine transporter inhibitor,Phase 2
+sasapyrine,OC(=O)c1ccccc1OC(=O)c1ccccc1O,NFkB pathway inhibitor,Launched
+SB-242235,COc1nccc(n1)-c1c(ncn1C1CCNCC1)-c1ccc(F)cc1,p38 MAPK inhibitor,Phase 1
+SB-271046,COc1ccc(NS(=O)(=O)c2sc3ccc(Cl)cc3c2C)cc1N1CCNCC1,serotonin receptor antagonist,Phase 1
+SB-683698,COc1cccc(OC)c1-c1ccc(C[C@H](NC(=O)c2c(Cl)cccc2Cl)C(O)=O)cc1,integrin antagonist,Phase 1
+SB-705498,FC(F)(F)c1ccc(nc1)N1CC[C@H](C1)NC(=O)Nc1ccccc1Br,TRPV antagonist,Phase 2
+SB-743921,CC(C)[C@@H](N(CCCN)C(=O)c1ccc(C)cc1)c1oc2cc(Cl)ccc2c(=O)c1Cc1ccccc1,kinesin-like spindle protein inhibitor,Phase 1/Phase 2
+SB-756050,COc1ccc(cc1OC)S(=O)(=O)N1CCCN(CC1)S(=O)(=O)c1ccc(OC)c(OC)c1,G protein-coupled receptor agonist,Phase 1
+SB-939,CCCCc1nc2cc(\C=C\C(=O)NO)ccc2n1CCN(CC)CC,HDAC inhibitor,Phase 3
+SC-12267,COc1cccc(c1)-c1ccc(NC(=O)C2=C(CCC2)C(O)=O)c(F)c1 |t:16|,dihydroorotate dehydrogenase inhibitor,Phase 2
+SCH-28080,Cc1nc2c(OCc3ccccc3)cccn2c1CC#N,ATPase inhibitor,Phase 1
+SDZ-NKT-343,CN(Cc1ccccc1)C(=O)[C@H](Cc1ccc2ccccc2c1)NC(=O)[C@@H]1CCCN1C(=O)Nc1ccccc1[N+]([O-])=O,tachykinin antagonist,Phase 1
+secnidazole,"C[C@@H](O)Cn1c(C)ncc1[N+]([O-])=O |&1:1,r|",acetylcholinesterase inhibitor|microtubule inhibitor,Launched
+selinexor,FC(F)(F)c1cc(cc(c1)C(F)(F)F)-c1ncn(\C=C/C(=O)NNc2cnccn2)n1,exportin antagonist,Launched
+selumetinib,Cn1cnc2c(F)c(Nc3ccc(Br)cc3Cl)c(cc12)C(=O)NOCCO,MEK inhibitor,Phase 3
+semaxanib,Cc1cc(C)c(\C=C2/C(=O)Nc3ccccc23)[nH]1,VEGFR inhibitor,Phase 3
+senicapoc,NC(=O)C(c1ccccc1)(c1ccc(F)cc1)c1ccc(F)cc1,intermediate conductance potassium channel blocker,Phase 3
+seocalcitol,CCC(O)(CC)\C=C\C=C\[C@@H](C)[C@H]1CC[C@H]2\C(CCC[C@]12C)=C\C=C1\C[C@@H](O)C[C@H](O)C1=C,vitamin D receptor agonist,Phase 3
+SEP-227900,OC(=O)c1cc2occc2[nH]1,D-amino acid oxidase Inhibitor,Phase 1
+sertindole,Fc1ccc(cc1)-n1cc(C2CCN(CCN3CCNC3=O)CC2)c2cc(Cl)ccc12,dopamine receptor antagonist|serotonin receptor antagonist,Withdrawn
+setiptiline,CN1CCC2=C(C1)c1ccccc1Cc1ccccc21 |c:4|,adrenergic receptor antagonist,Launched
+SGI-1776,CN1CCC(CNc2ccc3ncc(-c4cccc(OC(F)(F)F)c4)n3n2)CC1,Pim kinase inhibitor,Phase 1
+SGX523,Cn1cc(cn1)-c1ccc2nnc(Sc3ccc4ncccc4c3)n2n1,hepatocyte growth factor receptor inhibitor,Phase 1
+siguazodan,"CN\C(NC#N)=N/c1ccc(cc1)C1=NNC(=O)C[C@@H]1C |r,t:14|",phosphodiesterase inhibitor,Phase 1
+sildenafil,CCCc1nn(C)c2c1nc([nH]c2=O)-c1cc(ccc1OCC)S(=O)(=O)N1CCN(C)CC1,phosphodiesterase inhibitor,Launched
+simvastatin,"CCC(C)(C)C(=O)O[C@H]1C[C@@H](C)C=C2C=C[C@H](C)[C@H](CC[C@@H]3C[C@@H](O)CC(=O)O3)[C@@H]12 |c:14,t:12|",HMGCR inhibitor,Launched
+siramesine,Fc1ccc(cc1)-n1cc(CCCCN2CCC3(CC2)OCc2ccccc32)c2ccccc12,sigma receptor antagonist,Phase 2
+sitagliptin,N[C@@H](CC(=O)N1CCn2c(C1)nnc2C(F)(F)F)Cc1cc(F)c(F)cc1F,dipeptidyl peptidase inhibitor,Launched
+SN-38,CCc1c2Cn3c(cc4c(COC(=O)[C@]4(O)CC)c3=O)-c2nc2ccc(O)cc12,topoisomerase inhibitor,Launched
+SNX-2112,CC1(C)Cc2c(c(nn2-c2ccc(C(N)=O)c(N[C@H]3CC[C@H](O)CC3)c2)C(F)(F)F)C(=O)C1 |r|,HSP inhibitor,Phase 1
+sobetirome,CC(C)c1cc(Cc2c(C)cc(OCC(O)=O)cc2C)ccc1O,thyroid hormone receptor agonist,Phase 1/Phase 2
+sodium-gualenate,CC(C)c1ccc(C)c2c(cc(C)c2c1)S(O)(=O)=O,antacid,Launched
+sodium-tanshinone-II-A-sulfonate,Cc1c2c(oc1S(O)(=O)=O)-c1ccc3c(CCCC3(C)C)c1C(=O)C2=O,potassium channel activator,Phase 2
+sofalcone,CC(C)=CCOc1ccc(\C=C\C(=O)c2ccc(OCC=C(C)C)cc2OCC(O)=O)cc1,mucus protecting agent,Launched
+sorafenib,CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(c3)C(F)(F)F)cc2)ccn1,FLT3 inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|RAF inhibitor|RET tyrosine kinase inhibitor|VEGFR inhibitor,Launched
+sorbinil,"Fc1ccc2OCC[C@]3(NC(=O)NC3=O)c2c1 |&1:8,r|",aldose reductase inhibitor,Phase 3
+sorbitol,OC[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO,mucolytic agent,Launched
+sotalol,CC(C)NCC(O)c1ccc(NS(C)(=O)=O)cc1,adrenergic receptor antagonist,Launched
+sotrastaurin,CN1CCN(CC1)c1nc(C2=C(C(=O)NC2=O)c2c[nH]c3ccccc23)c2ccccc2n1 |t:11|,PKC inhibitor,Phase 2
+SR-2640,OC(=O)c1ccccc1Nc1cccc(OCc2ccc3ccccc3n2)c1,leukotriene receptor antagonist,Phase 2
+SR-27897,OC(=O)Cn1c(cc2ccccc12)C(=O)Nc1nc(cs1)-c1ccccc1Cl,CCK receptor antagonist,Phase 2
+SR-33805,COc1ccc(CCN(C)CCCOc2ccc(cc2)S(=O)(=O)c2c(C(C)C)c3ccccc3n2C)cc1OC,calcium channel blocker,Phase 1
+SR-57227A,NC1CCN(CC1)c1cccc(Cl)n1,serotonin receptor agonist,Phase 2
+ST-1859,Oc1ccc2ccccc2c1Cc1c(O)ccc2ccccc12,antiamyloidogenic agent,Phase 1
+STA-5326,Cc1cccc(\C=N\Nc2cc(nc(OCCc3ccccn3)n2)N2CCOCC2)c1,interleukin synthesis inhibitor,Phase 2
+stavudine,Cc1cn([C@@H]2O[C@H](CO)C=C2)c(=O)[nH]c1=O |c:9|,DNA directed DNA polymerase inhibitor|nucleoside reverse transcriptase inhibitor,Launched
+sulbutiamine,CC(C)C(=O)OCC\C(SS\C(CCOC(=O)C(C)C)=C(/C)N(Cc1cnc(C)nc1N)C=O)=C(\C)N(Cc1cnc(C)nc1N)C=O,acetylcholine receptor antagonist,Launched
+sulfadoxine,COc1ncnc(NS(=O)(=O)c2ccc(N)cc2)c1OC,dihydropteroate synthase inhibitor,Launched
+sulfafurazole,Cc1noc(NS(=O)(=O)c2ccc(N)cc2)c1C,bacterial antifolate,Launched
+sulfasalazine,OC(=O)c1cc(ccc1O)\N=N\c1ccc(cc1)S(=O)(=O)Nc1ccccn1,cyclooxygenase inhibitor,Launched
+sulforaphane,C[S@@](=O)CCCCN=C=S |r|,anticancer agent|aryl hydrocarbon receptor antagonist,Phase 2
+sulpiride,"CCN1CCC[C@@H]1CNC(=O)c1cc(ccc1OC)S(N)(=O)=O |&1:6,r|",dopamine receptor antagonist,Launched
+sumatriptan,CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1,serotonin receptor agonist,Launched
+suprofen,"C[C@@H](C(O)=O)c1ccc(cc1)C(=O)c1cccs1 |&1:1,r|",cyclooxygenase inhibitor,Withdrawn
+swainsonine,O[C@@H]1CN2CCC[C@@H](O)[C@@H]2[C@@H]1O,alpha mannosidase inhibitor,Phase 2
+S18986,O=S1(=O)N[C@H]2CCCN2c2ccccc12,glutamate receptor modulator,Phase 2
+T-5224,OC(=O)CCc1cc(ccc1OCc1ccc2c(c1)o[nH]c2=O)C(=O)c1ccc(OC2CCCC2)cc1O,AP inhibitor,Phase 2
+tacalcitol,CC(C)[C@H](O)CC[C@@H](C)[C@H]1CC[C@H]2\C(CCC[C@]12C)=C\C=C1\C[C@@H](O)C[C@H](O)C1=C,vitamin D receptor agonist,Launched
+tacedinaline,CC(=O)Nc1ccc(cc1)C(=O)Nc1ccccc1N,HDAC inhibitor,Phase 3
+tacrine,Nc1c2CCCCc2nc2ccccc12,acetylcholinesterase inhibitor,Launched
+tadalafil,CN1CC(=O)N2[C@H](Cc3c([nH]c4ccccc34)[C@H]2c2ccc3OCOc3c2)C1=O,phosphodiesterase inhibitor,Launched
+tafamidis-meglumine,OC(=O)c1ccc2nc(oc2c1)-c1cc(Cl)cc(Cl)c1,transthyretin amyloid inhibitor,Launched
+TAK-285,CC(C)(O)CC(=O)NCCn1ccc2ncnc(Nc3ccc(Oc4cccc(c4)C(F)(F)F)c(Cl)c3)c12,EGFR inhibitor,Phase 1
+TAK-715,CCc1nc(c(s1)-c1ccnc(NC(=O)c2ccccc2)c1)-c1cccc(C)c1,p38 MAPK inhibitor,Phase 2
+TAK-733,Cn1c2ncn(C[C@@H](O)CO)c(=O)c2c(Nc2ccc(I)cc2F)c(F)c1=O,MEK inhibitor,Phase 1
+TAK-875,Cc1cc(OCCCS(C)(=O)=O)cc(C)c1-c1cccc(COc2ccc3[C@H](CC(O)=O)COc3c2)c1,insulin secretagogue,Phase 3
+taladegib,CN(C1CCN(CC1)c1nnc(-c2ccnn2C)c2ccccc12)C(=O)c1ccc(F)cc1C(F)(F)F,smoothened receptor antagonist,Phase 2
+talazoparib,Cn1ncnc1[C@@H]1[C@H](Nc2cc(F)cc3c2c1n[nH]c3=O)c1ccc(F)cc1,PARP inhibitor,Launched
+talinolol,"CC(C)(C)NC[C@@H](O)COc1ccc(NC(=O)NC2CCCCC2)cc1 |&1:6,r|",adrenergic receptor antagonist,Launched
+talmapimod,C[C@H]1CN([C@H](C)CN1Cc1ccc(F)cc1)C(=O)c1cc2c(cn(C)c2cc1Cl)C(=O)C(=O)N(C)C,p38 MAPK inhibitor,Phase 2
+talnetant,CC[C@H](NC(=O)c1c(O)c(nc2ccccc12)-c1ccccc1)c1ccccc1,tachykinin antagonist,Phase 2
+taltirelin,CN1C(=O)C[C@H](NC1=O)C(=O)N[C@@H](Cc1cnc[nH]1)C(=O)N1CCC[C@H]1C(N)=O,thyrotropin releasing hormone receptor agonist,Launched
+tamibarotene,CC1(C)CCC(C)(C)c2cc(NC(=O)c3ccc(cc3)C(O)=O)ccc12,retinoid receptor agonist,Launched
+tamoxifen,CC\C(=C(/c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1,estrogen receptor antagonist|selective estrogen receptor modulator (SERM),Launched
+tamsulosin,CCOc1ccccc1OCCN[C@H](C)Cc1ccc(OC)c(c1)S(N)(=O)=O,adrenergic receptor antagonist,Launched
+tanaproget,Cn1c(ccc1-c1ccc2NC(=S)OC(C)(C)c2c1)C#N,progesterone receptor agonist,Phase 2
+tandutinib,COc1cc2c(ncnc2cc1OCCCN1CCCCC1)N1CCN(CC1)C(=O)Nc1ccc(OC(C)C)cc1,FLT3 inhibitor|KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor,Phase 2
+taranabant,C[C@H](NC(=O)C(C)(C)Oc1ccc(cn1)C(F)(F)F)[C@@H](Cc1ccc(Cl)cc1)c1cccc(c1)C#N,cannabinoid receptor inverse agonist,Phase 3
+TAS-103,CN(C)CCNc1nc2cc(O)ccc2c2-c3ccccc3C(=O)c12,topoisomerase inhibitor,Phase 1
+taselisib,CC(C)n1nc(C)nc1-c1cn2CCOc3cc(ccc3-c2n1)-c1cnn(c1)C(C)(C)C(N)=O,PI3K inhibitor,Phase 3
+tasisulam,Clc1ccc(C(=O)NS(=O)(=O)c2ccc(Br)s2)c(Cl)c1,apoptosis stimulant,Phase 3
+tasquinimod,COc1cccc2n(C)c(=O)c(C(=O)N(C)c3ccc(cc3)C(F)(F)F)c(O)c12,angiogenesis inhibitor|S100A9 inhibitor,Phase 3
+tazarotene,CCOC(=O)c1ccc(nc1)C#Cc1ccc2SCCC(C)(C)c2c1,retinoid receptor agonist,Launched
+tecastemizole,Fc1ccc(Cn2c(NC3CCNCC3)nc3ccccc23)cc1,histamine receptor antagonist,Phase 3
+tedizolid,Cn1nnc(n1)-c1ccc(cn1)-c1ccc(cc1F)N1C[C@H](CO)OC1=O,bacterial 50S ribosomal subunit inhibitor,Launched
+tegobuvir,Fc1ccccc1-c1nc2ccn(Cc3ccc(nn3)-c3ccc(cc3C(F)(F)F)C(F)(F)F)cc2n1,HCV inhibitor|protease inhibitor,Phase 3
+telatinib,CNC(=O)c1cc(COc2nnc(Nc3ccc(Cl)cc3)c3ccoc23)ccn1,KIT inhibitor|PDGFR tyrosine kinase receptor inhibitor|VEGFR inhibitor,Phase 2
+telbivudine,Cc1cn([C@@H]2C[C@@H](O)[C@H](CO)O2)c(=O)[nH]c1=O,DNA polymerase inhibitor,Launched
+telcagepant,Fc1cccc([C@@H]2CC[C@@H](NC(=O)N3CCC(CC3)n3c4cccnc4[nH]c3=O)C(=O)N(CC(F)(F)F)C2)c1F,calcitonin antagonist,Phase 3
+telmesteine,"CCOC(=O)N1CSC[C@@H]1C(O)=O |&1:9,r|",mucolytic agent,Launched
+telmisartan,CCCc1nc2c(C)cc(cc2n1Cc1ccc(cc1)-c1ccccc1C(O)=O)-c1nc2ccccc2n1C,angiotensin receptor antagonist,Launched
+telotristat,Cc1ccn(n1)-c1cc(Cl)ccc1[C@@H](Oc1cc(nc(N)n1)-c1ccc(C[C@H](N)C(O)=O)cc1)C(F)(F)F,tryptophan hydroxylase inhibitor,Launched
+temoporfin,Oc1cccc(c1)-c1c2CCc([nH]2)c(-c2cccc(O)c2)c2ccc([nH]2)c(-c2cccc(O)c2)c2ccc(n2)c(-c2cccc(O)c2)c2ccc1n2,radical formation stimulant,Launched
+temozolomide,Cn1nnc2c(ncn2c1=O)C(N)=O,DNA alkylating agent,Launched
+teneligliptin,Cc1cc(N2CCN(CC2)[C@@H]2CN[C@@H](C2)C(=O)N2CCSC2)n(n1)-c1ccccc1,dipeptidyl peptidase inhibitor,Launched
+terbinafine,CN(C\C=C\C#CC(C)(C)C)Cc1cccc2ccccc12,fungal squalene epoxidase inhibitor,Launched
+teriflunomide,"CC(=O)[C@@H](C#N)C(=O)Nc1ccc(cc1)C(F)(F)F |&1:3,r|",dihydroorotate dehydrogenase inhibitor,Launched
+teroxirone,"O=c1n(C[C@H]2CO2)c(=O)n(C[C@H]2CO2)c(=O)n1C[C@H]1CO1 |&1:4,&2:11,&3:18,r|",DNA inhibitor,Phase 1
+tesaglitazar,CCO[C@@H](Cc1ccc(OCCc2ccc(OS(C)(=O)=O)cc2)cc1)C(O)=O,insulin sensitizer|PPAR receptor agonist,Phase 3
+tetrabenazine,COc1cc2CCN3C[C@H](CC(C)C)C(=O)C[C@H]3c2cc1OC,vesicular monoamine transporter inhibitor,Launched
+tetracaine,CCCCNc1ccc(cc1)C(=O)OCCN(C)C,membrane integrity inhibitor,Launched
+tetradecylthioacetic-acid,CCCCCCCCCCCCCCSCC(O)=O,lipid peroxidase inhibitor,Phase 2
+tetrahydrouridine,"OC[C@H]1O[C@H]([C@H](O)[C@@H]1O)N1CC[C@@H](O)NC1=O |a:2,4,5,7,&1:12|",cytidine deaminase inhibitor,Phase 2
+tetrindole,C1CCC(CC1)c1ccc2n3CCNC4CCCc(c34)c2c1,monoamine oxidase inhibitor,Phase 3
+tezacaftor,CC(C)(CO)c1cc2cc(NC(=O)C3(CC3)c3ccc4OC(F)(F)Oc4c3)c(F)cc2n1C[C@@H](O)CO,CFTR channel agonist,Launched
+TG-100801,Cc1cc(cc2nnc(Nc3ccc(OCCN4CCCC4)cc3)nc12)-c1cc(OC(=O)c2ccccc2)ccc1Cl,SRC inhibitor|VEGFR inhibitor,Phase 2
+TG100-115,Nc1nc(N)c2nc(-c3cccc(O)c3)c(nc2n1)-c1cccc(O)c1,PI3K inhibitor,Phase 1/Phase 2
+TH-302,Cn1c(COP(=O)(NCCBr)NCCBr)cnc1[N+]([O-])=O,DNA alkylating agent,Phase 3
+thalidomide,"O=C1N([C@H]2CCC(=O)NC2=O)C(=O)c2ccccc12 |&1:3,r|",tumor necrosis factor production inhibitor,Launched
+theobromine,Cn1cnc2n(C)c(=O)[nH]c(=O)c12,phosphodiesterase inhibitor,Launched
+thiocolchicoside,COc1c(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)cc2CC[C@H](NC(C)=O)c3cc(=O)c(SC)ccc3-c2c1OC,GABA receptor antagonist,Launched
+thioctic-acid,"OC(=O)CCCC[C@H]1CCSS1 |&1:7,r|",reducing agent,Launched
+thioguanine,Nc1nc2nc[nH]c2c(=S)[nH]1,purine antagonist,Launched
+thiomersal,CC[Hg]Sc1ccccc1C(O)=O,other antibiotic,Launched
+thioridazine,CSc1ccc2Sc3ccccc3N(CCC3CCCCN3C)c2c1,dopamine receptor antagonist,Withdrawn
+tiabendazole,c1nc(cs1)-c1nc2ccccc2[nH]1,angiogenesis inhibitor,Launched
+tiagabine,Cc1ccsc1C(=CCCN1CCC[C@H](C1)C(O)=O)c1sccc1C,GABA uptake inhibitor,Launched
+tiapride,CCN(CC)CCNC(=O)c1cc(ccc1OC)S(C)(=O)=O,dopamine receptor antagonist,Launched
+tibolone,"C[C@@H]1CC2=C(CCC(=O)C2)[C@H]2CC[C@@]3(C)[C@H](CC[C@@]3(O)C#C)[C@@H]12 |a:1,10,13,15,18,&1:22,t:3|",androgen receptor agonist|estrogen receptor agonist|progesterone receptor agonist,Launched
+ticlopidine,Clc1ccccc1CN1CCc2sccc2C1,purinergic receptor antagonist,Launched
+TIC10,"Cc1ccccc1CN1C2=NCCN2C(=O)C2=C1CCN(Cc1ccccc1)C2 |c:18,t:10|",AKT inhibitor|TRAIL modulator,Phase 2
+tiludronate,OP(O)(=O)C(Sc1ccc(Cl)cc1)P(O)(O)=O,bone resorption inhibitor|osteoclast inhibitor,Launched
+timofibrate,"CC(C)(Oc1ccc(Cl)cc1)C(=O)N1CSC[C@@H]1C(O)=O |&1:17,r|",cholesterol inhibitor|lipase clearing factor inhibitor,Phase 2
+tioguanine,Nc1nc(=S)c2ncn([C@@H]3O[C@H](CO)[C@@H](O)[C@H]3O)c2[nH]1,purine antagonist,Launched
+tipifarnib,Cn1cncc1[C@@](N)(c1ccc(Cl)cc1)c1ccc2n(C)c(=O)cc(-c3cccc(Cl)c3)c2c1,farnesyltransferase inhibitor,Phase 3
+tipiracil,Clc1c(CN2CCCC2=N)[nH]c(=O)[nH]c1=O,thymidine phosphorylase inhibitor,Launched
+tipranavir,"CCC[C@@]1(CCc2ccccc2)CC(=O)[C@@H]([C@H](CC)c2cccc(NS(=O)(=O)c3ccc(cn3)C(F)(F)F)c2)C(=O)O1 |a:3,16,&1:15|",HIV protease inhibitor,Launched
+tirapazamine,Nc1n[n+]([O-])c2ccccc2[n+]1[O-],DNA inhibitor,Phase 3
+tirasemtiv,CCC(CC)n1c2nc(cnc2[nH]c1=O)C#C,troponin activator,Phase 2
+tirofiban,CCCCS(=O)(=O)N[C@@H](Cc1ccc(OCCCCC2CCNCC2)cc1)C(O)=O,platelet aggregation inhibitor|structural glycoprotein antagonist,Launched
+tivantinib,O=C1NC(=O)[C@H]([C@@H]1c1c[nH]c2ccccc12)c1cn2CCCc3cccc1c23,tyrosine kinase inhibitor,Phase 3
+tivozanib,COc1cc2nccc(Oc3ccc(NC(=O)Nc4cc(C)on4)c(Cl)c3)c2cc1OC,VEGFR inhibitor,Launched
+tizanidine,Clc1ccc2nsnc2c1NC1=NCCN1 |t:13|,adrenergic receptor agonist,Launched
+tolazamide,Cc1ccc(cc1)S(=O)(=O)NC(=O)NN1CCCCCC1,ATP channel blocker,Launched
+tolbutamide,CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1,ATP channel blocker,Launched
+tolcapone,Cc1ccc(cc1)C(=O)c1cc(O)c(O)c(c1)[N+]([O-])=O,catechol O methyltransferase inhibitor,Withdrawn
+tolfenamic-acid,Cc1c(Cl)cccc1Nc1ccccc1C(O)=O,cyclooxygenase inhibitor|prostanoid receptor antagonist,Launched
+tolimidone,Cc1cccc(Oc2cnc(=O)[nH]c2)c1,SRC activator,Phase 2
+tolnaftate,CN(C(=S)Oc1ccc2ccccc2c1)c1cccc(C)c1,fungal squalene epoxidase inhibitor,Launched
+tolperisone,C[C@@H](CN1CCCCC1)C(=O)c1ccc(C)cc1 |r|,voltage-gated sodium channel blocker,Launched
+tolvaptan,"Cc1ccccc1C(=O)Nc1ccc(C(=O)N2CCC[C@@H](O)c3cc(Cl)ccc23)c(C)c1 |&1:20,r|",vasopressin receptor antagonist,Launched
+tomelukast,CCCc1c(OCCCCc2nn[nH]n2)ccc(C(C)=O)c1O,leukotriene receptor antagonist,Phase 3
+tonabersat,CC(=O)c1ccc2OC(C)(C)[C@@H](O)[C@@H](NC(=O)c3ccc(F)c(Cl)c3)c2c1,gap junction modulator|nitric oxide production inhibitor,Phase 2
+topiramate,CC1(C)O[C@@H]2CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@H]3[C@@H]2O1,carbonic anhydrase inhibitor|glutamate receptor antagonist|kainate receptor antagonist,Launched
+topiroxostat,N#Cc1cc(ccn1)-c1nnc([nH]1)-c1ccncc1,xanthine oxidase inhibitor,Launched
+torasemide,CC(C)NC(=O)NS(=O)(=O)c1cnccc1Nc1cccc(C)c1,electrolyte reabsorption inhibitor|thromboxane receptor antagonist,Launched
+torcitabine,Nc1ccn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)n1,DNA polymerase inhibitor,Phase 2
+toremifene,CN(C)CCOc1ccc(cc1)C(=C(\CCCl)c1ccccc1)\c1ccccc1,estrogen receptor antagonist|selective estrogen receptor modulator (SERM),Launched
+torin-1,CCC(=O)N1CCN(CC1)c1ccc(cc1C(F)(F)F)-n1c2c(ccc1=O)cnc1ccc(cc21)-c1cnc2ccccc2c1,mTOR inhibitor,Preclinical
+tosedostat,CC(C)C[C@H]([C@H](O)C(=O)NO)C(=O)N[C@H](C(=O)OC1CCCC1)c1ccccc1,peptidase inhibitor,Phase 2
+tozasertib,CN1CCN(CC1)c1cc(Nc2cc(C)n[nH]2)nc(Sc2ccc(NC(=O)C3CC3)cc2)n1,Aurora kinase inhibitor|Bcr-Abl kinase inhibitor|FLT3 inhibitor|JAK inhibitor,Phase 2
+tracazolate,CCCCNc1c(C(=O)OCC)c(C)nc2n(CC)ncc12,GABA receptor modulator,Phase 2
+tramiprosate,NCCCS(O)(=O)=O,beta amyloid protein neurotoxicity inhibitor,Phase 3
+tranilast,COc1ccc(\C=C\C(=O)Nc2ccccc2C(O)=O)cc1OC,angiogenesis inhibitor,Launched
+trapidil,CCN(CC)c1cc(C)nc2ncnn12,PDGFR tyrosine kinase receptor inhibitor,Launched
+travoprost,CC(C)OC(=O)CCC\C=C/C[C@H]1[C@@H](O)C[C@@H](O)[C@@H]1\C=C\[C@@H](O)COc1cccc(c1)C(F)(F)F,prostanoid receptor agonist,Launched
+trazodone,Clc1cccc(c1)N1CCN(CCCn2nc3ccccn3c2=O)CC1,adrenergic receptor antagonist|serotonin receptor antagonist|serotonin reuptake inhibitor,Launched
+triamterene,Nc1nc(N)c2nc(c(N)nc2n1)-c1ccccc1,sodium channel blocker,Launched
+triclabendazole,CSc1nc2cc(Cl)c(Oc3cccc(Cl)c3Cl)cc2[nH]1,microtubule inhibitor,Launched
+triclosan,Oc1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,antibacterial agent,Launched
+trientine,NCCNCCNCCN,chelating agent,Launched
+trifluoperazine,CN1CCN(CCCN2c3ccccc3Sc3ccc(cc23)C(F)(F)F)CC1,dopamine receptor antagonist,Launched
+triflupromazine,CN(C)CCCN1c2ccccc2Sc2ccc(cc12)C(F)(F)F,dopamine receptor antagonist,Launched
+trimetazidine,COc1ccc(CN2CCNCC2)c(OC)c1OC,3-ketoacyl CoA thiolase inhibitor,Launched
+trimethobenzamide,COc1cc(cc(OC)c1OC)C(=O)NCc1ccc(OCCN(C)C)cc1,histamine receptor antagonist,Launched
+trimethoprim,COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC,dihydrofolate reductase inhibitor,Launched
+triptorelin,CC(C)C[C@H](NC(=O)[C@@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](Cc1ccc(O)cc1)NC(=O)[C@H](CO)NC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@H](Cc1cnc[nH]1)NC(=O)[C@@H]1CCC(=O)N1)C(=O)N[C@@H](CCCNC(N)=N)C(=O)N1CCC[C@H]1C(=O)NCC(N)=O,gonadotropin releasing factor hormone receptor agonist,Launched
+troglitazone,"Cc1c(C)c2O[C@@](C)(COc3ccc(C[C@H]4SC(=O)NC4=O)cc3)CCc2c(C)c1O |&1:6,r|",insulin sensitizer|PPAR receptor agonist,Withdrawn
+trovafloxacin,N[C@H]1[C@@H]2CN(C[C@H]12)c1nc2n(cc(C(O)=O)c(=O)c2cc1F)-c1ccc(F)cc1F,bacterial DNA gyrase inhibitor,Withdrawn
+TTNPB,C\C(=C/c1ccc(cc1)C(O)=O)c1ccc2c(c1)C(C)(C)CCC2(C)C,retinoid receptor agonist,Phase 1
+ubenimex,CC(C)C[C@H](NC(=O)[C@@H](O)[C@H](N)Cc1ccccc1)C(O)=O,leukotriene synthesis inhibitor,Launched
+UK-383367,NC(=O)c1noc(n1)[C@H](CCCC1CCCCC1)CC(=O)NO,procollagen C-endopeptidase inhibitor,Phase 1
+umeclidinium,OC(c1ccccc1)(c1ccccc1)C12CC[N+](CCOCc3ccccc3)(CC1)CC2,acetylcholine receptor antagonist,Launched
+urapidil,COc1ccccc1N1CCN(CCCNc2cc(=O)n(C)c(=O)n2C)CC1,adrenergic receptor antagonist,Launched
+urea,NC(N)=O,hydroxy radical formation stimulant,Launched
+ursodeoxycholyltaurine,C[C@H](CCC(=O)NCCS(O)(=O)=O)[C@H]1CC[C@H]2[C@@H]3[C@@H](O)C[C@@H]4C[C@H](O)CC[C@]4(C)[C@H]3CC[C@]12C,cholesterol inhibitor,Phase 3
+valdecoxib,Cc1onc(c1-c1ccc(cc1)S(N)(=O)=O)-c1ccccc1,cyclooxygenase inhibitor,Withdrawn
+valproic-acid,CCCC(CCC)C(O)=O,benzodiazepine receptor agonist|HDAC inhibitor,Launched
+valrubicin,CCCCC(=O)OCC(=O)[C@@]1(O)C[C@H](O[C@H]2C[C@H](NC(=O)C(F)(F)F)[C@H](O)[C@H](C)O2)c2c(O)c3C(=O)c4c(OC)cccc4C(=O)c3c(O)c2C1,DNA inhibitor|topoisomerase inhibitor,Launched
+valsartan,CCCCC(=O)N(Cc1ccc(cc1)-c1ccccc1-c1nn[nH]n1)[C@@H](C(C)C)C(O)=O,angiotensin receptor antagonist,Launched
+vandetanib,COc1cc2c(Nc3ccc(Br)cc3F)ncnc2cc1OCC1CCN(C)CC1,EGFR inhibitor|RET tyrosine kinase inhibitor|VEGFR inhibitor,Launched
+vanoxerine,Fc1ccc(cc1)C(OCCN1CCN(CCCc2ccccc2)CC1)c1ccc(F)cc1,dopamine reuptake inhibitor,Phase 3
+vardenafil,CCCc1nc(C)c2n1[nH]c(nc2=O)-c1cc(ccc1OCC)S(=O)(=O)N1CCN(CC)CC1,phosphodiesterase inhibitor,Launched
+varespladib,CCc1c(C(=O)C(N)=O)c2c(OCC(O)=O)cccc2n1Cc1ccccc1,secretory phospholipase inhibitor,Phase 3
+vemurafenib,CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(cc23)-c2ccc(Cl)cc2)c1F,RAF inhibitor,Launched
+venetoclax,CC1(C)CCC(CN2CCN(CC2)c2ccc(C(=O)NS(=O)(=O)c3ccc(NCC4CCOCC4)c(c3)[N+]([O-])=O)c(Oc3cnc4[nH]ccc4c3)c2)=C(C1)c1ccc(Cl)cc1 |c:57|,BCL inhibitor,Launched
+verapamil,COc1ccc(CCN(C)CCCC(C#N)(C(C)C)c2ccc(OC)c(OC)c2)cc1OC |&1:13|,calcium channel blocker,Launched
+vernakalant,COc1ccc(CCO[C@@H]2CCCC[C@H]2N2CC[C@@H](O)C2)cc1OC,potassium channel blocker,Launched
+VGX-1027,"OC(=O)C[C@H]1CC(=NO1)c1ccccc1 |&1:4,r,c:6|",tumor necrosis factor receptor antagonist,Phase 1
+vicriviroc,COC[C@H](N1CCN(C[C@@H]1C)C1(C)CCN(CC1)C(=O)c1c(C)ncnc1C)c1ccc(cc1)C(F)(F)F,CC chemokine receptor antagonist,Phase 3
+vidarabine,Nc1ncnc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1O,antiviral,Launched
+vilazodone,NC(=O)c1cc2cc(ccc2o1)N1CCN(CCCCc2c[nH]c3ccc(cc23)C#N)CC1,serotonin reuptake inhibitor,Launched
+vinburnine,CC[C@@]12CCCN3CCc4c([C@H]13)n(C(=O)C2)c1ccccc41,adrenergic receptor antagonist,Launched
+vinpocetine,CCOC(=O)C1=C[C@]2(CC)CCCN3CCc4c([C@H]23)n1c1ccccc41 |t:5|,phosphodiesterase inhibitor|sodium channel blocker,Launched
+vismodegib,CS(=O)(=O)c1ccc(C(=O)Nc2ccc(Cl)c(c2)-c2ccccn2)c(Cl)c1,hedgehog pathway inhibitor|smoothened receptor antagonist,Launched
+volasertib,CC[C@H]1N(C(C)C)c2nc(Nc3ccc(cc3OC)C(=O)N[C@H]3CC[C@@H](CC3)N3CCN(CC4CC4)CC3)ncc2N(C)C1=O,PLK inhibitor,Phase 3
+voreloxin,CN[C@H]1CN(C[C@@H]1OC)c1ccc2c(n1)n(cc(C(O)=O)c2=O)-c1nccs1,topoisomerase inhibitor,Phase 3
+voriconazole,C[C@@H](c1ncncc1F)[C@](O)(Cn1cncn1)c1ccc(F)cc1F,cytochrome P450 inhibitor,Launched
+vortioxetine,Cc1ccc(Sc2ccccc2N2CCNCC2)c(C)c1,serotonin receptor agonist|serotonin receptor antagonist,Launched
+voxtalisib,CCn1c2nc(N)nc(C)c2cc(-c2cc[nH]n2)c1=O,mTOR inhibitor|PI3K inhibitor,Phase 2
+VP-20629,OC(=O)CCc1c[nH]c2ccccc12,beta amyloid antagonist,Phase 1
+VT-464,CC(C)[C@@](O)(c1cn[nH]n1)c1ccc2cc(OC(F)F)c(OC(F)F)cc2c1,cytochrome P450 inhibitor,Phase 2
+VTP-27999,CN[C@H](CNC(=O)N1CCC[C@H](C1)[C@@H](OCCNC(=O)OC)c1cccc(Cl)c1)C[C@H]1CCCOC1,renin inhibitor,Phase 1
+VX-222,C[C@H]1CC[C@@H](CC1)C(=O)N([C@@H]1CC[C@H](O)CC1)c1cc(sc1C(O)=O)C#CC(C)(C)C |r|,HCV inhibitor,Phase 2
+WAY-362450,CC(C)OC(=O)C1=CN(CC(C)(C)c2c1[nH]c1ccccc21)C(=O)c1ccc(F)c(F)c1 |t:6|,FXR agonist,Phase 1
+xaliproden,FC(F)(F)c1cccc(c1)C1=CCN(CCc2ccc3ccccc3c2)CC1 |t:11|,serotonin receptor agonist,Phase 3
+XBD173,CCN(Cc1ccccc1)C(=O)Cn1c2nc(ncc2n(C)c1=O)-c1ccccc1,benzodiazepine receptor ligand,Phase 2
+XL147,Cc1ccc(cc1)S(=O)(=O)Nc1nc2ccccc2nc1Nc1ccc2nsnc2c1,PI3K inhibitor,Phase 2
+Y-26763,CC(=O)N(O)[C@H]1[C@H](O)C(C)(C)Oc2ccc(cc12)C#N,potassium channel activator,Phase 1
+Y-27152,CC(=O)N(OCc1ccccc1)[C@H]1[C@H](O)C(C)(C)Oc2ccc(cc12)C#N,potassium channel activator,Phase 1
+Y-39983,C[C@@H](N)c1ccc(cc1)C(=O)Nc1ccnc2[nH]ccc12,rho associated kinase inhibitor,Phase 2
+YM-155,COCCn1c(C)[n+](Cc2cnccn2)c2c1C(=O)c1ccccc1C2=O,survivin inhibitor,Phase 2
+YM-976,CCc1ccc2c(nc(=O)n(CC)c2n1)-c1cccc(Cl)c1,phosphodiesterase inhibitor,Phase 1
+yohimbine,COC(=O)[C@H]1[C@@H](O)CC[C@H]2CN3CCc4c([nH]c5ccccc45)[C@@H]3C[C@H]12,adrenergic receptor antagonist,Launched
+zafirlukast,COc1cc(ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12)C(=O)NS(=O)(=O)c1ccccc1C,leukotriene receptor antagonist,Launched
+zalcitabine,Nc1ccn([C@H]2CC[C@@H](CO)O2)c(=O)n1,nucleoside reverse transcriptase inhibitor,Launched
+zaldaride,C[C@@]1(CN2CCC(CC2)n2c3ccccc3[nH]c2=O)OCc2ccccc2-n2cccc12 |&1:1|,calmodulin antagonist,Phase 3
+zaprinast,CCCOc1ccccc1-c1nc(=O)c2n[nH]nc2[nH]1,phosphodiesterase inhibitor,Phase 2
+zardaverine,COc1cc(ccc1OC(F)F)-c1ccc(=O)[nH]n1,phosphodiesterase inhibitor,Phase 2
+ZD-7114,COCCNC(=O)COc1ccc(OCCNC[C@H](O)COc2ccccc2)cc1,adrenergic receptor agonist,Phase 1
+ZD-7288,CCN(c1ccccc1)c1cc(=NC)n(C)c(C)n1,HCN channel blocker,Phase 2
+zileuton,"C[C@@H](N(O)C(N)=O)c1cc2ccccc2s1 |&1:1,r|",leukotriene synthesis inhibitor|lipoxygenase inhibitor,Launched
+ziprasidone,Clc1cc2NC(=O)Cc2cc1CCN1CCN(CC1)c1nsc2ccccc12,dopamine receptor antagonist|serotonin receptor antagonist,Launched
+ZK-200775,OP(O)(=O)Cn1c2cc(N3CCOCC3)c(cc2[nH]c(=O)c1=O)C(F)(F)F,kainate receptor antagonist,Phase 2
+ZK-811752,C[C@@H]1CN(Cc2ccc(F)cc2)CCN1C(=O)COc1ccc(Cl)cc1NC(N)=O,CC chemokine receptor antagonist,Phase 2
+ZK-93423,CCOC(=O)c1ncc2[nH]c3ccc(OCc4ccccc4)cc3c2c1COC,benzodiazepine receptor agonist,Phase 3
+ZK-93426,CCOC(=O)c1ncc2[nH]c3cccc(OC(C)C)c3c2c1C,benzodiazepine receptor antagonist,Phase 1
+zofenopril-calcium,C[C@H](CSC(=O)c1ccccc1)C(=O)N1C[C@H](C[C@H]1C(O)=O)Sc1ccccc1,angiotensin converting enzyme inhibitor,Launched
+zonisamide,NS(=O)(=O)Cc1noc2ccccc12,sodium channel blocker|T-type calcium channel blocker,Launched
+zosuquidar,O[C@@H](COc1cccc2ncccc12)CN1CCN(CC1)[C@@H]1c2ccccc2[C@@H]2[C@H](c3ccccc13)C2(F)F,P glycoprotein inhibitor,Phase 3
+Z160,O=C(CC(c1ccccc1)c1ccccc1)N1CCN(CC1)C(c1ccccc1)c1ccccc1,N-type calcium channel blocker,Phase 2
+10-DEBC,CCN(CC)CCCCN1c2ccccc2Oc2ccc(Cl)cc12,AKT inhibitor,Preclinical
+12-O-tetradecanoylphorbol-13-acetate,"CCCCCCCCCCCCCC(=O)O[C@@H]1[C@@H](C)[C@]2(O)[C@@H]3C=C(C)C(=O)[C@@]3(O)CC(CO)=C[C@H]2[C@@H]2C(C)(C)[C@]12OC(C)=O |c:33,t:22|",PKC activator,Phase 2
+"16,16-dimethylprostaglandin-e2",CCCCC(C)(C)[C@H](O)\C=C\[C@H]1[C@H](O)CC(=O)[C@@H]1C\C=C/CCCC(O)=O,prostanoid receptor agonist,Phase 2
+2-iminobiotin,NC1=N[C@H]2CS[C@@H](CCCCC(O)=O)[C@H]2N1 |t:1|,nitric oxide synthase inhibitor,Phase 2
+2-methoxyestradiol,COc1cc2[C@H]3CC[C@]4(C)[C@@H](O)CC[C@H]4[C@@H]3CCc2cc1O,hypoxia inducible factor inhibitor,Phase 2
+"3,3'-diindolylmethane",C(c1c[nH]c2ccccc12)c1c[nH]c2ccccc12,"CHK inhibitor|cytochrome P450 activator|indoleamine 2,3-dioxygenase inhibitor",Phase 3
+3-amino-benzamide,NC(=O)c1cccc(N)c1,PARP inhibitor,Phase 2
+3-deazaadenosine,"Nc1nccc2n(cnc12)[C@@H]1O[C@H](CO)[C@@H](O)[C@@H]1O |a:10,12,&1:15,&2:17|",adenosylhomocysteinase inhibitor,Phase 2
+5-aminolevulinic-acid,NCC(=O)CCC(O)=O,oxidizing agent,Launched
+5-fluorouracil,Fc1c[nH]c(=O)[nH]c1=O,thymidylate synthase inhibitor,Launched

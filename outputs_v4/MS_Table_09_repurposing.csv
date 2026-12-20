@@ -1,0 +1,26 @@
+stage,n,table_part,tier,definition,compounds,interpretation,pert_iname,clinical_phase,P_active,P_selective,AD_distance_activity,AD_distance_selectivity,primary_AD,primary_shortlist,run_id
+Hub rows in file,1254.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+unique standardised structures,1252.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+>= 15 heavy atoms (scored set),1127.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+  of which 3D embedding failed (not scored),5.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+Launched,596.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+"  Launched, inside activity AD (Z=3)",13.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+"  Launched, inside primary AD (activity Z=3 AND paired-set similarity >= 0.35)",2.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+"  Launched, in AD, not a training compound (exact or stereo/tautomer-insensitive)",1.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+  ... above activity threshold,0.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+  ... above both thresholds = PRIMARY SHORTLIST,0.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+training overlaps found (exact standardised),2.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+additional overlaps found only by InChIKey connectivity,0.0,funnel,,,,,,,,,,,,,20261217-080336-211d19
+,0.0,pre-declared tiers,A (PRIMARY),launched; not a training compound; activity AD (Tanimoto >= 0.40) AND paired-set similarity >= 0.35; P(active) >= primary threshold AND P(selective) >= selectivity threshold,,the only tier that supports a dual activity-and-selectivity statement,,,,,,,,,20261217-080336-211d19
+,1.0,pre-declared tiers,"B (exploratory, activity only)",launched; not a training compound; activity AD; P(active) >= primary threshold; NO selectivity criterion and NO selectivity AD,glipizide,hypotheses for 11b-HSD1 inhibition only; selectivity is not predicted reliably (paired-set similarity below 0.35),,,,,,,,,20261217-080336-211d19
+,10.0,pre-declared tiers,C (rank only),"top-10 launched compounds in the activity AD by P(active), thresholds ignored",glipizide|estramustine-phosphate|estramustine|glyburide|dronedarone|picotamide|dextromethorphan|meptazinol|aniracetam|resveratrol,ranking for transparency; not candidates,,,,,,,,,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,glipizide,Launched,0.79,0.559,0.597,0.725,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,estramustine-phosphate,Launched,0.687,0.281,0.557,0.792,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,estramustine,Launched,0.643,0.417,0.412,0.756,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,glyburide,Launched,0.631,0.498,0.581,0.667,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,dronedarone,Launched,0.538,0.389,0.595,0.825,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,picotamide,Launched,0.518,0.388,0.589,0.741,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,dextromethorphan,Launched,0.491,0.896,0.548,0.809,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,meptazinol,Launched,0.449,0.83,0.566,0.707,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,aniracetam,Launched,0.442,0.63,0.56,0.742,False,False,20261217-080336-211d19
+,,top-10 launched in activity AD,,,,,resveratrol,Launched,0.421,0.52,0.5,0.718,False,False,20261217-080336-211d19

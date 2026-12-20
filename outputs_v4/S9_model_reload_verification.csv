@@ -1,0 +1,14 @@
+model_file,sklearn_version_at_save,max_abs_difference_after_reload,n_checked,exactly_identical,within_1e_6,run_id
+hsd11b1_activity_classifier.joblib,1.6.1,2.220446049250313e-16,200,False,True,20261217-080336-211d19
+hsd11b1_activity_regressor.joblib,1.6.1,1.0658141036401503e-14,200,False,True,20261217-080336-211d19
+hsd11b1_selectivity_classifier_RandomForest.joblib,1.6.1,0.0,60,True,True,20261217-080336-211d19
+hsd11b1_selectivity_classifier_XGBoost.joblib,1.6.1,0.0,60,True,True,20261217-080336-211d19
+hsd11b1_selectivity_classifier_SVM.joblib,1.6.1,1.3322676295501878e-15,60,False,True,20261217-080336-211d19
+hsd11b1_selectivity_classifier_LogisticRegression.joblib,1.6.1,2.220446049250313e-16,60,False,True,20261217-080336-211d19
+hsd11b1_selectivity_classifier_kNN.joblib,1.6.1,5.511936063129497e-08,60,False,True,20261217-080336-211d19
+hsd11b1_selectivity_regressor_RandomForest.joblib,1.6.1,1.3322676295501878e-15,60,False,True,20261217-080336-211d19
+hsd11b1_selectivity_regressor_XGBoost.joblib,1.6.1,0.0,60,True,True,20261217-080336-211d19
+hsd11b1_selectivity_regressor_SVR.joblib,1.6.1,2.220446049250313e-15,60,False,True,20261217-080336-211d19
+hsd11b1_selectivity_regressor_Ridge.joblib,1.6.1,4.440892098500626e-16,60,False,True,20261217-080336-211d19
+hsd11b1_selectivity_regressor_kNN.joblib,1.6.1,0.0,60,True,True,20261217-080336-211d19
+"rescore_hsd11b1.py (end-to-end from SMILES, 10 test compounds)",1.6.1,1.1102230246251565e-16,10,False,True,20261217-080336-211d19

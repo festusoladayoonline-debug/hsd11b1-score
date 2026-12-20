@@ -1,0 +1,17 @@
+# Versions recorded by the archived run (outputs_v4/run_manifest.json). Python 3.13.18.
+rdkit==2026.9.3
+scikit-learn==1.6.1
+xgboost==3.4.1
+imbalanced-learn==0.14.2
+scikit-optimize==0.10.2
+shap==0.54.1
+pandas==2.2.3
+numpy==2.4.6
+scipy==1.16.3
+# recorded as present but without version in the manifest (any recent version):
+statsmodels
+matplotlib
+joblib
+tabulate
+jupyter
+nbconvert

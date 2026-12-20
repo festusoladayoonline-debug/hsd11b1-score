@@ -1,0 +1,2 @@
+deployed,set,n,threshold_Youden_OOF,sensitivity_at_thr,specificity_at_thr,TP_at_thr,FN_at_thr,TN_at_thr,FP_at_thr,MCC_at_thr,BA_at_thr,MCC_at_0_5,BA_at_0_5,note,run_id
+"RandomForest,XGBoost,SVM,LogisticRegression,kNN",exact,138,0.6792499144088331,0.845360824742268,0.8292682926829268,82,15,34,7,0.6442431860293095,0.8373145587125974,0.5415592273994541,0.7444053306512447,OPTIMISTIC: threshold chosen on the same out-of-fold predictions; use S_selectivity_operating_point_nested for performance claims,20261217-080336-211d19

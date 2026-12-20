@@ -1,0 +1,104 @@
+# Supplementary package index (run 20261217-080336-211d19)
+
+Single execution; every CSV carries the run_id column. See table_provenance.csv (deliverable -> module) and S_reviewer_coverage_report.csv (reviewer item -> deliverables).
+
+- `T1_curation_funnel.csv` (M2): Table 1: curation funnel
+- `S2_standardisation_audit.csv` (M2): step-wise effect of standardisation (R1-6)
+- `S2_assay_pooling_audit.csv` (M2): median aggregation, SD>1 flag, B/F pooling (R1-5)
+- `S_chemotype_definitions.csv` (M3): SMARTS definitions (R1-Maj1)
+- `S2_3D_embedding_audit.csv` (M4): per-compound embedding outcome (R1-36)
+- `S2_3D_embedding_summary.csv` (M4): embedding recovery (R1-17, R2-B3)
+- `S2_3D_descriptor_seed_stability.csv` (M4): 3D descriptor reproducibility across embedding seeds
+- `S_split_leakage_diagnostic.csv` (M5): analogue leakage by split design (R1-Maj3)
+- `T3_split_sizes_activity.csv` (M5): Table 3: realised split sizes (target 70/10/20)
+- `S10_split_assignments_activity.csv` (M5): split assignments (R1-46)
+- `S4_VIF_table.csv` (M4): VIF after dependence rule (R1-15)
+- `S2_descriptor_list.csv` (M4): descriptor list
+- `S3_activity_classifiers_validation.csv` (M6): validation ranking (selection set)
+- `T4_activity_classifiers_test.csv` (M6): Table 4 (test set; descriptive except the pre-selected model)
+- `T4b_final_classifier_thresholds.csv` (M6): threshold stability and test performance by threshold rule
+- `T4c_final_classifier_point_and_CI.csv` (M6): point estimates with cluster-bootstrap CIs (bootstrap means are NOT reported)
+- `T4d_calibration_bins.csv` (M6): reliability bins with populations
+- `T4e_pairwise_comparison_final_vs_others.csv` (M6): paired cluster-bootstrap and McNemar (corrected and exact)
+- `T4f_consensus_model.csv` (M6): consensus (R2-B4)
+- `T6_scaffold_groups_in_test.csv` (M6): Table 6: only scaffolds with >=20 test compounds are listed individually
+- `S6_top5_scaffolds_split_membership.csv` (M6): where the 5 most frequent scaffolds ended up
+- `S_activity_cutoff_sensitivity.csv` (M6): sensitivity to the pIC50 activity cutoff
+- `S_learning_curve.csv` (M7): learning curve
+- `S_nested_cv.csv` (M7): nested grouped CV, per outer fold
+- `S_multiseed_stability.csv` (M7): re-splits with different cluster assignments
+- `S_yrandomization_activity.csv` (M7): Y-randomization, simple and selection-aware
+- `S_feature_ablation_activity_classifier.csv` (M7): feature ablation (R2-B2)
+- `S_scaffold_split_comparator.csv` (M7): old-design comparator (hyperparameters were tuned on the cluster-split training set)
+- `S_cluster_threshold_sensitivity.csv` (M7): sensitivity of the leakage control and performance to the clustering cutoff
+- `S3_tuning_baseline_vs_tuned.csv` (M6/M8): baseline vs tuned CV scores, validation and test (R1-21)
+- `S3_activity_regressors_validation.csv` (M8): validation ranking
+- `T5_activity_regressors_test.csv` (M8): Table 5
+- `T5b_final_regressor_point_and_CI.csv` (M8): point estimates with cluster-bootstrap CIs
+- `S_test_predictions_activity.csv` (M8): test-set predictions of the final classifier and regressor (any figure can be redrawn from this file)
+- `S_train_oof_predictions_activity.csv` (M8): out-of-fold training predictions used for the primary threshold and for q2
+- `T7_qsar_external_validation.csv` (M8): Table 7 (six criteria incl. internal q2; R1-24)
+- `S_williams_plot_counts.csv` (M8): Williams plot counts (h* uses p = transformed features; R1-11)
+- `S5_top20_residuals.csv` (M8): 20 largest absolute residuals (test)
+- `S5b_error_summary.csv` (M8): pattern in the largest residuals (R1-30)
+- `S5c_residual_vs_similarity.csv` (M8): error versus similarity to training set
+- `S_feature_ablation_activity_regressor.csv` (M8): regression ablation (R2-B2)
+- `S_applicability_domain_thresholds.csv` (M10): mean+Z*SD nearest-neighbour thresholds in both units (R1-25)
+- `T2_paired_set_funnel.csv` (M3/M9): Table 2: paired-set funnel with reasons
+- `T2b_chemotype_composition.csv` (M3): chemotype counts (R1-Maj1)
+- `S_chemotype_assignments.csv` (M3): per-compound chemotype assignment
+- `S_censoring_composition.csv` (M3/M9): who is censored: potency and chemotype of exact vs censored pairs (R1-Maj1)
+- `T8_selectivity_cv_exact_cluster.csv` (M9): selectivity CV: set=exact, scheme=cluster
+- `T8_selectivity_cv_exact_strict.csv` (M9): selectivity CV: set=exact, scheme=strict
+- `T8_selectivity_cv_exact_document.csv` (M9): selectivity CV: set=exact, scheme=document
+- `T8_selectivity_cv_exact_loco.csv` (M9): selectivity CV: set=exact, scheme=loco
+- `S_selectivity_scheme_comparison.csv` (M9): cluster vs strict-cluster vs document vs leave-one-cluster-out
+- `T8_selectivity_cv_extended_cluster.csv` (M9): selectivity CV: set=extended, scheme=cluster
+- `T8_selectivity_cv_exact_2Donly_allcompounds_cluster.csv` (M9): selectivity CV: set=exact_2Donly_allcompounds, scheme=cluster
+- `S_selectivity_cv_leakage_diagnostic.csv` (M9): analogue leakage across the selectivity CV folds
+- `S_selectivity_nested_selection.csv` (M9): architecture chosen inside the CV (no selection leakage; R1-Maj2)
+- `S_selectivity_architecture_tie_test.csv` (M9): is any architecture reliably better?
+- `S_selectivity_yrandomization.csv` (M9): selection-aware permutation test
+- `T8b_selectivity_within_chemotype.csv` (M9): within-chemotype discrimination
+- `S_selectivity_incremental_over_potency.csv` (M9): does the model add information beyond observed HSD11B1 potency?
+- `S_selectivity_leave_chemotype_out.csv` (M9): train on two chemotypes, test on the third (R1-Maj1)
+- `S_selectivity_cutoff_sensitivity.csv` (M9): SI cut-off sensitivity, same repeats as primary
+- `S_feature_ablation_selectivity.csv` (M9): selectivity ablation
+- `T8c_selectivity_regression_cv.csv` (M9): SI regression with baselines
+- `S_selectivity_calibration_bins.csv` (M9): calibration of consensus selectivity probabilities (small n)
+- `S_selectivity_operating_point.csv` (M9): deployed threshold (optimistic if used for performance)
+- `S_selectivity_operating_point_nested.csv` (M9): operating-point metrics with the threshold chosen inside the training folds (unbiased; replaces the optimistic same-OOF estimate)
+- `S10_paired_selectivity_set_primary.csv` (M9): primary paired set with annotations, folds and OOF predictions (R1-46)
+- `S10_paired_selectivity_set_all_pairs_incl_censored.csv` (M9): every pair incl. censored and ambiguous, with labels
+- `S_selectivity_oof_predictions.csv` (M9): pooled OOF predictions of every model (primary set)
+- `S10_HSD11B1_curated.csv` (M2): curated HSD11B1 set
+- `S10_HSD11B2_curated.csv` (M2): curated HSD11B2 set
+- `S10_HSD11B2_censored_bounds.csv` (M3): censored HSD11B2 bounds
+- `T_AD_performance_by_similarity_tier.csv` (M10): empirical characterisation of the pre-specified tiers (R1-Maj5, R1-25)
+- `S_AD_cumulative_performance_curve.csv` (M10): performance of compounds with similarity >= s
+- `S_hub_phase_audit.csv` (M11): Hub rows by clinical phase at each filtering step (R1-7)
+- `T9a_repurposing_funnel.csv` (M11): Table 9 funnel
+- `S7_repurposing_all_scored_compounds.csv` (M11): EVERY scored Hub compound with both AD distances and flags (R1-27)
+- `T9_repurposing_primary_shortlist.csv` (M11): Table 9: launched, not in training, primary AD, above both thresholds (may be empty)
+- `T9b_top10_launched_in_activity_AD.csv` (M11): top-10 launched drugs inside the activity AD, regardless of thresholds, with both AD distances
+- `T9d_repurposing_tier_definitions.csv` (M11): pre-declared reporting tiers: an empty primary tier is reported as empty
+- `T9e_repurposing_tierAB_compounds.csv` (M11): compounds in tiers A and B
+- `S_repurposing_positive_controls.csv` (M11): positive controls (R1-Maj5)
+- `T9c_repurposing_threshold_sensitivity.csv` (M11): how the shortlist size depends on the threshold rule
+- `S_permutation_importance_grouped.csv` (M12): grouped permutation importance (R1-15)
+- `S_shap_mean_abs.csv` (M12): mean |SHAP|
+- `S9_model_reload_verification.csv` (M13): saved models reloaded and compared with in-memory predictions
+- `MS_Table_01_curation.csv` (M13): manuscript-format table
+- `MS_Table_02_paired_set.csv` (M13): manuscript-format table
+- `MS_Table_03_splits.csv` (M13): manuscript-format table
+- `MS_Table_04_activity_classifiers.csv` (M13): manuscript-format table
+- `MS_Table_05_activity_regressors.csv` (M13): manuscript-format table
+- `MS_Table_06_scaffold_groups.csv` (M13): manuscript-format table
+- `MS_Table_07_QSAR_criteria.csv` (M13): manuscript-format table
+- `MS_Table_08_selectivity.csv` (M13): manuscript-format table
+- `MS_Table_09_repurposing.csv` (M13): manuscript-format table
+- `MS_Table_10_software_and_tuning.csv` (M13): manuscript-format table
+- `table_provenance.csv` (M1): every deliverable of this run with its module
+- `S_reviewer_coverage_report.csv` (M14): machine check that every computational reviewer request has its output
+
+Figures: `figures/F1_potency_distributions`, `figures/F3_activity_calibration`, `figures/F2_activity_ROC_PR_calibration`, `figures/F4_activity_confusion_matrices`, `figures/F10_activity_robustness`, `figures/F5_williams_plot`, `figures/F9_potency_observed_vs_predicted`, `figures/F8_selectivity_cv_vs_baselines`, `figures/F7_SI_distribution`, `figures/F8b_selectivity_schemes`, `figures/F12_AD_performance_vs_similarity`, `figures/F11_repurposing_triage`, `figures/F6_permutation_importance`, `figures/F6b_shap_summary`

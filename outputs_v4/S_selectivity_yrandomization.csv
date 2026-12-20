@@ -1,0 +1,2 @@
+set,statistic,real,null_mean,null_sd,n_perm,empirical_p,z,note,comparability,run_id
+exact,best of 5 architectures: mean over 2 repeats of CV ROC-AUC,0.8516469700779482,0.5376838697510686,0.05153902414639708,200,0.004975124378109453,6.091754850364735,"max-statistic over the five architectures, so the test accounts for model selection; shows only that the model beats shuffled labels","fast untuned variants, 2 repeats; not the same number as the 10-repeat pooled ROC-AUC in the CV table",20261217-080336-211d19

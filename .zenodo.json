@@ -1,0 +1,48 @@
+{
+  "title": "HSD11B1-Score: leakage-controlled benchmark of 11β-HSD1 activity and HSD11B1/HSD11B2 selectivity models (code, data and outputs)",
+  "upload_type": "software",
+  "description": "<p>Executed notebook, input data (ChEMBL release 37 exports and the Broad Drug Repurposing Hub table), all outputs of the archived analysis run 20261217-080336-211d19, trained models and verification tools for the manuscript on leakage-controlled models of 11β-HSD1 potency and HSD11B1/HSD11B2 selectivity. Code is MIT-licensed; ChEMBL-derived data and outputs are CC BY-SA 3.0 (see DATA_LICENSE.md).</p>",
+  "creators": [
+    {
+      "name": "Ogungbemiro, Festus O.",
+      "affiliation": "CBIOS - Research Center for Biosciences & Health Technologies, Universidade Lusófona de Humanidades e Tecnologias, Lisbon, Portugal"
+    },
+    {
+      "name": "Labulo, Ayomide H.",
+      "affiliation": "Department of Chemistry, Federal University of Lafia, Nasarawa State, Nigeria"
+    },
+    {
+      "name": "Okunlola, Felix O.",
+      "affiliation": "Department of Biochemistry, Faculty of Science, Nile University of Nigeria, FCT Abuja, Nigeria"
+    },
+    {
+      "name": "Anebi, Jane O.",
+      "affiliation": "CBIOS - Research Center for Biosciences & Health Technologies, Universidade Lusófona de Humanidades e Tecnologias, Lisbon, Portugal"
+    },
+    {
+      "name": "Olajide, Peace A.",
+      "affiliation": "Department of Natural Sciences, Precious Cornerstone University, Ibadan, Oyo State, Nigeria"
+    },
+    {
+      "name": "Tsegba, Torkuma S.",
+      "affiliation": "Department of Chemistry, Benue State University, Makurdi, Benue State, Nigeria"
+    },
+    {
+      "name": "Mangse, George",
+      "affiliation": "Department of Biochemistry, Faculty of Science, Nile University of Nigeria, FCT Abuja, Nigeria"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "11beta-HSD1",
+    "HSD11B2",
+    "QSAR",
+    "selectivity",
+    "machine learning",
+    "data leakage",
+    "applicability domain",
+    "drug repurposing"
+  ],
+  "version": "1.0.0",
+  "access_right": "open"
+}

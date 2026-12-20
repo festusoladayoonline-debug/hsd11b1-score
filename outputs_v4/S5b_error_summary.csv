@@ -1,0 +1,2 @@
+n_in_list,distinct_scaffolds,compounds_sharing_a_scaffold,largest_scaffold_count,over_predicted,under_predicted,round_value_flagged,median_NN_sim_top20,median_NN_sim_all_test,run_id
+20,14,9,5,8,12,0,0.4411538461538461,0.5168350168350169,20261217-080336-211d19

@@ -1,0 +1,113 @@
+deliverable,kind,module,description,rows,run_id
+T1_curation_funnel.csv,table,M2,Table 1: curation funnel,12.0,20261217-080336-211d19
+S2_standardisation_audit.csv,table,M2,step-wise effect of standardisation (R1-6),8.0,20261217-080336-211d19
+S2_assay_pooling_audit.csv,table,M2,"median aggregation, SD>1 flag, B/F pooling (R1-5)",2.0,20261217-080336-211d19
+S_chemotype_definitions.csv,table,M3,SMARTS definitions (R1-Maj1),3.0,20261217-080336-211d19
+S2_3D_embedding_audit.csv,table,M4,per-compound embedding outcome (R1-36),3207.0,20261217-080336-211d19
+S2_3D_embedding_summary.csv,table,M4,"embedding recovery (R1-17, R2-B3)",1.0,20261217-080336-211d19
+S2_3D_descriptor_seed_stability.csv,table,M4,3D descriptor reproducibility across embedding seeds,7.0,20261217-080336-211d19
+S_split_leakage_diagnostic.csv,table,M5,analogue leakage by split design (R1-Maj3),3.0,20261217-080336-211d19
+T3_split_sizes_activity.csv,table,M5,Table 3: realised split sizes (target 70/10/20),3.0,20261217-080336-211d19
+S10_split_assignments_activity.csv,table,M5,split assignments (R1-46),3207.0,20261217-080336-211d19
+S4_VIF_table.csv,table,M4,VIF after dependence rule (R1-15),40.0,20261217-080336-211d19
+S2_descriptor_list.csv,table,M4,descriptor list,52.0,20261217-080336-211d19
+S3_activity_classifiers_validation.csv,table,M6,validation ranking (selection set),7.0,20261217-080336-211d19
+T4_activity_classifiers_test.csv,table,M6,Table 4 (test set; descriptive except the pre-selected model),10.0,20261217-080336-211d19
+T4b_final_classifier_thresholds.csv,table,M6,threshold stability and test performance by threshold rule,3.0,20261217-080336-211d19
+T4c_final_classifier_point_and_CI.csv,table,M6,point estimates with cluster-bootstrap CIs (bootstrap means are NOT reported),4.0,20261217-080336-211d19
+T4d_calibration_bins.csv,table,M6,reliability bins with populations,10.0,20261217-080336-211d19
+T4e_pairwise_comparison_final_vs_others.csv,table,M6,paired cluster-bootstrap and McNemar (corrected and exact),6.0,20261217-080336-211d19
+T4f_consensus_model.csv,table,M6,consensus (R2-B4),2.0,20261217-080336-211d19
+T6_scaffold_groups_in_test.csv,table,M6,Table 6: only scaffolds with >=20 test compounds are listed individually,9.0,20261217-080336-211d19
+S6_top5_scaffolds_split_membership.csv,table,M6,where the 5 most frequent scaffolds ended up,5.0,20261217-080336-211d19
+S_activity_cutoff_sensitivity.csv,table,M6,sensitivity to the pIC50 activity cutoff,4.0,20261217-080336-211d19
+S_learning_curve.csv,table,M7,learning curve,5.0,20261217-080336-211d19
+S_nested_cv.csv,table,M7,"nested grouped CV, per outer fold",5.0,20261217-080336-211d19
+S_multiseed_stability.csv,table,M7,re-splits with different cluster assignments,10.0,20261217-080336-211d19
+S_yrandomization_activity.csv,table,M7,"Y-randomization, simple and selection-aware",2.0,20261217-080336-211d19
+S_feature_ablation_activity_classifier.csv,table,M7,feature ablation (R2-B2),5.0,20261217-080336-211d19
+S_scaffold_split_comparator.csv,table,M7,old-design comparator (hyperparameters were tuned on the cluster-split training set),1.0,20261217-080336-211d19
+S_cluster_threshold_sensitivity.csv,table,M7,sensitivity of the leakage control and performance to the clustering cutoff,3.0,20261217-080336-211d19
+S3_tuning_baseline_vs_tuned.csv,table,M6/M8,"baseline vs tuned CV scores, validation and test (R1-21)",4.0,20261217-080336-211d19
+S3_activity_regressors_validation.csv,table,M8,validation ranking,7.0,20261217-080336-211d19
+T5_activity_regressors_test.csv,table,M8,Table 5,11.0,20261217-080336-211d19
+T5b_final_regressor_point_and_CI.csv,table,M8,point estimates with cluster-bootstrap CIs,3.0,20261217-080336-211d19
+S_test_predictions_activity.csv,table,M8,test-set predictions of the final classifier and regressor (any figure can be redrawn from this file),614.0,20261217-080336-211d19
+S_train_oof_predictions_activity.csv,table,M8,out-of-fold training predictions used for the primary threshold and for q2,2243.0,20261217-080336-211d19
+T7_qsar_external_validation.csv,table,M8,Table 7 (six criteria incl. internal q2; R1-24),13.0,20261217-080336-211d19
+S_williams_plot_counts.csv,table,M8,Williams plot counts (h* uses p = transformed features; R1-11),1.0,20261217-080336-211d19
+S5_top20_residuals.csv,table,M8,20 largest absolute residuals (test),20.0,20261217-080336-211d19
+S5b_error_summary.csv,table,M8,pattern in the largest residuals (R1-30),1.0,20261217-080336-211d19
+S5c_residual_vs_similarity.csv,table,M8,error versus similarity to training set,5.0,20261217-080336-211d19
+S_feature_ablation_activity_regressor.csv,table,M8,regression ablation (R2-B2),5.0,20261217-080336-211d19
+S_applicability_domain_thresholds.csv,table,M10,mean+Z*SD nearest-neighbour thresholds in both units (R1-25),3.0,20261217-080336-211d19
+T2_paired_set_funnel.csv,table,M3/M9,Table 2: paired-set funnel with reasons,13.0,20261217-080336-211d19
+T2b_chemotype_composition.csv,table,M3,chemotype counts (R1-Maj1),3.0,20261217-080336-211d19
+S_chemotype_assignments.csv,table,M3,per-compound chemotype assignment,448.0,20261217-080336-211d19
+S_censoring_composition.csv,table,M3/M9,who is censored: potency and chemotype of exact vs censored pairs (R1-Maj1),3.0,20261217-080336-211d19
+T8_selectivity_cv_exact_cluster.csv,table,M9,"selectivity CV: set=exact, scheme=cluster",11.0,20261217-080336-211d19
+T8_selectivity_cv_exact_strict.csv,table,M9,"selectivity CV: set=exact, scheme=strict",11.0,20261217-080336-211d19
+T8_selectivity_cv_exact_document.csv,table,M9,"selectivity CV: set=exact, scheme=document",11.0,20261217-080336-211d19
+T8_selectivity_cv_exact_loco.csv,table,M9,"selectivity CV: set=exact, scheme=loco",11.0,20261217-080336-211d19
+S_selectivity_scheme_comparison.csv,table,M9,cluster vs strict-cluster vs document vs leave-one-cluster-out,12.0,20261217-080336-211d19
+T8_selectivity_cv_extended_cluster.csv,table,M9,"selectivity CV: set=extended, scheme=cluster",11.0,20261217-080336-211d19
+T8_selectivity_cv_exact_2Donly_allcompounds_cluster.csv,table,M9,"selectivity CV: set=exact_2Donly_allcompounds, scheme=cluster",6.0,20261217-080336-211d19
+S_selectivity_cv_leakage_diagnostic.csv,table,M9,analogue leakage across the selectivity CV folds,4.0,20261217-080336-211d19
+S_selectivity_nested_selection.csv,table,M9,architecture chosen inside the CV (no selection leakage; R1-Maj2),1.0,20261217-080336-211d19
+S_selectivity_architecture_tie_test.csv,table,M9,is any architecture reliably better?,4.0,20261217-080336-211d19
+S_selectivity_yrandomization.csv,table,M9,selection-aware permutation test,1.0,20261217-080336-211d19
+T8b_selectivity_within_chemotype.csv,table,M9,within-chemotype discrimination,3.0,20261217-080336-211d19
+S_selectivity_incremental_over_potency.csv,table,M9,does the model add information beyond observed HSD11B1 potency?,1.0,20261217-080336-211d19
+S_selectivity_leave_chemotype_out.csv,table,M9,"train on two chemotypes, test on the third (R1-Maj1)",3.0,20261217-080336-211d19
+S_selectivity_cutoff_sensitivity.csv,table,M9,"SI cut-off sensitivity, same repeats as primary",6.0,20261217-080336-211d19
+S_feature_ablation_selectivity.csv,table,M9,selectivity ablation,5.0,20261217-080336-211d19
+T8c_selectivity_regression_cv.csv,table,M9,SI regression with baselines,10.0,20261217-080336-211d19
+S_selectivity_calibration_bins.csv,table,M9,calibration of consensus selectivity probabilities (small n),5.0,20261217-080336-211d19
+S_selectivity_operating_point.csv,table,M9,deployed threshold (optimistic if used for performance),1.0,20261217-080336-211d19
+S_selectivity_operating_point_nested.csv,table,M9,operating-point metrics with the threshold chosen inside the training folds (unbiased; replaces the optimistic same-OOF estimate),9.0,20261217-080336-211d19
+S10_paired_selectivity_set_primary.csv,table,M9,"primary paired set with annotations, folds and OOF predictions (R1-46)",138.0,20261217-080336-211d19
+S10_paired_selectivity_set_all_pairs_incl_censored.csv,table,M9,"every pair incl. censored and ambiguous, with labels",448.0,20261217-080336-211d19
+S_selectivity_oof_predictions.csv,table,M9,pooled OOF predictions of every model (primary set),138.0,20261217-080336-211d19
+S10_HSD11B1_curated.csv,table,M2,curated HSD11B1 set,3207.0,20261217-080336-211d19
+S10_HSD11B2_curated.csv,table,M2,curated HSD11B2 set,162.0,20261217-080336-211d19
+S10_HSD11B2_censored_bounds.csv,table,M3,censored HSD11B2 bounds,341.0,20261217-080336-211d19
+T_AD_performance_by_similarity_tier.csv,table,M10,"empirical characterisation of the pre-specified tiers (R1-Maj5, R1-25)",6.0,20261217-080336-211d19
+S_AD_cumulative_performance_curve.csv,table,M10,performance of compounds with similarity >= s,11.0,20261217-080336-211d19
+S_hub_phase_audit.csv,table,M11,Hub rows by clinical phase at each filtering step (R1-7),8.0,20261217-080336-211d19
+T9a_repurposing_funnel.csv,table,M11,Table 9 funnel,12.0,20261217-080336-211d19
+S7_repurposing_all_scored_compounds.csv,table,M11,EVERY scored Hub compound with both AD distances and flags (R1-27),1127.0,20261217-080336-211d19
+T9_repurposing_primary_shortlist.csv,table,M11,"Table 9: launched, not in training, primary AD, above both thresholds (may be empty)",0.0,20261217-080336-211d19
+T9b_top10_launched_in_activity_AD.csv,table,M11,"top-10 launched drugs inside the activity AD, regardless of thresholds, with both AD distances",10.0,20261217-080336-211d19
+T9d_repurposing_tier_definitions.csv,table,M11,pre-declared reporting tiers: an empty primary tier is reported as empty,3.0,20261217-080336-211d19
+T9e_repurposing_tierAB_compounds.csv,table,M11,compounds in tiers A and B,1.0,20261217-080336-211d19
+S_repurposing_positive_controls.csv,table,M11,positive controls (R1-Maj5),108.0,20261217-080336-211d19
+T9c_repurposing_threshold_sensitivity.csv,table,M11,how the shortlist size depends on the threshold rule,8.0,20261217-080336-211d19
+S_permutation_importance_grouped.csv,table,M12,grouped permutation importance (R1-15),26.0,20261217-080336-211d19
+S_shap_mean_abs.csv,table,M12,mean |SHAP|,60.0,20261217-080336-211d19
+S9_model_reload_verification.csv,table,M13,saved models reloaded and compared with in-memory predictions,13.0,20261217-080336-211d19
+MS_Table_01_curation.csv,table,M13,manuscript-format table,12.0,20261217-080336-211d19
+MS_Table_02_paired_set.csv,table,M13,manuscript-format table,13.0,20261217-080336-211d19
+MS_Table_03_splits.csv,table,M13,manuscript-format table,3.0,20261217-080336-211d19
+MS_Table_04_activity_classifiers.csv,table,M13,manuscript-format table,10.0,20261217-080336-211d19
+MS_Table_05_activity_regressors.csv,table,M13,manuscript-format table,11.0,20261217-080336-211d19
+MS_Table_06_scaffold_groups.csv,table,M13,manuscript-format table,9.0,20261217-080336-211d19
+MS_Table_07_QSAR_criteria.csv,table,M13,manuscript-format table,13.0,20261217-080336-211d19
+MS_Table_08_selectivity.csv,table,M13,manuscript-format table,11.0,20261217-080336-211d19
+MS_Table_09_repurposing.csv,table,M13,manuscript-format table,25.0,20261217-080336-211d19
+MS_Table_10_software_and_tuning.csv,table,M13,manuscript-format table,15.0,20261217-080336-211d19
+table_provenance.csv,table,M1,every artifact of this run with its module,110.0,20261217-080336-211d19
+S_reviewer_coverage_report.csv,table,M14,machine check that every computational reviewer request has its output,39.0,20261217-080336-211d19
+figures/F1_potency_distributions.png|.pdf,figure,M5,potency distributions of the two curated sets,,20261217-080336-211d19
+figures/F3_activity_calibration.png|.pdf,figure,M6,reliability diagram and bin populations (standalone F3),,20261217-080336-211d19
+figures/F2_activity_ROC_PR_calibration.png|.pdf,figure,M6,"ROC, PR with no-skill line, reliability with bin counts",,20261217-080336-211d19
+figures/F4_activity_confusion_matrices.png|.pdf,figure,M6,confusion matrices at three thresholds,,20261217-080336-211d19
+figures/F10_activity_robustness.png|.pdf,figure,M7,"learning curve, nested folds, Y-randomization",,20261217-080336-211d19
+figures/F5_williams_plot.png|.pdf,figure,M8,Williams plot,,20261217-080336-211d19
+figures/F9_potency_observed_vs_predicted.png|.pdf,figure,M8,observed vs predicted,,20261217-080336-211d19
+figures/F8_selectivity_cv_vs_baselines.png|.pdf,figure,M9,selectivity classifiers vs baselines,,20261217-080336-211d19
+figures/F7_SI_distribution.png|.pdf,figure,M9,SI distribution,,20261217-080336-211d19
+figures/F8b_selectivity_schemes.png|.pdf,figure,M9,cluster/strict/document/LOCO,,20261217-080336-211d19
+figures/F12_AD_performance_vs_similarity.png|.pdf,figure,M10,performance vs similarity,,20261217-080336-211d19
+figures/F11_repurposing_triage.png|.pdf,figure,M11,triage map,,20261217-080336-211d19
+figures/F6_permutation_importance.png|.pdf,figure,M12,grouped permutation importance,,20261217-080336-211d19
+figures/F6b_shap_summary.png|.pdf,figure,M12,SHAP summary,,20261217-080336-211d19

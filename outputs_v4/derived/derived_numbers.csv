@@ -1,0 +1,63 @@
+key,value,formula,sources
+runtime_minutes,224.7,manifest,run_manifest.json
+hsd11b1_curated_n,3207.0,rows,S10_HSD11B1_curated
+hsd11b1_curated_active_n,2712.0,pIC50>=6,S10_HSD11B1_curated
+hsd11b1_curated_active_pct,84.6,active/total*100,S10_HSD11B1_curated
+n_scaffolds_all,1272.0,unique scaffolds,S10_split_assignments_activity
+n_clusters_all,367.0,unique clusters,S10_split_assignments_activity
+train_n,2246.0,rows,S10_split_assignments_activity
+train_n_with3D,2243.0,has_3D,S10_split_assignments_activity
+train_active_n_with3D,1897.0,sum active,S10_split_assignments_activity
+train_inactive_n_with3D,346.0,n-active,S10_split_assignments_activity
+train_clusters_with3D,258.0,unique clusters,S10_split_assignments_activity
+val_n,320.0,rows,S10_split_assignments_activity
+val_n_with3D,320.0,has_3D,S10_split_assignments_activity
+val_active_n_with3D,271.0,sum active,S10_split_assignments_activity
+val_inactive_n_with3D,49.0,n-active,S10_split_assignments_activity
+val_clusters_with3D,37.0,unique clusters,S10_split_assignments_activity
+test_n,641.0,rows,S10_split_assignments_activity
+test_n_with3D,614.0,has_3D,S10_split_assignments_activity
+test_active_n_with3D,517.0,sum active,S10_split_assignments_activity
+test_inactive_n_with3D,97.0,n-active,S10_split_assignments_activity
+test_clusters_with3D,68.0,unique clusters,S10_split_assignments_activity
+lost3D_n,30.0,rows without 3D,S10_split_assignments_activity
+lost3D_in_test,27.0,split==test,S10_split_assignments_activity
+lost3D_in_train,3.0,split==train,S10_split_assignments_activity
+test_n_in_listed_scaffold_groups,203.0,sum n_test of individually listed groups,T6_scaffold_groups_in_test
+test_pct_in_listed_scaffold_groups,33.1,/614*100,T6_scaffold_groups_in_test
+n_listed_scaffold_groups,7.0,rows,T6_scaffold_groups_in_test
+heldout_n_total_activity_ad_tiers,2857.0,sum tier n,T_AD_performance_by_similarity_tier
+hub_scored_n,1127.0,rows,S7
+hub_pct_paired_sim_ge_0_35,1.2,mean(sim>=0.35)*100,S7
+hub_pct_paired_sim_ge_0_50,0.2,mean(sim>=0.50)*100,S7
+hub_pct_paired_sim_lt_0_35,98.8,100-above,S7
+launched_above_activity_thr_any_AD,86.0,Launched & P_active>=thr,S7
+launched_above_both_thr_any_AD,44.0,Launched & both,S7
+controls_n,108.0,rows,controls
+controls_pct_above_activity,92.6,mean*100,controls
+controls_pct_above_selectivity,78.7,mean*100,controls
+controls_pct_above_both,71.3,mean*100,controls
+controls_median_P_active,0.874,median,controls
+hub_in_activity_AD_median_P_active,0.474,median,S7
+paired_n_documents,30.0,unique doc_group,S10_paired_selectivity_set_primary
+paired_n_clusters,33.0,unique cluster,S10_paired_selectivity_set_primary
+paired_n_strict_clusters,19.0,unique cluster_strict,S10_paired_selectivity_set_primary
+paired_selective_n,97.0,sum label,S10_paired
+paired_selective_pct,70.3,mean*100,S10_paired
+paired_SI_mean,1.62,mean,S10_paired
+paired_SI_sd,1.59,sd,S10_paired
+paired_SI_median,2.02,median,S10_paired
+paired_SI_min,-3.13,min,S10_paired
+paired_SI_max,4.34,max,S10_paired
+dROC_final_minus[LogisticRegression],0.008,ROC_final - ROC_other,T4
+dROC_final_minus[Baseline: descriptor-only logistic regression (classical QSAR)],-0.02,ROC_final - ROC_other,T4
+nested_op_mean_inner_threshold,0.63,mean over repeats,S_selectivity_operating_point_nested
+nested_op_sensitivity,0.81,mean over repeats,S_selectivity_operating_point_nested
+nested_op_specificity,0.76,mean over repeats,S_selectivity_operating_point_nested
+nested_op_MCC,0.55,mean over repeats,S_selectivity_operating_point_nested
+nested_op_BalancedAcc,0.79,mean over repeats,S_selectivity_operating_point_nested
+nested_op_TP,78.33,mean over repeats,S_selectivity_operating_point_nested
+nested_op_FN,18.67,mean over repeats,S_selectivity_operating_point_nested
+nested_op_TN,31.33,mean over repeats,S_selectivity_operating_point_nested
+nested_op_FP,9.67,mean over repeats,S_selectivity_operating_point_nested
+n_primary_pairs_selective_pct_one_decimal,70.3,as above,S10_paired

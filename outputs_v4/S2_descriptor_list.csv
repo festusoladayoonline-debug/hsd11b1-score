@@ -1,0 +1,53 @@
+descriptor,rdkit_function,category,retained,dropped_reason,run_id
+MolWt,rdkit.Chem.Descriptors.MolWt,Physicochemical,True,,20261217-080336-211d19
+LogP,rdkit.Chem.Descriptors.MolLogP,Physicochemical,True,,20261217-080336-211d19
+TPSA,rdkit.Chem.Descriptors.TPSA,Physicochemical,True,,20261217-080336-211d19
+NumHDonors,rdkit.Chem.Descriptors.NumHDonors,Physicochemical,True,,20261217-080336-211d19
+NumHAcceptors,rdkit.Chem.Descriptors.NumHAcceptors,Physicochemical,True,,20261217-080336-211d19
+NumRotatableBonds,rdkit.Chem.Descriptors.NumRotatableBonds,Physicochemical,True,,20261217-080336-211d19
+NumAromaticRings,rdkit.Chem.Descriptors.NumAromaticRings,Physicochemical,True,,20261217-080336-211d19
+NumAliphaticRings,rdkit.Chem.Descriptors.NumAliphaticRings,Physicochemical,True,,20261217-080336-211d19
+FractionCSP3,rdkit.Chem.Descriptors.FractionCSP3,Physicochemical,True,,20261217-080336-211d19
+HeavyAtomCount,rdkit.Chem.Descriptors.HeavyAtomCount,Physicochemical,False,|r|>0.95,20261217-080336-211d19
+RingCount,rdkit.Chem.Descriptors.RingCount,Physicochemical,False,exact linear dependence,20261217-080336-211d19
+MolarRefractivity,rdkit.Chem.Descriptors.MolMR,Physicochemical,False,|r|>0.95,20261217-080336-211d19
+NumHeteroatoms,rdkit.Chem.Descriptors.NumHeteroatoms,Physicochemical,True,,20261217-080336-211d19
+NumSaturatedRings,rdkit.Chem.Descriptors.NumSaturatedRings,Physicochemical,False,|r|>0.95,20261217-080336-211d19
+BalabanJ,rdkit.Chem.Descriptors.BalabanJ,Topological,True,,20261217-080336-211d19
+BertzCT,rdkit.Chem.Descriptors.BertzCT,Topological,True,,20261217-080336-211d19
+Chi0,rdkit.Chem.Descriptors.Chi0,Topological,False,|r|>0.95,20261217-080336-211d19
+Chi1,rdkit.Chem.Descriptors.Chi1,Topological,False,|r|>0.95,20261217-080336-211d19
+Kappa1,rdkit.Chem.Descriptors.Kappa1,Topological,False,|r|>0.95,20261217-080336-211d19
+Kappa2,rdkit.Chem.Descriptors.Kappa2,Topological,True,,20261217-080336-211d19
+Kappa3,rdkit.Chem.Descriptors.Kappa3,Topological,True,,20261217-080336-211d19
+HallKierAlpha,rdkit.Chem.Descriptors.HallKierAlpha,Topological,True,,20261217-080336-211d19
+MaxPartialCharge,rdkit.Chem.Descriptors.MaxPartialCharge,Electronic,True,,20261217-080336-211d19
+MinPartialCharge,rdkit.Chem.Descriptors.MinPartialCharge,Electronic,True,,20261217-080336-211d19
+MaxAbsPartialCharge,rdkit.Chem.Descriptors.MaxAbsPartialCharge,Electronic,False,|r|>0.95,20261217-080336-211d19
+NumValenceElectrons,rdkit.Chem.Descriptors.NumValenceElectrons,Electronic,False,|r|>0.95,20261217-080336-211d19
+EState_VSA1,rdkit.Chem.Descriptors.EState_VSA1,Electronic,True,,20261217-080336-211d19
+EState_VSA2,rdkit.Chem.Descriptors.EState_VSA2,Electronic,True,,20261217-080336-211d19
+PEOE_VSA1,rdkit.Chem.Descriptors.PEOE_VSA1,Electronic,True,,20261217-080336-211d19
+PEOE_VSA2,rdkit.Chem.Descriptors.PEOE_VSA2,Electronic,True,,20261217-080336-211d19
+SlogP_VSA1,rdkit.Chem.Descriptors.SlogP_VSA1,Electronic,True,,20261217-080336-211d19
+SMR_VSA1,rdkit.Chem.Descriptors.SMR_VSA1,Electronic,True,,20261217-080336-211d19
+VSA_EState1,rdkit.Chem.Descriptors.VSA_EState1,Electronic,True,,20261217-080336-211d19
+LabuteASA,rdkit.Chem.Descriptors.LabuteASA,Electronic,False,|r|>0.95,20261217-080336-211d19
+QED,rdkit.Chem.Descriptors.qed,Drug-likeness / added,True,,20261217-080336-211d19
+NumAromaticHeterocycles,rdkit.Chem.Descriptors.NumAromaticHeterocycles,Drug-likeness / added,True,,20261217-080336-211d19
+NumSaturatedHeterocycles,rdkit.Chem.Descriptors.NumSaturatedHeterocycles,Drug-likeness / added,True,,20261217-080336-211d19
+NHOHCount,rdkit.Chem.Descriptors.NHOHCount,Drug-likeness / added,False,|r|>0.95,20261217-080336-211d19
+NOCount,rdkit.Chem.Descriptors.NOCount,Drug-likeness / added,True,,20261217-080336-211d19
+NumSpiroAtoms,rdkit.Chem.rdMolDescriptors.CalcNumSpiroAtoms,Drug-likeness / added,True,,20261217-080336-211d19
+NumBridgeheadAtoms,rdkit.Chem.rdMolDescriptors.CalcNumBridgeheadAtoms,Drug-likeness / added,True,,20261217-080336-211d19
+NumAmideBonds,rdkit.Chem.rdMolDescriptors.CalcNumAmideBonds,Drug-likeness / added,True,,20261217-080336-211d19
+FpDensityMorgan1,rdkit.Chem.Descriptors.FpDensityMorgan1,Drug-likeness / added,True,,20261217-080336-211d19
+FpDensityMorgan2,rdkit.Chem.Descriptors.FpDensityMorgan2,Drug-likeness / added,True,,20261217-080336-211d19
+FpDensityMorgan3,rdkit.Chem.Descriptors.FpDensityMorgan3,Drug-likeness / added,True,,20261217-080336-211d19
+RadiusOfGyration,rdkit.Chem.rdMolDescriptors.CalcRadiusOfGyration,3D (post-embedding),True,,20261217-080336-211d19
+Asphericity,rdkit.Chem.rdMolDescriptors.CalcAsphericity,3D (post-embedding),True,,20261217-080336-211d19
+Eccentricity,rdkit.Chem.rdMolDescriptors.CalcEccentricity,3D (post-embedding),True,,20261217-080336-211d19
+InertialShapeFactor,rdkit.Chem.rdMolDescriptors.CalcInertialShapeFactor,3D (post-embedding),True,,20261217-080336-211d19
+NPR1,rdkit.Chem.rdMolDescriptors.CalcNPR1,3D (post-embedding),False,|r|>0.95,20261217-080336-211d19
+NPR2,rdkit.Chem.rdMolDescriptors.CalcNPR2,3D (post-embedding),True,,20261217-080336-211d19
+SpherocityIndex,rdkit.Chem.rdMolDescriptors.CalcSpherocityIndex,3D (post-embedding),True,,20261217-080336-211d19

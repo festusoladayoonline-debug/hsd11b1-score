@@ -1,0 +1,9 @@
+activity_threshold_rule,activity_threshold,selectivity_threshold_rule,selectivity_threshold,launched_in_primary_AD_above_both,launched_in_activity_AD_only_above_activity,all_phases_in_primary_AD_above_both,run_id
+0.5,0.5,selectivity 0.5,0.5,0,6,1,20261217-080336-211d19
+0.5,0.5,selectivity Youden (primary),0.6792499144088331,0,6,1,20261217-080336-211d19
+validation Youden,0.624396640144517,selectivity 0.5,0.5,0,4,1,20261217-080336-211d19
+validation Youden,0.624396640144517,selectivity Youden (primary),0.6792499144088331,0,4,1,20261217-080336-211d19
+OOF-train Youden (primary),0.7232883595293254,selectivity 0.5,0.5,0,1,1,20261217-080336-211d19
+OOF-train Youden (primary),0.7232883595293254,selectivity Youden (primary),0.6792499144088331,0,1,1,20261217-080336-211d19
+90%-sensitivity on held-out controls,0.7444775040923535,selectivity 0.5,0.5,0,1,1,20261217-080336-211d19
+90%-sensitivity on held-out controls,0.7444775040923535,selectivity Youden (primary),0.6792499144088331,0,1,1,20261217-080336-211d19

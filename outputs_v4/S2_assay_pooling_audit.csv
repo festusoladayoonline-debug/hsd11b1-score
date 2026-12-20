@@ -1,0 +1,3 @@
+target,structures,with_repeat_measurements,max_repeats,SD_gt_1_flagged,median_SD_of_repeats,structures_with_both_binding_and_functional,binding_minus_functional_mean,binding_vs_functional_spearman,aggregation,run_id
+HSD11B1,3207,825,12,52,0.35102648081102394,0,,,median of exact '=' pIC50 per standardised structure; binding (B) and functional (F) pooled,20261217-080336-211d19
+HSD11B2,162,10,5,3,0.29668825488045986,0,,,median of exact '=' pIC50 per standardised structure; binding (B) and functional (F) pooled,20261217-080336-211d19

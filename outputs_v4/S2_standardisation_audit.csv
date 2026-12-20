@@ -1,0 +1,9 @@
+step,n,run_id
+unique input SMILES (both exports),3448,20261217-080336-211d19
+parsable,3448,20261217-080336-211d19
+CXSMILES extensions present in input,0,20261217-080336-211d19
+changed by largest-fragment selection (salts/solvents removed),4,20261217-080336-211d19
+changed by charge neutralisation,0,20261217-080336-211d19
+changed by tautomer canonicalisation,553,20261217-080336-211d19
+unique standardised structures,3418,20261217-080336-211d19
+structures merged by standardisation (input minus standardised),30,20261217-080336-211d19

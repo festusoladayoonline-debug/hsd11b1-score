@@ -1,0 +1,4 @@
+chemotype,n,n_selective,n_non_selective,ROC_AUC_consensus,ROC_AUC_oracle_potency,ROC_AUC_consensus_CI,run_id
+adamantane,59,56,3,0.625,0.625,n/a (n<15 or <5 in a class),20261217-080336-211d19
+other,58,41,17,0.6456241032998564,0.832855093256815,0.36-0.86,20261217-080336-211d19
+polycyclic_triterpenoid,21,0,21,,,n/a (n<15 or <5 in a class),20261217-080336-211d19
