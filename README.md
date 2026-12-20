@@ -1,6 +1,6 @@
 # HSD11B1-Score: leakage-controlled benchmark of 11β-HSD1 activity and HSD11B1/HSD11B2 selectivity models
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) <!-- replace XXXXXXX after the first Zenodo release -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25455283.svg)](https://doi.org/10.5281/zenodo.25455283)
 
 Code, data and all outputs for the manuscript **"Machine-learning models of 11β-HSD1 potency and HSD11B1/HSD11B2 selectivity under leakage control: a benchmark with applicability-domain-limited drug-repurposing triage"** (Ogungbemiro, Labulo, Okunlola, Anebi, Olajide, Tsegba, Mangse; under review).
 
